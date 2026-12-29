@@ -2,7 +2,11 @@
 
 Static, dependency-free single-page wishlist of Pokémon TCG cards. Public GitHub Pages site,
 shared by URL. **Privacy convention: no personal names anywhere in this repo or on the page**
-(the URL slug is intentionally non-obvious; keep it that way).
+(the URL slug is intentionally non-obvious; keep it that way). That includes git metadata:
+in every clone set `git config user.name farmatenl` and
+`git config user.email 131440214+farmatenl@users.noreply.github.com` before committing.
+Incoming photos (`backlog/`, gitignored) can carry a name in the filename: give them a neutral
+id before they go into `images/`.
 
 - Live: https://farmatenl.github.io/pkmn-wl-a7k2/
 - Repo: `farmatenl/pkmn-wl-a7k2` (branch `main`, GitHub Pages `build_type=legacy`, deploy from `/`)
