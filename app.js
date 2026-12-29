@@ -18,13 +18,16 @@ function priceSourceLabel(src) {
   return "Cardmarket trend (EU)";
 }
 
-function countryGrid(price) {
-  const co = price && price.countries;
-  if (!co || !Object.keys(co).length) return "";
-  const cells = Object.keys(co).sort()
-    .map((k) => `<div class="co"><span class="k">${k}</span><span class="v mono">${eur(co[k])}</span></div>`)
+// `price.countries` holds Cardmarket lows per card language, not per seller country.
+const LANGUAGES = { DE: "German", ES: "Spanish", FR: "French", IT: "Italian" };
+
+function languageGrid(price) {
+  const lows = price && price.countries;
+  if (!lows || !Object.keys(lows).length) return "";
+  const cells = Object.keys(lows).sort()
+    .map((k) => `<div class="co"><span class="k">${LANGUAGES[k] || k}</span><span class="v mono">${eur(lows[k])}</span></div>`)
     .join("");
-  return `<div><span class="k">Lowest NM by country</span><div class="co-grid">${cells}</div></div>`;
+  return `<div><span class="k">Lowest NM by card language</span><div class="co-grid">${cells}</div></div>`;
 }
 
 async function loadCards() {
@@ -151,7 +154,7 @@ function openModal(card) {
   if (p.avg7 != null) rows.push(`<div><span class="k">Cardmarket 7-day avg (EU)</span><span class="v">${eur(p.avg7)}</span></div>`);
   if (p.lowNm != null) rows.push(`<div><span class="k">Lowest offer, Near Mint (EU)</span><span class="v">${eur(p.lowNm)}</span></div>`);
   if (p.low != null) rows.push(`<div><span class="k">Cardmarket low</span><span class="v">${eur(p.low)}</span></div>`);
-  rows.push(countryGrid(p));
+  rows.push(languageGrid(p));
   if (p.available != null) rows.push(`<div><span class="k">Cardmarket offers</span><span class="v">${p.available}</span></div>`);
 
   const links = [];

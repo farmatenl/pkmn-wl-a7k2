@@ -40,7 +40,8 @@ scripts/              python data pipeline (stdlib only)
 
 Price fields on a card (`price.source` decides the modal layout):
 - `cardmarket-tcggo`: `trend` = CM **7-day average** (headline), `lowNm` = lowest NM offer,
-  `countries` = {DE,FR,ES,IT} lowest NM, `available` = offer count, `url` = deep CM link.
+  `countries` = lowest NM per card **language** {DE,FR,ES,IT} (the key name is historical),
+  `available` = offer count, `url` = deep CM link.
 - `pricecharting` / `e-pick retail`: single `trend` + explanatory `notes`.
 
 ## Hard-won facts (do not re-learn these)
@@ -50,9 +51,9 @@ Price fields on a card (`price.source` decides the modal layout):
   said €23.66. Use pokemontcg.io only for card *data* (images, IDs) and for cards TCGGO lacks.
 - **TCGGO cardmarket prices are already EUR floats.** Their docs sample shows integers that
   look like cents for *graded* prices only. Never divide by 100 for the cardmarket block.
-- TCGGO `lowest_near_mint` (global) can exceed a per-country lowest — fields have different
-  semantics; that's why the UI labels them separately instead of treating one as truth.
-- TCGGO has **no NL country field** (DE/FR/ES/IT only). True NL price = e-pick (live badge).
+- TCGGO's `lowest_near_mint_DE/FR/ES/IT` are lows per **card language**, not per seller
+  country (they differ from their own `_EU_only` variants and undercut the overall low).
+- TCGGO has no seller-country price for NL. True NL price = e-pick.
 - TCGGO via RapidAPI: BASIC plan, 30 req/min. Sleep ≥2 s between calls. Key lives in
   `~/.rapidapi_key` (chmod 600) — **never commit, never paste it in chat or logs**.
 - e-pick moved to e-pick.xyz (seen 2026-12-29). The Shopify endpoints are gone (`.js` answers

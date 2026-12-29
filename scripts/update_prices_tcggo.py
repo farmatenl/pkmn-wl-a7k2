@@ -2,7 +2,8 @@
 """Update cards.json prices from TCGGO (live Cardmarket data).
 
 Headline: 7d_average (validated against Cardmarket by the owner on 2026-08-27).
-Supplementary: lowest NM (EU-wide), per-country lowest NM (DE/FR/ES/IT).
+Supplementary: lowest NM (EU-wide) and lowest NM per card language (DE/FR/ES/IT, stored
+as `countries`; TCGGO's figures are by language, not seller country).
 Keeps PriceCharting (Chinese Cubone) and pokemontcg.io (XY-promo Manaphy).
 """
 import json, os, pathlib, time, urllib.request
