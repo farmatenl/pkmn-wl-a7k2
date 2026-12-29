@@ -103,8 +103,8 @@ Price fields on a card (`price.source` decides the modal layout):
 - Manaphy XY113 (`20260827-WA0021`) is the only card left on the stale pokemontcg.io
   source (labeled as such in the modal) — recheck when TCGGO covers XY Black Star Promos.
 - Cards on non-CM sources by design: Cubone WA0022 + Sylveon WA0051 (PriceCharting),
-  Psyduck WA0013 (e-pick retail), Lillipup WA0042 + Milcery WA0043 (manual CM visits,
-  2026-08-27 — consider re-checking on TCGGO next refresh).
+  Psyduck WA0013 (e-pick retail), Lillipup WA0042 (manual CM visit, 2026-08-27 — consider
+  re-checking on TCGGO next refresh).
 - NL-specific price exists only for cards in stock at e-pick; candidate fix: add 1–2 more NL
   webshops.
 - Weekly price refresh (rerun TCGGO fetch + `update_prices_tcggo.py` + push) is cron-ready;

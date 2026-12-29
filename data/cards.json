@@ -283,49 +283,6 @@
   }
  },
  {
-  "id": "20260629-WA0025",
-  "image": "images/IMG-20260629-WA0025.jpg",
-  "name": "Vaporeon",
-  "language": "English",
-  "priority": "high",
-  "set": "Brilliant Stars Trainer Gallery",
-  "number": "TG02",
-  "rarity": "Trainer Gallery Rare Holo",
-  "apiId": "swsh9tg-TG02",
-  "price": {
-   "trend": 21.46,
-   "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 19,
-   "lowNmLabel": "lowest offer, Near Mint (EU)",
-   "countries": {
-    "DE": 19.99,
-    "FR": 19.5,
-    "ES": 29.99,
-    "IT": 10
-   },
-   "available": 434,
-   "currency": "EUR",
-   "source": "cardmarket-tcggo",
-   "url": "https://www.tcggo.com/external/cm/4882",
-   "tcggoUrl": "https://www.tcggo.com/pokemon/brilliant-stars/vaporeon-tg02",
-   "cardmarketId": 608734,
-   "asOf": "2026-08-27"
-  },
-  "epick": {
-   "matched": true,
-   "checked": "2026-12-29",
-   "products": [
-    {
-     "url": "https://e-pick.xyz/pokemon/brs-brilliant-stars-en/vaporeon-tg02",
-     "title": "Vaporeon",
-     "price": null,
-     "available": false,
-     "condition": null
-    }
-   ]
-  }
- },
- {
   "id": "20260712-WA0013",
   "image": "images/IMG-20260712-WA0013.jpg",
   "name": "Psyduck",
@@ -789,49 +746,6 @@
   }
  },
  {
-  "id": "20260827-WA0017",
-  "image": "images/IMG-20260827-WA0017.jpg",
-  "name": "Whimsicott ex",
-  "language": "English",
-  "priority": "high",
-  "set": "White Flare",
-  "number": "165",
-  "rarity": "Special Illustration Rare",
-  "apiId": "rsv10pt5-165",
-  "price": {
-   "trend": 24.52,
-   "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 21.99,
-   "lowNmLabel": "lowest offer, Near Mint (EU)",
-   "countries": {
-    "DE": 28,
-    "FR": 30,
-    "ES": 20.85,
-    "IT": 13.5
-   },
-   "available": 158,
-   "currency": "EUR",
-   "source": "cardmarket-tcggo",
-   "url": "https://www.tcggo.com/external/cm/23423",
-   "tcggoUrl": "https://www.tcggo.com/pokemon/white-flare/whimsicott-ex-165",
-   "cardmarketId": 836207,
-   "asOf": "2026-08-27"
-  },
-  "epick": {
-   "matched": true,
-   "checked": "2026-12-29",
-   "products": [
-    {
-     "url": "https://e-pick.xyz/pokemon/wht-white-flare-en/whimsicott-ex-165-v3",
-     "title": "Whimsicott ex",
-     "price": null,
-     "available": false,
-     "condition": null
-    }
-   ]
-  }
- },
- {
   "id": "20260827-WA0018",
   "image": "images/IMG-20260827-WA0018.jpg",
   "name": "Maushold",
@@ -1152,48 +1066,6 @@
    ]
   },
   "rarity": "Special Illustration Rare"
- },
- {
-  "id": "20260606-WA0033",
-  "image": "images/IMG-20260606-WA0033.jpg",
-  "name": "Pawmot",
-  "set": "Scarlet & Violet",
-  "number": "209",
-  "language": "English",
-  "priority": "high",
-  "price": {
-   "trend": 7.11,
-   "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 7.9,
-   "lowNmLabel": "lowest offer, Near Mint (EU)",
-   "countries": {
-    "DE": 5.5,
-    "FR": 6.5,
-    "ES": 9.89,
-    "IT": 2
-   },
-   "available": 304,
-   "currency": "EUR",
-   "source": "cardmarket-tcggo",
-   "url": "https://www.tcggo.com/external/cm/3406",
-   "tcggoUrl": "https://www.tcggo.com/pokemon/scarlet-violet/pawmot-209",
-   "cardmarketId": 702505,
-   "asOf": "2026-08-27"
-  },
-  "epick": {
-   "matched": true,
-   "checked": "2026-12-29",
-   "products": [
-    {
-     "url": "https://e-pick.xyz/pokemon/svi-scarlet-violet-en/pawmot-209-v2",
-     "title": "Pawmot",
-     "price": null,
-     "available": false,
-     "condition": null
-    }
-   ]
-  },
-  "rarity": "Illustration Rare"
  },
  {
   "id": "20260606-WA0035",
@@ -1751,38 +1623,6 @@
   "rarity": "Illustration Rare"
  },
  {
-  "id": "20260606-WA0043",
-  "image": "images/IMG-20260606-WA0043.jpg",
-  "name": "Milcery",
-  "set": "Stellar Crown",
-  "number": "152",
-  "language": "English",
-  "priority": "high",
-  "price": {
-   "trend": 7.48,
-   "trendLabel": "Cardmarket 7-day average",
-   "currency": "EUR",
-   "source": "cardmarket-manual",
-   "asOf": "2026-08-27",
-   "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Milcery-V2-SCR152"
-  },
-  "epick": {
-   "matched": true,
-   "checked": "2026-12-29",
-   "products": [
-    {
-     "url": "https://e-pick.xyz/pokemon/scr-stellar-crown-en/milcery-152-v2",
-     "title": "Milcery",
-     "price": null,
-     "available": false,
-     "condition": null
-    }
-   ]
-  },
-  "notes": "Batch-2. Price from Cardmarket product page (owner-verified).",
-  "rarity": "Illustration Rare"
- },
- {
   "id": "20260606-WA0046",
   "image": "images/IMG-20260606-WA0046.jpg",
   "name": "Mega Lopunny & Jigglypuff GX",
@@ -1907,50 +1747,6 @@
   },
   "notes": "Batch-2. Ungraded $133.36 converted at USD/EUR 0.85874 (2026-08-27).",
   "rarity": "Rare Ultra"
- },
- {
-  "id": "20260629-WA0020",
-  "image": "images/IMG-20260629-WA0020.jpg",
-  "name": "Stufful",
-  "set": "Mega Evolution",
-  "number": "154",
-  "language": "English",
-  "priority": "high",
-  "price": {
-   "trend": 4.12,
-   "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 3.5,
-   "lowNmLabel": "lowest offer, Near Mint (EU)",
-   "countries": {
-    "DE": 3.9,
-    "FR": 2.99,
-    "ES": 2.9,
-    "IT": 1.28
-   },
-   "available": 463,
-   "currency": "EUR",
-   "source": "cardmarket-tcggo",
-   "url": "https://www.tcggo.com/external/cm/23973",
-   "tcggoUrl": "https://www.tcggo.com/pokemon/mega-evolution/stufful-154",
-   "cardmarketId": 851225,
-   "asOf": "2026-08-28"
-  },
-  "epick": {
-   "matched": true,
-   "checked": "2026-12-29",
-   "products": [
-    {
-     "url": "https://e-pick.xyz/pokemon/meg-mega-evolution-en/stufful-154-v2",
-     "title": "Stufful",
-     "price": null,
-     "available": false,
-     "condition": null
-    }
-   ]
-  },
-  "notes": "Batch-2.",
-  "rarity": "Illustration Rare",
-  "apiId": "me1-154"
  },
  {
   "id": "20261229-WA0001",
