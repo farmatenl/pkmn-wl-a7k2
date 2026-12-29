@@ -34,23 +34,23 @@
   "rarity": "Illustration Rare",
   "apiId": "sv10-185",
   "price": {
-   "trend": 6.97,
+   "trend": 7.28,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 5,
+   "lowNm": 8.39,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 6.5,
-    "FR": 7.37,
-    "ES": 8,
-    "IT": 3
+    "DE": 7,
+    "FR": 5.84,
+    "ES": 7.5,
+    "IT": 2.6
    },
-   "available": 602,
+   "available": 650,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/22261",
    "tcggoUrl": "https://www.tcggo.com/pokemon/destined-rivals/shaymin-185",
    "cardmarketId": 826059,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -77,23 +77,23 @@
   "rarity": "Trainer Gallery Rare Holo",
   "apiId": "swsh12pt5gg-GG05",
   "price": {
-   "trend": 24.78,
+   "trend": 20.71,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 24.95,
+   "lowNm": 19,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 24,
-    "FR": 24,
-    "ES": 27.5,
-    "IT": 9.98
+    "DE": 22.18,
+    "FR": 18.5,
+    "ES": 20,
+    "IT": 9.22
    },
-   "available": 276,
+   "available": 368,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3788",
    "tcggoUrl": "https://www.tcggo.com/pokemon/crown-zenith/lapras-gg05",
    "cardmarketId": 691884,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -120,23 +120,23 @@
   "rarity": "Rare Ultra",
   "apiId": "swsh10-161",
   "price": {
-   "trend": 71.74,
+   "trend": 52.97,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 68.5,
+   "lowNm": 52.48,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 69,
-    "FR": 70,
-    "ES": 70,
-    "IT": 29
+    "DE": 58,
+    "FR": 69.89,
+    "ES": 59,
+    "IT": 27.98
    },
-   "available": 137,
+   "available": 161,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/4609",
    "tcggoUrl": "https://www.tcggo.com/pokemon/astral-radiance/beedrill-v-161",
    "cardmarketId": 658822,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -163,23 +163,23 @@
   "rarity": "Rare Holo VSTAR",
   "apiId": "swsh12pt5-14",
   "price": {
-   "trend": 3.61,
+   "trend": 4.09,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 2.9,
+   "lowNm": 2.99,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
     "DE": 3,
-    "FR": 5,
-    "ES": 3.5,
-    "IT": 1.49
+    "FR": 4,
+    "ES": 3,
+    "IT": 1.39
    },
-   "available": 300,
+   "available": 322,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3637",
    "tcggoUrl": "https://www.tcggo.com/pokemon/crown-zenith/leafeon-vstar-14",
    "cardmarketId": 691731,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -207,23 +207,23 @@
   "rarity": "Illustration Rare",
   "apiId": "sv6pt5-67",
   "price": {
-   "trend": 29.12,
+   "trend": 29.02,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 30,
+   "lowNm": 29.99,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 29.99,
-    "FR": 25,
-    "ES": 30,
-    "IT": 11.93
+    "DE": 26,
+    "FR": 24,
+    "ES": 24.99,
+    "IT": 13.9
    },
-   "available": 227,
+   "available": 248,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/1496",
    "tcggoUrl": "https://www.tcggo.com/pokemon/shrouded-fable/horsea-67",
    "cardmarketId": 780962,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -250,23 +250,23 @@
   "rarity": "Illustration Rare",
   "apiId": "sv3pt5-175",
   "price": {
-   "trend": 57.03,
+   "trend": 47.9,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 58,
+   "lowNm": 44.99,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 46.9,
-    "FR": 47.9,
-    "ES": 60,
-    "IT": 40
+    "DE": 46.19,
+    "FR": 38,
+    "ES": 58,
+    "IT": 38
    },
-   "available": 294,
+   "available": 347,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/2671",
    "tcggoUrl": "https://www.tcggo.com/pokemon/151/psyduck-175",
    "cardmarketId": 733770,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -284,6 +284,7 @@
  },
  {
   "id": "20260712-WA0013",
+  "apiId": "me2pt5-226",
   "image": "images/IMG-20260712-WA0013.jpg",
   "name": "Psyduck",
   "language": "English",
@@ -292,15 +293,24 @@
   "number": "226/226",
   "rarity": "Illustration Rare",
   "price": {
-   "trend": 52.0,
-   "avg7": null,
-   "low": null,
+   "trend": 48.66,
+   "trendLabel": "Cardmarket 7-day average",
+   "lowNm": 44.98,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 41,
+    "FR": 43.9,
+    "ES": 31.95,
+    "IT": 14
+   },
+   "available": 693,
    "currency": "EUR",
-   "source": "e-pick retail",
-   "url": "https://e-pick.xyz/pokemon/asc-ascended-heroes-en/psyduck-226-v2",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/31677",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/ascended-heroes/psyduck-226",
+   "cardmarketId": 869837,
    "asOf": "2026-12-29"
   },
-  "notes": "Set released Aug 2026; no Cardmarket market data yet. Price shown is e-pick retail (in stock there).",
   "epick": {
    "matched": true,
    "checked": "2026-12-29",
@@ -326,23 +336,23 @@
   "rarity": "Illustration Rare",
   "apiId": "sv10-193",
   "price": {
-   "trend": 53.36,
+   "trend": 35.92,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 62,
+   "lowNm": 36.99,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 39.99,
-    "FR": 63,
-    "ES": 30,
-    "IT": 23.84
+    "DE": 36.9,
+    "FR": 40,
+    "ES": 27.95,
+    "IT": 17
    },
-   "available": 682,
+   "available": 729,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/22269",
    "tcggoUrl": "https://www.tcggo.com/pokemon/destined-rivals/mistys-psyduck-193",
    "cardmarketId": 826067,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -369,23 +379,23 @@
   "rarity": "Illustration Rare",
   "apiId": "sv3pt5-173",
   "price": {
-   "trend": 80.08,
+   "trend": 60.2,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 86.95,
+   "lowNm": 59,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 64.99,
-    "FR": 80,
-    "ES": 110,
-    "IT": 60
+    "DE": 58.5,
+    "FR": 63.9,
+    "ES": 99.99,
+    "IT": 40
    },
-   "available": 405,
+   "available": 487,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/2635",
    "tcggoUrl": "https://www.tcggo.com/pokemon/151/pikachu-173",
    "cardmarketId": 733768,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -412,15 +422,15 @@
   "rarity": "Special Illustration Rare",
   "apiId": "sv8-246",
   "price": {
-   "trend": 26.87,
+   "trend": 27.44,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 26,
+   "lowNm": 24.95,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 21,
-    "FR": 39.5,
-    "ES": 19.99,
-    "IT": 15
+    "DE": 22,
+    "FR": 33,
+    "ES": 27.5,
+    "IT": 14.45
    },
    "available": 337,
    "currency": "EUR",
@@ -428,7 +438,7 @@
    "url": "https://www.tcggo.com/external/cm/21034",
    "tcggoUrl": "https://www.tcggo.com/pokemon/surging-sparks/lisias-appeal-246",
    "cardmarketId": 794619,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -455,23 +465,23 @@
   "rarity": "Illustration Rare",
   "apiId": "sv10-203",
   "price": {
-   "trend": 20.8,
+   "trend": 14.48,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 24.95,
+   "lowNm": 17,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 16.98,
-    "FR": 34.5,
-    "ES": 15.99,
-    "IT": 9.99
+    "DE": 14.49,
+    "FR": 24.99,
+    "ES": 10,
+    "IT": 6.94
    },
-   "available": 701,
+   "available": 693,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/22279",
    "tcggoUrl": "https://www.tcggo.com/pokemon/destined-rivals/team-rockets-meowth-203",
    "cardmarketId": 826077,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -498,23 +508,23 @@
   "rarity": "Illustration Rare",
   "apiId": "rsv10pt5-96",
   "price": {
-   "trend": 32.25,
+   "trend": 25.75,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 27,
+   "lowNm": 25,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 26,
-    "FR": 36,
-    "ES": 28,
-    "IT": 25
+    "DE": 24.97,
+    "FR": 27,
+    "ES": 22,
+    "IT": 17.5
    },
-   "available": 186,
+   "available": 217,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/23354",
    "tcggoUrl": "https://www.tcggo.com/pokemon/white-flare/tepig-96",
    "cardmarketId": 836084,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -541,23 +551,23 @@
   "rarity": "Illustration Rare",
   "apiId": "zsv10pt5-129",
   "price": {
-   "trend": 34.87,
+   "trend": 27.42,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 41.99,
+   "lowNm": 30,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 30,
-    "FR": 26,
-    "ES": 25,
-    "IT": 14.99
+    "DE": 23,
+    "FR": 19.98,
+    "ES": 29,
+    "IT": 13.67
    },
-   "available": 152,
+   "available": 212,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/23214",
    "tcggoUrl": "https://www.tcggo.com/pokemon/black-bolt/dwebble-129",
    "cardmarketId": 836174,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -584,23 +594,23 @@
   "rarity": "Promo",
   "apiId": "svp-206",
   "price": {
-   "trend": 30.05,
+   "trend": 29.22,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 26.99,
+   "lowNm": 43,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 24.99,
-    "FR": 40,
-    "ES": 22.5,
-    "IT": 14
+    "DE": 18.88,
+    "FR": 26.9,
+    "ES": 22.95,
+    "IT": 16.94
    },
-   "available": 327,
+   "available": 362,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/48066",
    "tcggoUrl": "https://www.tcggo.com/pokemon/sv-black-star-promos/marnies-morpeko-1",
    "cardmarketId": 813958,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -627,23 +637,23 @@
   "rarity": "Promo",
   "apiId": "svp-88",
   "price": {
-   "trend": 26.23,
+   "trend": 26.3,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 25,
+   "lowNm": 23,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 22.5,
-    "FR": 30.9,
-    "ES": 39.99,
-    "IT": 16.88
+    "DE": 18,
+    "FR": 23,
+    "ES": 17.99,
+    "IT": 9
    },
-   "available": 837,
+   "available": 1099,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3552",
    "tcggoUrl": "https://www.tcggo.com/pokemon/sv-black-star-promos/pikachu-88",
    "cardmarketId": 751813,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -670,23 +680,23 @@
   "rarity": "Illustration Rare",
   "apiId": "sv6-187",
   "price": {
-   "trend": 38.15,
+   "trend": 32.23,
    "trendLabel": "Cardmarket 7-day average",
    "lowNm": 40,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 33,
-    "FR": 38,
-    "ES": 38,
-    "IT": 19
+    "DE": 26,
+    "FR": 24,
+    "ES": 39.95,
+    "IT": 14.9
    },
-   "available": 285,
+   "available": 361,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/1715",
    "tcggoUrl": "https://www.tcggo.com/pokemon/twilight-masquerade/chansey-187",
    "cardmarketId": 769361,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -713,23 +723,23 @@
   "rarity": "Illustration Rare",
   "apiId": "zsv10pt5-95",
   "price": {
-   "trend": 12.82,
+   "trend": 10.67,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 9.95,
+   "lowNm": 12,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 8,
-    "FR": 8.5,
-    "ES": 9.5,
-    "IT": 4
+    "DE": 11,
+    "FR": 9.9,
+    "ES": 11,
+    "IT": 5
    },
-   "available": 147,
+   "available": 184,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/23180",
    "tcggoUrl": "https://www.tcggo.com/pokemon/black-bolt/foongus-95",
    "cardmarketId": 836098,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -756,23 +766,23 @@
   "rarity": "Illustration Rare",
   "apiId": "sv2-226",
   "price": {
-   "trend": 38.34,
+   "trend": 39.25,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 55,
+   "lowNm": 47.5,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 38,
-    "FR": 28,
-    "ES": 64.98,
-    "IT": 18.99
+    "DE": 39.95,
+    "FR": 19.5,
+    "ES": 44.99,
+    "IT": 19.93
    },
-   "available": 182,
+   "available": 189,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3139",
    "tcggoUrl": "https://www.tcggo.com/pokemon/paldea-evolved/maushold-226",
    "cardmarketId": 715701,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -799,23 +809,23 @@
   "rarity": "Rare Ultra",
   "apiId": "sm10-195",
   "price": {
-   "trend": 14.52,
+   "trend": 10.2,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 20,
+   "lowNm": 24,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 15.99,
-    "FR": 14,
-    "ES": 14,
-    "IT": 6.65
+    "DE": 17,
+    "FR": 20,
+    "ES": 25,
+    "IT": 8
    },
-   "available": 62,
+   "available": 60,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/8238",
    "tcggoUrl": "https://www.tcggo.com/pokemon/unbroken-bonds/dedenne-gx-195",
    "cardmarketId": 372477,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -842,23 +852,23 @@
   "rarity": "Trainer Gallery Rare Holo",
   "apiId": "swsh12pt5gg-GG10",
   "price": {
-   "trend": 64.28,
+   "trend": 55.54,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 55,
+   "lowNm": 50,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 59.99,
-    "FR": 60,
-    "ES": 60,
-    "IT": 49.95
+    "DE": 57.99,
+    "FR": 57,
+    "ES": 49.99,
+    "IT": 44.99
    },
-   "available": 418,
+   "available": 487,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3793",
    "tcggoUrl": "https://www.tcggo.com/pokemon/crown-zenith/mew-gg10",
    "cardmarketId": 691889,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -885,14 +895,23 @@
   "rarity": "Promo",
   "apiId": "xyp-XY113",
   "price": {
-   "trend": 27.42,
-   "avg7": 27.28,
-   "low": 4.99,
+   "trend": 45.35,
+   "trendLabel": "Cardmarket 7-day average",
+   "lowNm": 55,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 333.33,
+    "FR": 18,
+    "ES": 30,
+    "IT": 19.67
+   },
+   "available": 92,
    "currency": "EUR",
-   "source": "pokemontcg.io-fallback",
-   "url": "https://prices.pokemontcg.io/cardmarket/xyp-XY113",
-   "asOf": "2026-08-27",
-   "note": "pokemontcg.io trend (may lag; not in TCGGO coverage)"
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/12138",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/xy-black-star-promos/manaphy-xy113",
+   "cardmarketId": 291576,
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": false,
@@ -908,23 +927,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 13.09,
+   "trend": 13.29,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 20,
+   "lowNm": 17,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 8.47,
-    "FR": 8,
-    "ES": 17,
-    "IT": 6
+    "DE": 8.4,
+    "FR": 6.5,
+    "ES": 17.5,
+    "IT": 5.9
    },
-   "available": 213,
+   "available": 219,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3128",
    "tcggoUrl": "https://www.tcggo.com/pokemon/paldea-evolved/tinkatuff-217",
    "cardmarketId": 715692,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -939,7 +958,8 @@
     }
    ]
   },
-  "rarity": "Illustration Rare"
+  "rarity": "Illustration Rare",
+  "apiId": "sv2-217"
  },
  {
   "id": "20260606-WA0020",
@@ -950,23 +970,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 27,
+   "trend": 27.16,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 34.9,
+   "lowNm": 23,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 24.5,
-    "FR": 23,
-    "ES": 45,
-    "IT": 15.99
+    "DE": 16,
+    "FR": 19,
+    "ES": 30,
+    "IT": 12.99
    },
-   "available": 542,
+   "available": 560,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3188",
    "tcggoUrl": "https://www.tcggo.com/pokemon/paldea-evolved/iono-269",
    "cardmarketId": 715744,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -981,7 +1001,8 @@
     }
    ]
   },
-  "rarity": "Special Illustration Rare"
+  "rarity": "Special Illustration Rare",
+  "apiId": "sv2-269"
  },
  {
   "id": "20260606-WA0021",
@@ -992,23 +1013,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 32.48,
+   "trend": 21.37,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 28.9,
+   "lowNm": 25,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 19.95,
-    "FR": 17,
-    "ES": 34,
-    "IT": 13
+    "DE": 19.5,
+    "FR": 19,
+    "ES": 29.95,
+    "IT": 12.84
    },
-   "available": 199,
+   "available": 272,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3186",
    "tcggoUrl": "https://www.tcggo.com/pokemon/paldea-evolved/tinkaton-ex-262",
    "cardmarketId": 715737,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1023,7 +1044,8 @@
     }
    ]
   },
-  "rarity": "Special Illustration Rare"
+  "rarity": "Special Illustration Rare",
+  "apiId": "sv2-262"
  },
  {
   "id": "20260606-WA0024",
@@ -1034,23 +1056,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 101.52,
+   "trend": 106.28,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 109.25,
+   "lowNm": 89.98,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 80,
-    "FR": 105,
-    "ES": 92.94,
-    "IT": 60
+    "DE": 68,
+    "FR": 85,
+    "ES": 84.95,
+    "IT": 44.79
    },
-   "available": 468,
+   "available": 531,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/22060",
    "tcggoUrl": "https://www.tcggo.com/pokemon/journey-together/lillies-clefairy-ex-184",
    "cardmarketId": 817337,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1065,7 +1087,8 @@
     }
    ]
   },
-  "rarity": "Special Illustration Rare"
+  "rarity": "Special Illustration Rare",
+  "apiId": "sv9-184"
  },
  {
   "id": "20260606-WA0035",
@@ -1076,23 +1099,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 15.55,
+   "trend": 15.23,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 15.8,
+   "lowNm": 14,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 16,
-    "FR": 17,
-    "ES": 8,
-    "IT": 6
+    "DE": 14.9,
+    "FR": 15,
+    "ES": 9,
+    "IT": 3.8
    },
-   "available": 182,
+   "available": 208,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/23349",
    "tcggoUrl": "https://www.tcggo.com/pokemon/white-flare/deerling-91",
    "cardmarketId": 836077,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1120,23 +1143,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 7.99,
+   "trend": 4.88,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 7.49,
+   "lowNm": 4,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 5.9,
-    "FR": 7.5,
-    "ES": 8.7,
-    "IT": 5.5
+    "DE": 2.99,
+    "FR": 4.68,
+    "ES": 4.99,
+    "IT": 2.99
    },
-   "available": 1322,
+   "available": 1388,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/35115",
    "tcggoUrl": "https://www.tcggo.com/pokemon/chaos-rising/froakie-88",
    "cardmarketId": 886480,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1151,7 +1174,8 @@
     }
    ]
   },
-  "rarity": "Illustration Rare"
+  "rarity": "Illustration Rare",
+  "apiId": "CRI-88"
  },
  {
   "id": "20260606-WA0041",
@@ -1162,23 +1186,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 40.96,
+   "trend": 35.36,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 41.99,
+   "lowNm": 45,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 29.99,
-    "FR": 59.99,
-    "ES": 31.5,
-    "IT": 25
+    "DE": 39.99,
+    "FR": 44,
+    "ES": 44.9,
+    "IT": 29.89
    },
-   "available": 195,
+   "available": 199,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/7575",
    "tcggoUrl": "https://www.tcggo.com/pokemon/cosmic-eclipse/piplup-239",
    "cardmarketId": 398504,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1206,23 +1230,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 8.03,
+   "trend": 8.36,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 5.95,
+   "lowNm": 6,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 7.9,
-    "FR": 8.4,
-    "ES": 13,
-    "IT": 3.8
+    "DE": 9,
+    "FR": 8,
+    "ES": 17,
+    "IT": 3.5
    },
-   "available": 200,
+   "available": 207,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/6032",
    "tcggoUrl": "https://www.tcggo.com/pokemon/shining-fates/poke-kid-70",
    "cardmarketId": 539373,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1253,23 +1277,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 125.99,
+   "trend": 120.71,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 149,
+   "lowNm": 160,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 190,
-    "FR": 95,
-    "ES": 150,
-    "IT": 139.9
+    "DE": 162.99,
+    "FR": 82,
+    "ES": 120,
+    "IT": 140
    },
-   "available": 213,
+   "available": 240,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/10827",
    "tcggoUrl": "https://www.tcggo.com/pokemon/generations/flareon-ex-rc28",
    "cardmarketId": 288537,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1297,23 +1321,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 74.06,
+   "trend": 66.29,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 85,
+   "lowNm": 99,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 90,
-    "FR": 70,
-    "ES": 50,
+    "DE": 110,
+    "FR": 85,
+    "ES": 100,
     "IT": 99
    },
-   "available": null,
+   "available": 265,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/10828",
    "tcggoUrl": "https://www.tcggo.com/pokemon/generations/pikachu-rc29",
    "cardmarketId": 288538,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1341,23 +1365,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 93.97,
+   "trend": 70.31,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 79.94,
+   "lowNm": 75,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 66.5,
-    "FR": 67,
-    "ES": 97,
-    "IT": 52
+    "DE": 51.5,
+    "FR": 59.98,
+    "ES": 69.5,
+    "IT": 43.9
    },
-   "available": 429,
+   "available": 496,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/1397",
    "tcggoUrl": "https://www.tcggo.com/pokemon/stellar-crown/bulbasaur-143",
    "cardmarketId": 785997,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1385,23 +1409,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 8.54,
+   "trend": 8.98,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 8.97,
+   "lowNm": 6,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 8.69,
-    "FR": 8.5,
-    "ES": 6.8,
-    "IT": 3
+    "DE": 7.99,
+    "FR": 7.9,
+    "ES": 5.5,
+    "IT": 3.49
    },
-   "available": 259,
+   "available": 265,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3802",
    "tcggoUrl": "https://www.tcggo.com/pokemon/crown-zenith/altaria-gg19",
    "cardmarketId": 691898,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1429,23 +1453,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 14.12,
+   "trend": 11.12,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 11,
+   "lowNm": 4.5,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 7.4,
-    "FR": 14.9,
-    "ES": 10,
-    "IT": 6.98
+    "DE": 6.5,
+    "FR": 9.9,
+    "ES": 6.9,
+    "IT": 4.9
    },
-   "available": 884,
+   "available": 1035,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/22038",
    "tcggoUrl": "https://www.tcggo.com/pokemon/journey-together/wailord-162",
    "cardmarketId": 817314,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1460,7 +1484,8 @@
     }
    ]
   },
-  "rarity": "Illustration Rare"
+  "rarity": "Illustration Rare",
+  "apiId": "sv9-162"
  },
  {
   "id": "20260827-WA0029",
@@ -1471,23 +1496,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 24.84,
+   "trend": 19.04,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 30,
+   "lowNm": 20.92,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 22,
-    "FR": 29,
-    "ES": 19.75,
-    "IT": 11.49
+    "DE": 17,
+    "FR": 21.99,
+    "ES": 18.99,
+    "IT": 6
    },
-   "available": 687,
+   "available": 834,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/22270",
    "tcggoUrl": "https://www.tcggo.com/pokemon/destined-rivals/mistys-lapras-194",
    "cardmarketId": 826068,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1502,7 +1527,8 @@
     }
    ]
   },
-  "rarity": "Illustration Rare"
+  "rarity": "Illustration Rare",
+  "apiId": "sv10-194"
  },
  {
   "id": "20260827-WA0030",
@@ -1513,23 +1539,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 6.58,
+   "trend": 7.28,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 4,
+   "lowNm": 7,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 6.1,
+    "DE": 7.5,
     "FR": 5,
-    "ES": 3.7,
-    "IT": 2.99
+    "ES": 19.99,
+    "IT": 2.8
    },
-   "available": 238,
+   "available": 220,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/1713",
    "tcggoUrl": "https://www.tcggo.com/pokemon/twilight-masquerade/applin-185",
    "cardmarketId": 769359,
-   "asOf": "2026-08-27"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1544,7 +1570,8 @@
     }
    ]
   },
-  "rarity": "Illustration Rare"
+  "rarity": "Illustration Rare",
+  "apiId": "sv6-185"
  },
  {
   "id": "20260606-WA0039",
@@ -1555,23 +1582,22 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 15.69,
+   "trend": 13.44,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 15,
+   "lowNm": 13,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 16,
-    "FR": 19.9,
-    "ES": 10.5,
-    "IT": 7.8
+    "DE": 10,
+    "ES": 11,
+    "IT": 8.5
    },
-   "available": 289,
+   "available": 320,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/3790",
    "tcggoUrl": "https://www.tcggo.com/pokemon/crown-zenith/keldeo-gg07",
    "cardmarketId": 691886,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1592,6 +1618,7 @@
  },
  {
   "id": "20260606-WA0042",
+  "apiId": "rsv10pt5-154",
   "image": "images/IMG-20260606-WA0042.jpg",
   "name": "Lillipup",
   "set": "White Flare",
@@ -1599,12 +1626,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 20.13,
+   "trend": 21.56,
    "trendLabel": "Cardmarket 7-day average",
+   "lowNm": 19.99,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 22.35,
+    "FR": 15,
+    "ES": 17.99,
+    "IT": 6
+   },
+   "available": 177,
    "currency": "EUR",
-   "source": "cardmarket-manual",
-   "asOf": "2026-08-27",
-   "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/White-Flare/Lillipup-V2-WHT154"
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/23412",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/white-flare/lillipup-154",
+   "cardmarketId": 836189,
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1619,7 +1657,7 @@
     }
    ]
   },
-  "notes": "Batch-2. Price from Cardmarket product page (owner-verified).",
+  "notes": "Batch-2.",
   "rarity": "Illustration Rare"
  },
  {
@@ -1631,23 +1669,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 46.57,
+   "trend": 36.98,
    "trendLabel": "Cardmarket 7-day average",
    "lowNm": 32,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 24.29,
-    "FR": 35.01,
-    "ES": 80,
+    "DE": 23.89,
+    "FR": 30,
+    "ES": 70,
     "IT": 25
    },
-   "available": 74,
+   "available": 73,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/7561",
    "tcggoUrl": "https://www.tcggo.com/pokemon/cosmic-eclipse/mega-lopunny-jigglypuff-gx-225",
    "cardmarketId": 408719,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1678,23 +1716,23 @@
   "language": "English",
   "priority": "high",
   "price": {
-   "trend": 134.85,
+   "trend": 139.41,
    "trendLabel": "Cardmarket 7-day average",
-   "lowNm": 296.99,
+   "lowNm": 290,
    "lowNmLabel": "lowest offer, Near Mint (EU)",
    "countries": {
-    "DE": 250,
-    "FR": 219.99,
-    "ES": 374.5,
-    "IT": 140
+    "DE": 219.99,
+    "FR": 280,
+    "ES": 275,
+    "IT": 170
    },
-   "available": 59,
+   "available": 73,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/7562",
    "tcggoUrl": "https://www.tcggo.com/pokemon/cosmic-eclipse/mega-lopunny-jigglypuff-gx-226",
    "cardmarketId": 408724,
-   "asOf": "2026-08-28"
+   "asOf": "2026-12-29"
   },
   "epick": {
    "matched": true,
@@ -1760,7 +1798,15 @@
   "price": {
    "trend": 32.78,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 25.0,
+   "lowNm": 25,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 30.99,
+    "FR": 67,
+    "ES": 41,
+    "IT": 38.99
+   },
+   "available": 782,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/48553",
@@ -1781,7 +1827,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "MEP-MEP 108"
  },
  {
@@ -1796,7 +1842,15 @@
   "price": {
    "trend": 5.25,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 6.89,
+   "lowNm": 6.89,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 3.5,
+    "FR": 3.85,
+    "ES": 8.5,
+    "IT": 1.49
+   },
+   "available": 1566,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/48533",
@@ -1817,7 +1871,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "MEP-MEP 106"
  },
  {
@@ -1832,7 +1886,15 @@
   "price": {
    "trend": 26.04,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 19.08,
+   "lowNm": 22.9,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 28,
+    "FR": 32,
+    "ES": 34.99,
+    "IT": 29
+   },
+   "available": 608,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/48529",
@@ -1853,7 +1915,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "MEP-MEP 102"
  },
  {
@@ -1868,7 +1930,15 @@
   "price": {
    "trend": 27.74,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 23.94,
+   "lowNm": 23.94,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 25,
+    "FR": 32,
+    "ES": 25.99,
+    "IT": 18
+   },
+   "available": 788,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/65675",
@@ -1889,7 +1959,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "30C-155"
  },
  {
@@ -1904,7 +1974,15 @@
   "price": {
    "trend": 64.66,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 50.0,
+   "lowNm": 50,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 51.99,
+    "FR": 85,
+    "ES": 72,
+    "IT": 66
+   },
+   "available": 618,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/48555",
@@ -1925,7 +2003,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "MEP-MEP110"
  },
  {
@@ -1940,7 +2018,15 @@
   "price": {
    "trend": 39.43,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 36.75,
+   "lowNm": 36.75,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 33,
+    "FR": 50,
+    "ES": 33,
+    "IT": 27
+   },
+   "available": 825,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/65673",
@@ -1961,7 +2047,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "30C-150"
  },
  {
@@ -1976,7 +2062,15 @@
   "price": {
    "trend": 36.3,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 29.0,
+   "lowNm": 29,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 30,
+    "FR": 42,
+    "ES": 28,
+    "IT": 28
+   },
+   "available": 874,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/65672",
@@ -1997,7 +2091,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "30C-149"
  },
  {
@@ -2012,7 +2106,15 @@
   "price": {
    "trend": 2.3,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 1.74,
+   "lowNm": 1.75,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 1.75,
+    "FR": 2,
+    "ES": 3,
+    "IT": 0.99
+   },
+   "available": 1540,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/65668",
@@ -2033,7 +2135,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "30C-145"
  },
  {
@@ -2048,7 +2150,15 @@
   "price": {
    "trend": 20.44,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 19.69,
+   "lowNm": 20,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 18.46,
+    "FR": 19.95,
+    "ES": 12,
+    "IT": 8.8
+   },
+   "available": 393,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/81874",
@@ -2069,7 +2179,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "DLR-114"
  },
  {
@@ -2119,7 +2229,15 @@
   "price": {
    "trend": 30.05,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 25.0,
+   "lowNm": 25,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 25,
+    "FR": 35,
+    "ES": 25,
+    "IT": 16
+   },
+   "available": 854,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/65674",
@@ -2140,7 +2258,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "30C-153"
  },
  {
@@ -2155,7 +2273,15 @@
   "price": {
    "trend": 3.37,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 2.0,
+   "lowNm": 2.7,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 2.85,
+    "FR": 2.99,
+    "ES": 4,
+    "IT": 1.3
+   },
+   "available": 1637,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/65667",
@@ -2176,7 +2302,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "30C-144"
  },
  {
@@ -2191,7 +2317,15 @@
   "price": {
    "trend": 2.81,
    "trendLabel": "Cardmarket 7-day average",
-   "low": 1.7,
+   "lowNm": 2,
+   "lowNmLabel": "lowest offer, Near Mint (EU)",
+   "countries": {
+    "DE": 2.2,
+    "FR": 2.5,
+    "ES": 2.15,
+    "IT": 0.95
+   },
+   "available": 1655,
    "currency": "EUR",
    "source": "cardmarket-tcggo",
    "url": "https://www.tcggo.com/external/cm/65664",
@@ -2212,7 +2346,7 @@
     }
    ]
   },
-  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "notes": "Batch-3.",
   "apiId": "30C-141"
  }
 ]

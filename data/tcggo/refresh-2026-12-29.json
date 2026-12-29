@@ -1,0 +1,7154 @@
+{
+ "data": [
+  {
+   "id": 1496,
+   "name": "Horsea",
+   "name_numbered": "Horsea 67",
+   "slug": "horsea",
+   "card_code_number": "SFA 67",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 67,
+   "hp": 60,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv6pt5-67",
+   "cardmarket_id": 780962,
+   "tcgplayer_id": 560378,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 29.99,
+     "lowest_near_mint_EU_only": 29.99,
+     "lowest_near_mint_DE": 26,
+     "lowest_near_mint_DE_EU_only": 28.5,
+     "lowest_near_mint_FR": 24,
+     "lowest_near_mint_FR_EU_only": 25,
+     "lowest_near_mint_ES": 24.99,
+     "lowest_near_mint_ES_EU_only": 24.99,
+     "lowest_near_mint_IT": 13.9,
+     "lowest_near_mint_IT_EU_only": 13.9,
+     "30d_average": 28.41,
+     "7d_average": 29.02,
+     "available_items": 248,
+     "graded": {
+      "psa": {
+       "psa10": 40,
+       "psa9": 60
+      },
+      "bgs": {
+       "bgs9": 90
+      },
+      "cgc": {
+       "cgc10": 150,
+       "cgc9": 79
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "cgc": {
+       "9": {
+        "median_price": 54.8,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "9": {
+        "median_price": 29.99,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 33.06
+    }
+   },
+   "episode": {
+    "id": 11,
+    "name": "Shrouded Fable",
+    "slug": "shrouded-fable",
+    "lang": "en",
+    "released_at": "2024-08-02",
+    "logo": "https://images.tcggo.com/tcggo/storage/1434/shrouded-fable-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63788/shrouded-fable.png",
+    "code": "SFA",
+    "cards_total": 99,
+    "cards_printed_total": 64,
+    "prices": {
+     "cardmarket": {
+      "total": 482.22,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 555.62,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 466,
+    "name": "Shinya Komatsu",
+    "slug": "shinya-komatsu"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/1502/horsea-sfa-67-shrouded-fable-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/shrouded-fable/horsea-67",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/1496",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/1496"
+   }
+  },
+  {
+   "id": 1715,
+   "name": "Chansey",
+   "name_numbered": "Chansey 187",
+   "slug": "chansey",
+   "card_code_number": "TWM 187",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 187,
+   "hp": 120,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv6-187",
+   "cardmarket_id": 769361,
+   "tcgplayer_id": 550231,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 36.39,
+     "lowest_near_mint_EU_only": 40,
+     "lowest_near_mint_DE": 26,
+     "lowest_near_mint_DE_EU_only": 26,
+     "lowest_near_mint_FR": 24,
+     "lowest_near_mint_FR_EU_only": 24,
+     "lowest_near_mint_ES": 39.95,
+     "lowest_near_mint_ES_EU_only": 39.95,
+     "lowest_near_mint_IT": 14.9,
+     "lowest_near_mint_IT_EU_only": 14.9,
+     "30d_average": 33.21,
+     "7d_average": 32.23,
+     "available_items": 361,
+     "graded": {
+      "psa": {
+       "psa10": 209,
+       "psa9": 89
+      },
+      "bgs": {
+       "bgs9": 120
+      },
+      "cgc": {
+       "cgc10": 190
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 170.67,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 76.23,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 48.07,
+        "sample_size": 1
+       },
+       "7": {
+        "median_price": 62.34,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 48.42,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 217.86,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 72.2,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 393.38,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 68.15,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 54.47,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 18.35,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 303.23,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 74.21,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 36.93
+    }
+   },
+   "episode": {
+    "id": 12,
+    "name": "Twilight Masquerade",
+    "slug": "twilight-masquerade",
+    "lang": "en",
+    "released_at": "2024-05-24",
+    "logo": "https://images.tcggo.com/tcggo/storage/1535/twilight-masquerade-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63789/twilight-masquerade.png",
+    "code": "TWM",
+    "cards_total": 226,
+    "cards_printed_total": 167,
+    "prices": {
+     "cardmarket": {
+      "total": 772.42,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 905.93,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 364,
+    "name": "Toshinao Aoki",
+    "slug": "toshinao-aoki"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/1723/chansey-twm-187-twilight-masquerade-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/twilight-masquerade/chansey-187",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/1715",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/1715"
+   }
+  },
+  {
+   "id": 2635,
+   "name": "Pikachu",
+   "name_numbered": "Pikachu 173",
+   "slug": "pikachu",
+   "card_code_number": "MEW 173",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 173,
+   "hp": 60,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv3pt5-173",
+   "cardmarket_id": 733768,
+   "tcgplayer_id": 513721,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 59,
+     "lowest_near_mint_EU_only": 59,
+     "lowest_near_mint_DE": 58.5,
+     "lowest_near_mint_DE_EU_only": 58.5,
+     "lowest_near_mint_FR": 63.9,
+     "lowest_near_mint_FR_EU_only": 63.9,
+     "lowest_near_mint_ES": 99.99,
+     "lowest_near_mint_ES_EU_only": 99.99,
+     "lowest_near_mint_IT": 40,
+     "lowest_near_mint_IT_EU_only": 40,
+     "30d_average": 60.25,
+     "7d_average": 60.2,
+     "available_items": 487,
+     "graded": {
+      "psa": {
+       "psa10": 85,
+       "psa9": 84,
+       "psa8": 79
+      },
+      "bgs": {
+       "bgs9": 120,
+       "bgs8": 99
+      },
+      "cgc": {
+       "cgc10": 250,
+       "cgc9": 130
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 103.93,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 104.72,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 49.98,
+        "sample_size": 5
+       }
+      },
+      "ars": {
+       "10": {
+        "median_price": 107.99,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 2116.27,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 115.29,
+        "sample_size": 4
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 113.97,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 46.81,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 31.64,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 120.31,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 64.87,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 50.65,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 48.7,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 50.6,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 102.96,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 126.63,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 89.99,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 44.47
+    }
+   },
+   "episode": {
+    "id": 16,
+    "name": "151",
+    "slug": "151",
+    "lang": "en",
+    "released_at": "2023-09-22",
+    "logo": "https://images.tcggo.com/tcggo/storage/2496/151-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63793/151.png",
+    "code": "MEW",
+    "cards_total": 207,
+    "cards_printed_total": 165,
+    "prices": {
+     "cardmarket": {
+      "total": 1503.78,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1437.43,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 540,
+    "name": "Hiroyuki Yamamoto",
+    "slug": "hiroyuki-yamamoto"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/2649/pikachu-mew-173-151-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/151/pikachu-173",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/2635",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/2635"
+   }
+  },
+  {
+   "id": 2671,
+   "name": "Psyduck",
+   "name_numbered": "Psyduck 175",
+   "slug": "psyduck",
+   "card_code_number": "MEW 175",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 175,
+   "hp": 70,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv3pt5-175",
+   "cardmarket_id": 733770,
+   "tcgplayer_id": 517035,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 44.99,
+     "lowest_near_mint_EU_only": 44.99,
+     "lowest_near_mint_DE": 46.19,
+     "lowest_near_mint_DE_EU_only": 46.19,
+     "lowest_near_mint_FR": 38,
+     "lowest_near_mint_FR_EU_only": 38,
+     "lowest_near_mint_ES": 58,
+     "lowest_near_mint_ES_EU_only": 58,
+     "lowest_near_mint_IT": 38,
+     "lowest_near_mint_IT_EU_only": 38,
+     "30d_average": 49.87,
+     "7d_average": 47.9,
+     "available_items": 347,
+     "graded": {
+      "psa": {
+       "psa10": 349,
+       "psa9": 499,
+       "psa8": 60
+      },
+      "bgs": {
+       "bgs9": 175
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 57.55,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 74.83,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 52.15,
+        "sample_size": 4
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 257,
+        "sample_size": 2
+       },
+       "9": {
+        "median_price": 61.38,
+        "sample_size": 4
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 80.77,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 51.85,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 33.9,
+        "sample_size": 2
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 131.63,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 91.26,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 77.71,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 64.32,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 133.22,
+        "sample_size": 2
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 179.47,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 98.12,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 45.62
+    }
+   },
+   "episode": {
+    "id": 16,
+    "name": "151",
+    "slug": "151",
+    "lang": "en",
+    "released_at": "2023-09-22",
+    "logo": "https://images.tcggo.com/tcggo/storage/2496/151-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63793/151.png",
+    "code": "MEW",
+    "cards_total": 207,
+    "cards_printed_total": 165,
+    "prices": {
+     "cardmarket": {
+      "total": 1503.78,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1437.43,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 432,
+    "name": "Whisker",
+    "slug": "whisker"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/2683/psyduck-mew-175-151-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/151/psyduck-175",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/2671",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/2671"
+   }
+  },
+  {
+   "id": 3128,
+   "name": "Tinkatuff",
+   "name_numbered": "Tinkatuff 217",
+   "slug": "tinkatuff",
+   "card_code_number": "PAL 217",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 217,
+   "hp": 90,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Stage 1",
+   "tcgid": "sv2-217",
+   "cardmarket_id": 715692,
+   "tcgplayer_id": 497620,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 17,
+     "lowest_near_mint_EU_only": 17,
+     "lowest_near_mint_DE": 8.4,
+     "lowest_near_mint_DE_EU_only": 8.4,
+     "lowest_near_mint_FR": 6.5,
+     "lowest_near_mint_FR_EU_only": 6.5,
+     "lowest_near_mint_ES": 17.5,
+     "lowest_near_mint_ES_EU_only": 17.5,
+     "lowest_near_mint_IT": 5.9,
+     "lowest_near_mint_IT_EU_only": 5.9,
+     "30d_average": 12.82,
+     "7d_average": 13.29,
+     "available_items": 219,
+     "graded": {
+      "cgc": {
+       "cgc9": 24
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 134.78,
+        "sample_size": 1
+       },
+       "9": {
+        "median_price": 24.59,
+        "sample_size": 4
+       },
+       "8": {
+        "median_price": 14.28,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 22,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "9": {
+        "median_price": 27.73,
+        "sample_size": 2
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 210.18,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 31.4,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 27.45,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 24.25,
+        "sample_size": 2
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 229.01,
+        "sample_size": 3
+       },
+       "8": {
+        "median_price": 18.99,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 26.91
+    }
+   },
+   "episode": {
+    "id": 18,
+    "name": "Paldea Evolved",
+    "slug": "paldea-evolved",
+    "lang": "en",
+    "released_at": "2023-06-09",
+    "logo": "https://images.tcggo.com/tcggo/storage/2935/paldea-evolved-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63796/paldea-evolved.png",
+    "code": "PAL",
+    "cards_total": 279,
+    "cards_printed_total": 193,
+    "prices": {
+     "cardmarket": {
+      "total": 1032.83,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1460.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 499,
+    "name": "Tika Matsuno",
+    "slug": "tika-matsuno"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3142/tinkatuff-pal-217-paldea-evolved-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/paldea-evolved/tinkatuff-217",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3128",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3128"
+   }
+  },
+  {
+   "id": 3139,
+   "name": "Maushold",
+   "name_numbered": "Maushold 226",
+   "slug": "maushold",
+   "card_code_number": "PAL 226",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 226,
+   "hp": 60,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Stage 1",
+   "tcgid": "sv2-226",
+   "cardmarket_id": 715701,
+   "tcgplayer_id": 497629,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 47.5,
+     "lowest_near_mint_EU_only": 47.5,
+     "lowest_near_mint_DE": 39.95,
+     "lowest_near_mint_DE_EU_only": 39.95,
+     "lowest_near_mint_FR": 19.5,
+     "lowest_near_mint_FR_EU_only": 19.5,
+     "lowest_near_mint_ES": 44.99,
+     "lowest_near_mint_ES_EU_only": 44.99,
+     "lowest_near_mint_IT": 19.93,
+     "lowest_near_mint_IT_EU_only": 19.93,
+     "30d_average": 38.77,
+     "7d_average": 39.25,
+     "available_items": 189,
+     "graded": {
+      "psa": {
+       "psa10": 1500
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 413.53,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 94.46,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 55.33,
+        "sample_size": 5
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 128.16,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 206.25,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 98.29,
+        "sample_size": 4
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 1833.66,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 129.24,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 88.69,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 81.37,
+        "sample_size": 3
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 815.54,
+        "sample_size": 2
+       },
+       "9": {
+        "median_price": 133.37,
+        "sample_size": 2
+       },
+       "7": {
+        "median_price": 85.44,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 74.56
+    }
+   },
+   "episode": {
+    "id": 18,
+    "name": "Paldea Evolved",
+    "slug": "paldea-evolved",
+    "lang": "en",
+    "released_at": "2023-06-09",
+    "logo": "https://images.tcggo.com/tcggo/storage/2935/paldea-evolved-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63796/paldea-evolved.png",
+    "code": "PAL",
+    "cards_total": 279,
+    "cards_printed_total": 193,
+    "prices": {
+     "cardmarket": {
+      "total": 1032.83,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1460.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 482,
+    "name": "Mizue",
+    "slug": "mizue"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3153/maushold-pal-226-paldea-evolved-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/paldea-evolved/maushold-226",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3139",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3139"
+   }
+  },
+  {
+   "id": 3552,
+   "name": "Pikachu",
+   "name_numbered": "Pikachu SVP 088",
+   "slug": "pikachu",
+   "card_code_number": "PR-SV SVP 088",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "SVP 088",
+   "hp": 70,
+   "rarity": "Promo",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "svp-88",
+   "cardmarket_id": 751813,
+   "tcgplayer_id": 542481,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 23,
+     "lowest_near_mint_EU_only": 23,
+     "lowest_near_mint_DE": 18,
+     "lowest_near_mint_DE_EU_only": 18,
+     "lowest_near_mint_FR": 23,
+     "lowest_near_mint_FR_EU_only": 23,
+     "lowest_near_mint_ES": 17.99,
+     "lowest_near_mint_ES_EU_only": 17.99,
+     "lowest_near_mint_IT": 9,
+     "lowest_near_mint_IT_EU_only": 9,
+     "30d_average": 23.77,
+     "7d_average": 26.3,
+     "available_items": 1099,
+     "graded": {
+      "psa": {
+       "psa10": 270,
+       "psa9": 39
+      },
+      "bgs": {
+       "bgs9": 45,
+       "bgs8": 43
+      },
+      "cgc": {
+       "cgc10": 89,
+       "cgc9": 55
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "cgc": {
+       "10": {
+        "median_price": 89.47,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 342.86,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 45,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 222.5,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 157.2,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 15.06
+    }
+   },
+   "episode": {
+    "id": 23,
+    "name": "SV Black Star Promos",
+    "slug": "sv-black-star-promos",
+    "lang": "en",
+    "released_at": "2023-01-01",
+    "logo": "https://images.tcggo.com/tcggo/storage/3875/scarlet-violet-black-star-promos-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63799/sv-black-star-promos.png",
+    "code": "PR-SV",
+    "cards_total": 148,
+    "cards_printed_total": 150,
+    "prices": {
+     "cardmarket": {
+      "total": 5316.74,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 7174.63,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 391,
+    "name": "saino misaki",
+    "slug": "saino-misaki"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3568/pikachu-svi-88-scarlet-violet-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/sv-black-star-promos/pikachu-88",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3552",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3552"
+   }
+  },
+  {
+   "id": 3637,
+   "name": "Leafeon VSTAR",
+   "name_numbered": "Leafeon VSTAR 14",
+   "slug": "leafeon-vstar",
+   "card_code_number": "CRZ 14",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 14,
+   "hp": 260,
+   "rarity": "Rare Holo VSTAR",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "VSTAR",
+   "tcgid": "swsh12pt5-14",
+   "cardmarket_id": 691731,
+   "tcgplayer_id": 478080,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 2.99,
+     "lowest_near_mint_EU_only": 2.99,
+     "lowest_near_mint_DE": 3,
+     "lowest_near_mint_DE_EU_only": 3,
+     "lowest_near_mint_FR": 4,
+     "lowest_near_mint_FR_EU_only": 4,
+     "lowest_near_mint_ES": 3,
+     "lowest_near_mint_ES_EU_only": 3,
+     "lowest_near_mint_IT": 1.39,
+     "lowest_near_mint_IT_EU_only": 1.39,
+     "30d_average": 4.09,
+     "7d_average": 4.09,
+     "available_items": 322,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "cgc": {
+       "10": {
+        "median_price": 39.99,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 54.98,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 16.2,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 4.49
+    }
+   },
+   "episode": {
+    "id": 21,
+    "name": "Crown Zenith",
+    "slug": "crown-zenith",
+    "lang": "en",
+    "released_at": "2023-01-20",
+    "logo": "https://images.tcggo.com/tcggo/storage/3641/crown-zenith-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/3642/crown-zenith-symbol.png",
+    "code": "CRZ",
+    "cards_total": 160,
+    "cards_printed_total": 159,
+    "prices": {
+     "cardmarket": {
+      "total": 2009.3,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1742.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 2,
+     "name": "Sword & Shield",
+     "slug": "sword-shield",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75976/conversions/SWSH_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 474,
+    "name": "PLANETA Hiiragi",
+    "slug": "planeta-hiiragi"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3656/leafeon-vstar-crz-14-crown-zenith-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/crown-zenith/leafeon-vstar-14",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3637",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3637"
+   }
+  },
+  {
+   "id": 3788,
+   "name": "Lapras",
+   "name_numbered": "Lapras GG05",
+   "slug": "lapras",
+   "card_code_number": "CRZ GG05",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "GG05",
+   "hp": 130,
+   "rarity": "Trainer Gallery Rare Holo",
+   "supertype": "Pok\u00e9mon",
+   "card_type": null,
+   "card_subtype": null,
+   "tcgid": "swsh12pt5gg-GG05",
+   "cardmarket_id": 691884,
+   "tcgplayer_id": 477049,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 19,
+     "lowest_near_mint_EU_only": 19,
+     "lowest_near_mint_DE": 22.18,
+     "lowest_near_mint_DE_EU_only": 22.18,
+     "lowest_near_mint_FR": 18.5,
+     "lowest_near_mint_FR_EU_only": 18.5,
+     "lowest_near_mint_ES": 20,
+     "lowest_near_mint_ES_EU_only": 20,
+     "lowest_near_mint_IT": 9.22,
+     "lowest_near_mint_IT_EU_only": 9.22,
+     "30d_average": 20.36,
+     "7d_average": 20.71,
+     "available_items": 368,
+     "graded": {
+      "psa": {
+       "psa10": 525,
+       "psa9": 55
+      },
+      "cgc": {
+       "cgc9": 49
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 162.65,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 34.01,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 21.71,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 43.68,
+        "sample_size": 2
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 91.15,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 30.47,
+        "sample_size": 5
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 375.99,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 48.75,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 34.84,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 17.77,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 98.12,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 243.1,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 48.62,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 14.42
+    }
+   },
+   "episode": {
+    "id": 21,
+    "name": "Crown Zenith",
+    "slug": "crown-zenith",
+    "lang": "en",
+    "released_at": "2023-01-20",
+    "logo": "https://images.tcggo.com/tcggo/storage/3641/crown-zenith-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/3642/crown-zenith-symbol.png",
+    "code": "CRZ",
+    "cards_total": 160,
+    "cards_printed_total": 159,
+    "prices": {
+     "cardmarket": {
+      "total": 2009.3,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1742.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 2,
+     "name": "Sword & Shield",
+     "slug": "sword-shield",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75976/conversions/SWSH_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 546,
+    "name": "zig",
+    "slug": "zig"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3807/lapras-crz-gg05-crown-zenith-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/crown-zenith/lapras-gg05",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3788",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3788"
+   }
+  },
+  {
+   "id": 3793,
+   "name": "Mew",
+   "name_numbered": "Mew GG10",
+   "slug": "mew",
+   "card_code_number": "CRZ GG10",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "GG10",
+   "hp": 60,
+   "rarity": "Trainer Gallery Rare Holo",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "swsh12pt5gg-GG10",
+   "cardmarket_id": 691889,
+   "tcgplayer_id": 478027,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 50,
+     "lowest_near_mint_EU_only": 50,
+     "lowest_near_mint_DE": 57.99,
+     "lowest_near_mint_DE_EU_only": 57.99,
+     "lowest_near_mint_FR": 57,
+     "lowest_near_mint_FR_EU_only": 57,
+     "lowest_near_mint_ES": 49.99,
+     "lowest_near_mint_ES_EU_only": 49.99,
+     "lowest_near_mint_IT": 44.99,
+     "lowest_near_mint_IT_EU_only": 44.99,
+     "30d_average": 57.41,
+     "7d_average": 55.54,
+     "available_items": 487,
+     "graded": {
+      "psa": {
+       "psa10": 600,
+       "psa9": 100
+      },
+      "cgc": {
+       "cgc10": 350,
+       "cgc9": 90
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 333.31,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 96.46,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 81.61,
+        "sample_size": 5
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 120.95,
+        "sample_size": 5
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 223.73,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 97.03,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 51,
+        "sample_size": 1
+       },
+       "7": {
+        "median_price": 69.99,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 614.78,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 100.78,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 64.5,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 65.72,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 145,
+        "sample_size": 3
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 640.98,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 121.3,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 79.67,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 54.32
+    }
+   },
+   "episode": {
+    "id": 21,
+    "name": "Crown Zenith",
+    "slug": "crown-zenith",
+    "lang": "en",
+    "released_at": "2023-01-20",
+    "logo": "https://images.tcggo.com/tcggo/storage/3641/crown-zenith-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/3642/crown-zenith-symbol.png",
+    "code": "CRZ",
+    "cards_total": 160,
+    "cards_printed_total": 159,
+    "prices": {
+     "cardmarket": {
+      "total": 2009.3,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1742.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 2,
+     "name": "Sword & Shield",
+     "slug": "sword-shield",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75976/conversions/SWSH_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 486,
+    "name": "Ryota Murayama",
+    "slug": "ryota-murayama"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3812/mew-crz-gg10-crown-zenith-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/crown-zenith/mew-gg10",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3793",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3793"
+   }
+  },
+  {
+   "id": 4609,
+   "name": "Beedrill V",
+   "name_numbered": "Beedrill V 161",
+   "slug": "beedrill-v",
+   "card_code_number": "ASR 161",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 161,
+   "hp": 210,
+   "rarity": "Rare Ultra",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "swsh10-161",
+   "cardmarket_id": 658822,
+   "tcgplayer_id": 272413,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 52.48,
+     "lowest_near_mint_EU_only": 52.48,
+     "lowest_near_mint_DE": 58,
+     "lowest_near_mint_DE_EU_only": 58,
+     "lowest_near_mint_FR": 69.89,
+     "lowest_near_mint_FR_EU_only": 72,
+     "lowest_near_mint_ES": 59,
+     "lowest_near_mint_ES_EU_only": 59,
+     "lowest_near_mint_IT": 27.98,
+     "lowest_near_mint_IT_EU_only": 27.98,
+     "30d_average": 54.83,
+     "7d_average": 52.97,
+     "available_items": 161,
+     "graded": {
+      "psa": {
+       "psa10": 155,
+       "psa9": 80
+      },
+      "bgs": {
+       "bgs9": 90
+      },
+      "cgc": {
+       "cgc10": 100
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 125.18,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 73.55,
+        "sample_size": 4
+       },
+       "8": {
+        "median_price": 51.83,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 726.24,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 127.5,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 69.97,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 35,
+        "sample_size": 1
+       },
+       "7": {
+        "median_price": 47.44,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 182.5,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 70,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 60.51,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 103.65,
+        "sample_size": 2
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 155.28,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 85.58,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 57.27
+    }
+   },
+   "episode": {
+    "id": 30,
+    "name": "Astral Radiance",
+    "slug": "astral-radiance",
+    "lang": "en",
+    "released_at": "2022-05-27",
+    "logo": "https://images.tcggo.com/tcggo/storage/4480/astral-radiance-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/4481/astral-radiance-symbol.png",
+    "code": "ASR",
+    "cards_total": 216,
+    "cards_printed_total": 189,
+    "prices": {
+     "cardmarket": {
+      "total": 918.52,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1022.16,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 2,
+     "name": "Sword & Shield",
+     "slug": "sword-shield",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75976/conversions/SWSH_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 406,
+    "name": "Narumi Sato",
+    "slug": "narumi-sato"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/4642/beedrill-v-asr-161-astral-radiance-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/astral-radiance/beedrill-v-161",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/4609",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/4609"
+   }
+  },
+  {
+   "id": 8238,
+   "name": "Dedenne-GX",
+   "name_numbered": "Dedenne-GX 195",
+   "slug": "dedenne-gx",
+   "card_code_number": "UNB 195",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 195,
+   "hp": 160,
+   "rarity": "Rare Ultra",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sm10-195",
+   "cardmarket_id": 372477,
+   "tcgplayer_id": 189158,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 24,
+     "lowest_near_mint_EU_only": 24,
+     "lowest_near_mint_DE": 17,
+     "lowest_near_mint_DE_EU_only": 17,
+     "lowest_near_mint_FR": 20,
+     "lowest_near_mint_FR_EU_only": 20,
+     "lowest_near_mint_ES": 25,
+     "lowest_near_mint_ES_EU_only": 25,
+     "lowest_near_mint_IT": 8,
+     "lowest_near_mint_IT_EU_only": 8,
+     "30d_average": 14.98,
+     "7d_average": 10.2,
+     "available_items": 60,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 121.52,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 91.26,
+        "sample_size": 1
+       }
+      },
+      "mnt": {
+       "9": {
+        "median_price": 16.11,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 204.06,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 45.22,
+        "sample_size": 2
+       },
+       "8": {
+        "median_price": 24.11,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 33.15
+    }
+   },
+   "episode": {
+    "id": 55,
+    "name": "Unbroken Bonds",
+    "slug": "unbroken-bonds",
+    "lang": "en",
+    "released_at": "2019-05-03",
+    "logo": "https://images.tcggo.com/tcggo/storage/8120/unbroken-bonds-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/8121/unbroken-bonds-symbol.png",
+    "code": "UNB",
+    "cards_total": 234,
+    "cards_printed_total": 214,
+    "prices": {
+     "cardmarket": {
+      "total": 4085.15,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 3907.63,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 4,
+     "name": "Sun & Moon",
+     "slug": "sun-moon",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75975/conversions/SM_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 380,
+    "name": "5ban Graphics",
+    "slug": "5ban-graphics"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/8315/dedenne-gx-unb-195-unbroken-bonds-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/unbroken-bonds/dedenne-gx-195",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/8238",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/8238"
+   }
+  },
+  {
+   "id": 21034,
+   "name": "Lisia's Appeal",
+   "name_numbered": "Lisia's Appeal 246",
+   "slug": "lisias-appeal",
+   "card_code_number": "SSP 246",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 246,
+   "hp": 0,
+   "rarity": "Special Illustration Rare",
+   "supertype": "Trainer",
+   "card_type": "Trainer",
+   "card_subtype": "Supporter",
+   "tcgid": "sv8-246",
+   "cardmarket_id": 794619,
+   "tcgplayer_id": 589990,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 24.95,
+     "lowest_near_mint_EU_only": 24.95,
+     "lowest_near_mint_DE": 22,
+     "lowest_near_mint_DE_EU_only": 22,
+     "lowest_near_mint_FR": 33,
+     "lowest_near_mint_FR_EU_only": 33,
+     "lowest_near_mint_ES": 27.5,
+     "lowest_near_mint_ES_EU_only": 27.5,
+     "lowest_near_mint_IT": 14.45,
+     "lowest_near_mint_IT_EU_only": 14.45,
+     "30d_average": 25.45,
+     "7d_average": 27.44,
+     "available_items": 337,
+     "graded": {
+      "psa": {
+       "psa9": 47
+      },
+      "bgs": {
+       "bgs9": 60
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 64.73,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 27.32,
+        "sample_size": 3
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 30.38,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 58.95,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 25.99,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 98.27,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 19.26,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 15.56,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 38.32,
+        "sample_size": 1
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 40,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 84.84,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 45.85,
+        "sample_size": 3
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 15.53
+    }
+   },
+   "episode": {
+    "id": 172,
+    "name": "Surging Sparks",
+    "slug": "surging-sparks",
+    "lang": "en",
+    "released_at": "2024-11-08",
+    "logo": "https://images.tcggo.com/tcggo/storage/20954/surging-sparks-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63786/surging-sparks.png",
+    "code": "SSP",
+    "cards_total": 252,
+    "cards_printed_total": 191,
+    "prices": {
+     "cardmarket": {
+      "total": 959.45,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 838.24,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 1246,
+    "name": "Nobusawa/Mochipuyo",
+    "slug": "nobusawamochipuyo"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/21196/lisias-appeal-ssp-246-surging-sparks.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/surging-sparks/lisias-appeal-246",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/21034",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/21034"
+   }
+  },
+  {
+   "id": 22261,
+   "name": "Shaymin",
+   "name_numbered": "Shaymin 185",
+   "slug": "shaymin",
+   "card_code_number": "DRI 185",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 185,
+   "hp": 80,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv10-185",
+   "cardmarket_id": 826059,
+   "tcgplayer_id": 632985,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 8.39,
+     "lowest_near_mint_EU_only": 8.39,
+     "lowest_near_mint_DE": 7,
+     "lowest_near_mint_DE_EU_only": 7,
+     "lowest_near_mint_FR": 5.84,
+     "lowest_near_mint_FR_EU_only": 5.84,
+     "lowest_near_mint_ES": 7.5,
+     "lowest_near_mint_ES_EU_only": 7.5,
+     "lowest_near_mint_IT": 2.6,
+     "lowest_near_mint_IT_EU_only": 2.6,
+     "30d_average": 7.48,
+     "7d_average": 7.28,
+     "available_items": 650,
+     "graded": {
+      "psa": {
+       "psa9": 30
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 65.62,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 23.16,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 26.9,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 60.68,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 14.16,
+        "sample_size": 2
+       },
+       "8": {
+        "median_price": 3.29,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 151.64,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 26.71,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 19.56,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 15.17,
+        "sample_size": 2
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 151.71,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 20.48,
+        "sample_size": 3
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 8.06
+    }
+   },
+   "episode": {
+    "id": 221,
+    "name": "Destined Rivals",
+    "slug": "destined-rivals",
+    "lang": "en",
+    "released_at": "2025-05-30",
+    "logo": "https://images.tcggo.com/tcggo/storage/22104/destined-rivals-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63782/destined-rivals.png",
+    "code": "DRI",
+    "cards_total": 244,
+    "cards_printed_total": 182,
+    "prices": {
+     "cardmarket": {
+      "total": 1299.41,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1066.54,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 782,
+    "name": "Heisuke Kitazawa",
+    "slug": "heisuke-kitazawa"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/22290/shaymin-dri-185-destined-rivals.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/destined-rivals/shaymin-185",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/22261",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/22261"
+   }
+  },
+  {
+   "id": 22269,
+   "name": "Misty's Psyduck",
+   "name_numbered": "Misty's Psyduck 193",
+   "slug": "mistys-psyduck",
+   "card_code_number": "DRI 193",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 193,
+   "hp": 70,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv10-193",
+   "cardmarket_id": 826067,
+   "tcgplayer_id": 632993,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 36.92,
+     "lowest_near_mint_EU_only": 36.99,
+     "lowest_near_mint_DE": 36.9,
+     "lowest_near_mint_DE_EU_only": 36.9,
+     "lowest_near_mint_FR": 40,
+     "lowest_near_mint_FR_EU_only": 40,
+     "lowest_near_mint_ES": 27.95,
+     "lowest_near_mint_ES_EU_only": 27.95,
+     "lowest_near_mint_IT": 17,
+     "lowest_near_mint_IT_EU_only": 17,
+     "30d_average": 40.32,
+     "7d_average": 35.92,
+     "available_items": 729,
+     "graded": {
+      "psa": {
+       "psa10": 365,
+       "psa9": 65
+      },
+      "bgs": {
+       "bgs10": 69,
+       "bgs9": 80
+      },
+      "cgc": {
+       "cgc10": 170,
+       "cgc9": 37
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 179.08,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 70.15,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 57.55,
+        "sample_size": 1
+       },
+       "7": {
+        "median_price": 59.37,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 61.79,
+        "sample_size": 5
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 154.49,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 41.86,
+        "sample_size": 5
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 284.69,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 51.29,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 41.86,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 49,
+        "sample_size": 5
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 386.21,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 92.38,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 64.62,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 36
+    }
+   },
+   "episode": {
+    "id": 221,
+    "name": "Destined Rivals",
+    "slug": "destined-rivals",
+    "lang": "en",
+    "released_at": "2025-05-30",
+    "logo": "https://images.tcggo.com/tcggo/storage/22104/destined-rivals-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63782/destined-rivals.png",
+    "code": "DRI",
+    "cards_total": 244,
+    "cards_printed_total": 182,
+    "prices": {
+     "cardmarket": {
+      "total": 1299.41,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1066.54,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 394,
+    "name": "OKACHEKE",
+    "slug": "okacheke"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/22298/mistys-psyduck-dri-193-destined-rivals.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/destined-rivals/mistys-psyduck-193",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/22269",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/22269"
+   }
+  },
+  {
+   "id": 22279,
+   "name": "Team Rocket's Meowth",
+   "name_numbered": "Team Rocket's Meowth 203",
+   "slug": "team-rockets-meowth",
+   "card_code_number": "DRI 203",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 203,
+   "hp": 70,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv10-203",
+   "cardmarket_id": 826077,
+   "tcgplayer_id": 633003,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 17,
+     "lowest_near_mint_EU_only": 17,
+     "lowest_near_mint_DE": 14.49,
+     "lowest_near_mint_DE_EU_only": 14.49,
+     "lowest_near_mint_FR": 24.99,
+     "lowest_near_mint_FR_EU_only": 24.99,
+     "lowest_near_mint_ES": 10,
+     "lowest_near_mint_ES_EU_only": 10,
+     "lowest_near_mint_IT": 6.94,
+     "lowest_near_mint_IT_EU_only": 6.94,
+     "30d_average": 16.75,
+     "7d_average": 14.48,
+     "available_items": 693,
+     "graded": {
+      "psa": {
+       "psa10": 220,
+       "psa9": 52
+      },
+      "bgs": {
+       "bgs10": 140
+      },
+      "cgc": {
+       "cgc10": 149,
+       "cgc9": 49
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 93.86,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 34.01,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 18.2,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 48.55,
+        "sample_size": 4
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 90.85,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 30.28,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 21.74,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 234.68,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 39.37,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 36.32,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 18.18,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 375.5,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 61.83,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 24.27,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 13.83
+    }
+   },
+   "episode": {
+    "id": 221,
+    "name": "Destined Rivals",
+    "slug": "destined-rivals",
+    "lang": "en",
+    "released_at": "2025-05-30",
+    "logo": "https://images.tcggo.com/tcggo/storage/22104/destined-rivals-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63782/destined-rivals.png",
+    "code": "DRI",
+    "cards_total": 244,
+    "cards_printed_total": 182,
+    "prices": {
+     "cardmarket": {
+      "total": 1299.41,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1066.54,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 410,
+    "name": "Shimaris Yukichi",
+    "slug": "shimaris-yukichi"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/22308/team-rockets-meowth-dri-203-destined-rivals.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/destined-rivals/team-rockets-meowth-203",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/22279",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/22279"
+   }
+  },
+  {
+   "id": 23180,
+   "name": "Foongus",
+   "name_numbered": "Foongus 95",
+   "slug": "foongus",
+   "card_code_number": "BLK 95",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 95,
+   "hp": 50,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "zsv10pt5-95",
+   "cardmarket_id": 836098,
+   "tcgplayer_id": 642544,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 12,
+     "lowest_near_mint_EU_only": 12,
+     "lowest_near_mint_DE": 11,
+     "lowest_near_mint_DE_EU_only": 11.66,
+     "lowest_near_mint_FR": 9.9,
+     "lowest_near_mint_FR_EU_only": 11,
+     "lowest_near_mint_ES": 11,
+     "lowest_near_mint_ES_EU_only": 11,
+     "lowest_near_mint_IT": 5,
+     "lowest_near_mint_IT_EU_only": 5,
+     "30d_average": 11.5,
+     "7d_average": 10.67,
+     "available_items": 184,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 120.22,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 11.74
+    }
+   },
+   "episode": {
+    "id": 223,
+    "name": "Black Bolt",
+    "slug": "black-bolt",
+    "lang": "en",
+    "released_at": "2025-07-18",
+    "logo": "https://images.tcggo.com/tcggo/storage/23035/black-bolt-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63780/black-bolt.png",
+    "code": "BLK",
+    "cards_total": 172,
+    "cards_printed_total": 86,
+    "prices": {
+     "cardmarket": {
+      "total": 2258.13,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 2238.42,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 770,
+    "name": "buchi",
+    "slug": "buchi"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/23149/foongus.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/black-bolt/foongus-95",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/23180",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/23180"
+   }
+  },
+  {
+   "id": 23214,
+   "name": "Dwebble",
+   "name_numbered": "Dwebble 129",
+   "slug": "dwebble",
+   "card_code_number": "BLK 129",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 129,
+   "hp": 70,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "zsv10pt5-129",
+   "cardmarket_id": 836174,
+   "tcgplayer_id": 642584,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 30,
+     "lowest_near_mint_EU_only": 30,
+     "lowest_near_mint_DE": 23,
+     "lowest_near_mint_DE_EU_only": 23,
+     "lowest_near_mint_FR": 19.98,
+     "lowest_near_mint_FR_EU_only": 19.98,
+     "lowest_near_mint_ES": 29,
+     "lowest_near_mint_ES_EU_only": 29,
+     "lowest_near_mint_IT": 13.67,
+     "lowest_near_mint_IT_EU_only": 13.67,
+     "30d_average": 28.68,
+     "7d_average": 27.42,
+     "available_items": 212,
+     "graded": {
+      "psa": {
+       "psa10": 599,
+       "psa9": 79
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 251.01,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 42.96,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 40.83,
+        "sample_size": 2
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 207.5,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 52.38,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 773.04,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 52.95,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 52.38,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 40,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "9": {
+        "median_price": 36.69,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 30.5
+    }
+   },
+   "episode": {
+    "id": 223,
+    "name": "Black Bolt",
+    "slug": "black-bolt",
+    "lang": "en",
+    "released_at": "2025-07-18",
+    "logo": "https://images.tcggo.com/tcggo/storage/23035/black-bolt-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63780/black-bolt.png",
+    "code": "BLK",
+    "cards_total": 172,
+    "cards_printed_total": 86,
+    "prices": {
+     "cardmarket": {
+      "total": 2258.13,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 2238.42,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 410,
+    "name": "Shimaris Yukichi",
+    "slug": "shimaris-yukichi"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/23183/dwebble.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/black-bolt/dwebble-129",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/23214",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/23214"
+   }
+  },
+  {
+   "id": 23354,
+   "name": "Tepig",
+   "name_numbered": "Tepig 96",
+   "slug": "tepig",
+   "card_code_number": "WHT 96",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 96,
+   "hp": 70,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "rsv10pt5-96",
+   "cardmarket_id": 836084,
+   "tcgplayer_id": 642211,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 24.61,
+     "lowest_near_mint_EU_only": 25,
+     "lowest_near_mint_DE": 24.97,
+     "lowest_near_mint_DE_EU_only": 24.97,
+     "lowest_near_mint_FR": 27,
+     "lowest_near_mint_FR_EU_only": 27,
+     "lowest_near_mint_ES": 22,
+     "lowest_near_mint_ES_EU_only": 22,
+     "lowest_near_mint_IT": 17.5,
+     "lowest_near_mint_IT_EU_only": 17.5,
+     "30d_average": 25.32,
+     "7d_average": 25.75,
+     "available_items": 217,
+     "graded": {
+      "psa": {
+       "psa10": 518,
+       "psa9": 75
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "cgc": {
+       "9": {
+        "median_price": 30,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 49.99,
+        "sample_size": 1
+       },
+       "8": {
+        "median_price": 24.53,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 18.51
+    }
+   },
+   "episode": {
+    "id": 224,
+    "name": "White Flare",
+    "slug": "white-flare",
+    "lang": "en",
+    "released_at": "2025-07-18",
+    "logo": "https://images.tcggo.com/tcggo/storage/23037/white-flare-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63781/white-flare.png",
+    "code": "WHT",
+    "cards_total": 173,
+    "cards_printed_total": 86,
+    "prices": {
+     "cardmarket": {
+      "total": 2026.94,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 2029.1,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 365,
+    "name": "Orca",
+    "slug": "orca"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/23323/tepig.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/white-flare/tepig-96",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/23354",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/23354"
+   }
+  },
+  {
+   "id": 48066,
+   "name": "Marnie's Morpeko",
+   "name_numbered": "Marnie's Morpeko SVP 206",
+   "slug": "marnies-morpeko",
+   "card_code_number": "PR-SV SVP 206",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "SVP 206",
+   "hp": null,
+   "rarity": "Promo",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": null,
+   "cardmarket_id": 813958,
+   "tcgplayer_id": 635456,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 31.99,
+     "lowest_near_mint_EU_only": 43,
+     "lowest_near_mint_DE": 18.88,
+     "lowest_near_mint_DE_EU_only": 18.88,
+     "lowest_near_mint_FR": 26.9,
+     "lowest_near_mint_FR_EU_only": 26.9,
+     "lowest_near_mint_ES": 22.95,
+     "lowest_near_mint_ES_EU_only": 22.95,
+     "lowest_near_mint_IT": 16.94,
+     "lowest_near_mint_IT_EU_only": 16.94,
+     "30d_average": 26.99,
+     "7d_average": 29.22,
+     "available_items": 362,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "9": {
+        "median_price": 47.02,
+        "sample_size": 3
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 181.68,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 405.36,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 35.73
+    }
+   },
+   "episode": {
+    "id": 23,
+    "name": "SV Black Star Promos",
+    "slug": "sv-black-star-promos",
+    "lang": "en",
+    "released_at": "2023-01-01",
+    "logo": "https://images.tcggo.com/tcggo/storage/3875/scarlet-violet-black-star-promos-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63799/sv-black-star-promos.png",
+    "code": "PR-SV",
+    "cards_total": 148,
+    "cards_printed_total": 150,
+    "prices": {
+     "cardmarket": {
+      "total": 5316.74,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 7174.63,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 452,
+    "name": "Susumu Maeya",
+    "slug": "susumu-maeya"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/36207/marnies-morpeko-pr-sv-svp-206-sv-black-star-promos.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/sv-black-star-promos/marnies-morpeko-1",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/48066",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/48066"
+   }
+  },
+  {
+   "id": 1397,
+   "name": "Bulbasaur",
+   "name_numbered": "Bulbasaur 143",
+   "slug": "bulbasaur",
+   "card_code_number": "SCR 143",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 143,
+   "hp": 70,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv7-143",
+   "cardmarket_id": 785997,
+   "tcgplayer_id": 567418,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 75,
+     "lowest_near_mint_EU_only": 75,
+     "lowest_near_mint_DE": 51.5,
+     "lowest_near_mint_DE_EU_only": 51.5,
+     "lowest_near_mint_FR": 59.98,
+     "lowest_near_mint_FR_EU_only": 59.98,
+     "lowest_near_mint_ES": 69.5,
+     "lowest_near_mint_ES_EU_only": 69.5,
+     "lowest_near_mint_IT": 43.9,
+     "lowest_near_mint_IT_EU_only": 43.9,
+     "30d_average": 65.38,
+     "7d_average": 70.31,
+     "available_items": 496,
+     "graded": {
+      "psa": {
+       "psa10": 220,
+       "psa9": 89
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 134.96,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 78.91,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 88.44,
+        "sample_size": 4
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 122.07,
+        "sample_size": 4
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 176.82,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 103.98,
+        "sample_size": 5
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 301.25,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 91.67,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 77,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 106.96,
+        "sample_size": 1
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 149.95,
+        "sample_size": 3
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 315.19,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 123.12,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 68.74
+    }
+   },
+   "episode": {
+    "id": 10,
+    "name": "Stellar Crown",
+    "slug": "stellar-crown",
+    "lang": "en",
+    "released_at": "2024-09-13",
+    "logo": "https://images.tcggo.com/tcggo/storage/1257/stellar-crown-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63787/stellar-crown.png",
+    "code": "SCR",
+    "cards_total": 175,
+    "cards_printed_total": 142,
+    "prices": {
+     "cardmarket": {
+      "total": 356.6,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 479.16,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 365,
+    "name": "Orca",
+    "slug": "orca"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/1401/bulbasaur-scr-143-stellar-crown-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/stellar-crown/bulbasaur-143",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/1397",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/1397"
+   }
+  },
+  {
+   "id": 1713,
+   "name": "Applin",
+   "name_numbered": "Applin 185",
+   "slug": "applin",
+   "card_code_number": "TWM 185",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 185,
+   "hp": 40,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv6-185",
+   "cardmarket_id": 769359,
+   "tcgplayer_id": 550229,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 7,
+     "lowest_near_mint_EU_only": 7,
+     "lowest_near_mint_DE": 7.5,
+     "lowest_near_mint_DE_EU_only": 7.5,
+     "lowest_near_mint_FR": 5,
+     "lowest_near_mint_FR_EU_only": 5,
+     "lowest_near_mint_ES": 19.99,
+     "lowest_near_mint_ES_EU_only": 19.99,
+     "lowest_near_mint_IT": 2.8,
+     "lowest_near_mint_IT_EU_only": 2.8,
+     "30d_average": 7.63,
+     "7d_average": 7.28,
+     "available_items": 220,
+     "graded": {
+      "psa": {
+       "psa10": 129,
+       "psa9": 26
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "cgc": {
+       "10": {
+        "median_price": 71.27,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 12.23,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 128.78,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 24.94,
+        "sample_size": 4
+       },
+       "8": {
+        "median_price": 23.2,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 10.63
+    }
+   },
+   "episode": {
+    "id": 12,
+    "name": "Twilight Masquerade",
+    "slug": "twilight-masquerade",
+    "lang": "en",
+    "released_at": "2024-05-24",
+    "logo": "https://images.tcggo.com/tcggo/storage/1535/twilight-masquerade-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63789/twilight-masquerade.png",
+    "code": "TWM",
+    "cards_total": 226,
+    "cards_printed_total": 167,
+    "prices": {
+     "cardmarket": {
+      "total": 772.42,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 905.93,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 367,
+    "name": "Katsunori Sato",
+    "slug": "katsunori-sato"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/1721/applin-twm-185-twilight-masquerade-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/twilight-masquerade/applin-185",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/1713",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/1713"
+   }
+  },
+  {
+   "id": 3186,
+   "name": "Tinkaton ex",
+   "name_numbered": "Tinkaton ex 262",
+   "slug": "tinkaton-ex",
+   "card_code_number": "PAL 262",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 262,
+   "hp": 300,
+   "rarity": "Special Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Stage 2",
+   "tcgid": "sv2-262",
+   "cardmarket_id": 715737,
+   "tcgplayer_id": 497681,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 25,
+     "lowest_near_mint_EU_only": 25,
+     "lowest_near_mint_DE": 19.5,
+     "lowest_near_mint_DE_EU_only": 19.5,
+     "lowest_near_mint_FR": 19,
+     "lowest_near_mint_FR_EU_only": 19,
+     "lowest_near_mint_ES": 29.95,
+     "lowest_near_mint_ES_EU_only": 29.95,
+     "lowest_near_mint_IT": 12.84,
+     "lowest_near_mint_IT_EU_only": 12.84,
+     "30d_average": 21.62,
+     "7d_average": 21.37,
+     "available_items": 272,
+     "graded": {
+      "psa": {
+       "psa10": 250,
+       "psa9": 69
+      },
+      "bgs": {
+       "bgs9": 60
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 95.23,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 46.7,
+        "sample_size": 4
+       },
+       "7": {
+        "median_price": 32.08,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 85.95,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 60.84,
+        "sample_size": 4
+       },
+       "7": {
+        "median_price": 24.5,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 260.42,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 65.41,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 48.45,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 121.37,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 159.95,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 53.52,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 39.49
+    }
+   },
+   "episode": {
+    "id": 18,
+    "name": "Paldea Evolved",
+    "slug": "paldea-evolved",
+    "lang": "en",
+    "released_at": "2023-06-09",
+    "logo": "https://images.tcggo.com/tcggo/storage/2935/paldea-evolved-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63796/paldea-evolved.png",
+    "code": "PAL",
+    "cards_total": 279,
+    "cards_printed_total": 193,
+    "prices": {
+     "cardmarket": {
+      "total": 1032.83,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1460.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 499,
+    "name": "Tika Matsuno",
+    "slug": "tika-matsuno"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3200/tinkaton-ex-pal-262-paldea-evolved-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/paldea-evolved/tinkaton-ex-262",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3186",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3186"
+   }
+  },
+  {
+   "id": 3188,
+   "name": "Iono",
+   "name_numbered": "Iono 269",
+   "slug": "iono",
+   "card_code_number": "PAL 269",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 269,
+   "hp": 0,
+   "rarity": "Special Illustration Rare",
+   "supertype": "Trainer",
+   "card_type": "Trainer",
+   "card_subtype": "Supporter",
+   "tcgid": "sv2-269",
+   "cardmarket_id": 715744,
+   "tcgplayer_id": 497689,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 23,
+     "lowest_near_mint_EU_only": 23,
+     "lowest_near_mint_DE": 16,
+     "lowest_near_mint_DE_EU_only": 16,
+     "lowest_near_mint_FR": 19,
+     "lowest_near_mint_FR_EU_only": 19,
+     "lowest_near_mint_ES": 30,
+     "lowest_near_mint_ES_EU_only": 30,
+     "lowest_near_mint_IT": 12.99,
+     "lowest_near_mint_IT_EU_only": 12.99,
+     "30d_average": 23.25,
+     "7d_average": 27.16,
+     "available_items": 560,
+     "graded": {
+      "psa": {
+       "psa10": 79,
+       "psa9": 49,
+       "psa8": 55
+      },
+      "bgs": {
+       "bgs10": 75
+      },
+      "cgc": {
+       "cgc9": 44
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 99.31,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 51,
+        "sample_size": 5
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 50.85,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 112.17,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 52.84,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 171.41,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 52.38,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 51.72,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 45.78,
+        "sample_size": 2
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 160,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 71.94,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 34.95
+    }
+   },
+   "episode": {
+    "id": 18,
+    "name": "Paldea Evolved",
+    "slug": "paldea-evolved",
+    "lang": "en",
+    "released_at": "2023-06-09",
+    "logo": "https://images.tcggo.com/tcggo/storage/2935/paldea-evolved-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63796/paldea-evolved.png",
+    "code": "PAL",
+    "cards_total": 279,
+    "cards_printed_total": 193,
+    "prices": {
+     "cardmarket": {
+      "total": 1032.83,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1460.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 512,
+    "name": "kirisAki",
+    "slug": "kirisaki"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3202/iono-pal-269-paldea-evolved-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/paldea-evolved/iono-269",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3188",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3188"
+   }
+  },
+  {
+   "id": 3790,
+   "name": "Keldeo",
+   "name_numbered": "Keldeo GG07",
+   "slug": "keldeo",
+   "card_code_number": "CRZ GG07",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "GG07",
+   "hp": 110,
+   "rarity": "Trainer Gallery Rare Holo",
+   "supertype": "Pok\u00e9mon",
+   "card_type": null,
+   "card_subtype": null,
+   "tcgid": "swsh12pt5gg-GG07",
+   "cardmarket_id": 691886,
+   "tcgplayer_id": 478024,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 13,
+     "lowest_near_mint_EU_only": 13,
+     "lowest_near_mint_DE": 10,
+     "lowest_near_mint_DE_EU_only": 10,
+     "lowest_near_mint_FR": null,
+     "lowest_near_mint_FR_EU_only": null,
+     "lowest_near_mint_ES": 11,
+     "lowest_near_mint_ES_EU_only": 11,
+     "lowest_near_mint_IT": 8.5,
+     "lowest_near_mint_IT_EU_only": 8.5,
+     "30d_average": 14.99,
+     "7d_average": 13.44,
+     "available_items": 320,
+     "graded": {
+      "cgc": {
+       "cgc9": 20
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 90.53,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 34.01,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 25.54,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 38.75,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 72.93,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 18.71,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 182.74,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 42.53,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 18.73,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 11.59,
+        "sample_size": 4
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 205.12,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 42.46,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 11.16
+    }
+   },
+   "episode": {
+    "id": 21,
+    "name": "Crown Zenith",
+    "slug": "crown-zenith",
+    "lang": "en",
+    "released_at": "2023-01-20",
+    "logo": "https://images.tcggo.com/tcggo/storage/3641/crown-zenith-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/3642/crown-zenith-symbol.png",
+    "code": "CRZ",
+    "cards_total": 160,
+    "cards_printed_total": 159,
+    "prices": {
+     "cardmarket": {
+      "total": 2009.3,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1742.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 2,
+     "name": "Sword & Shield",
+     "slug": "sword-shield",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75976/conversions/SWSH_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 382,
+    "name": "KEIICHIRO ITO",
+    "slug": "keiichiro-ito"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3809/keldeo-crz-gg07-crown-zenith-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/crown-zenith/keldeo-gg07",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3790",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3790"
+   }
+  },
+  {
+   "id": 3802,
+   "name": "Altaria",
+   "name_numbered": "Altaria GG19",
+   "slug": "altaria",
+   "card_code_number": "CRZ GG19",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "GG19",
+   "hp": 90,
+   "rarity": "Trainer Gallery Rare Holo",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Stage 1",
+   "tcgid": "swsh12pt5gg-GG19",
+   "cardmarket_id": 691898,
+   "tcgplayer_id": 475444,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 6,
+     "lowest_near_mint_EU_only": 6,
+     "lowest_near_mint_DE": 7.99,
+     "lowest_near_mint_DE_EU_only": 7.99,
+     "lowest_near_mint_FR": 7.9,
+     "lowest_near_mint_FR_EU_only": 7.9,
+     "lowest_near_mint_ES": 5.5,
+     "lowest_near_mint_ES_EU_only": 5.5,
+     "lowest_near_mint_IT": 3.49,
+     "lowest_near_mint_IT_EU_only": 3.49,
+     "30d_average": 8.52,
+     "7d_average": 8.98,
+     "available_items": 265,
+     "graded": {
+      "cgc": {
+       "cgc10": 55
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 101.31,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 24.68,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 42.72,
+        "sample_size": 5
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 279.7,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 30.5,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 18.3,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 8.29,
+        "sample_size": 1
+       }
+      },
+      "sgc": {
+       "9": {
+        "median_price": 12.2,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "9": {
+        "median_price": 13.65,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 6.71
+    }
+   },
+   "episode": {
+    "id": 21,
+    "name": "Crown Zenith",
+    "slug": "crown-zenith",
+    "lang": "en",
+    "released_at": "2023-01-20",
+    "logo": "https://images.tcggo.com/tcggo/storage/3641/crown-zenith-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/3642/crown-zenith-symbol.png",
+    "code": "CRZ",
+    "cards_total": 160,
+    "cards_printed_total": 159,
+    "prices": {
+     "cardmarket": {
+      "total": 2009.3,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1742.84,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 2,
+     "name": "Sword & Shield",
+     "slug": "sword-shield",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75976/conversions/SWSH_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 427,
+    "name": "Asako Ito",
+    "slug": "asako-ito"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/3821/altaria-crz-gg19-crown-zenith-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/crown-zenith/altaria-gg19",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/3802",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/3802"
+   }
+  },
+  {
+   "id": 6032,
+   "name": "Pok\u00e9 Kid",
+   "name_numbered": "Pok\u00e9 Kid 70",
+   "slug": "poke-kid",
+   "card_code_number": "SHF 70",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 70,
+   "hp": 0,
+   "rarity": "Rare Ultra",
+   "supertype": "Trainer",
+   "card_type": "Trainer",
+   "card_subtype": "Supporter",
+   "tcgid": "swsh45-70",
+   "cardmarket_id": 539373,
+   "tcgplayer_id": 232531,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 6,
+     "lowest_near_mint_EU_only": 6,
+     "lowest_near_mint_DE": 9,
+     "lowest_near_mint_DE_EU_only": 9,
+     "lowest_near_mint_FR": 8,
+     "lowest_near_mint_FR_EU_only": 8,
+     "lowest_near_mint_ES": 17,
+     "lowest_near_mint_ES_EU_only": 17,
+     "lowest_near_mint_IT": 3.5,
+     "lowest_near_mint_IT_EU_only": 3.5,
+     "30d_average": 8.38,
+     "7d_average": 8.36,
+     "available_items": 207,
+     "graded": {
+      "psa": {
+       "psa10": 122,
+       "psa9": 70
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "cgc": {
+       "9": {
+        "median_price": 19.71,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 117.26,
+        "sample_size": 2
+       },
+       "7": {
+        "median_price": 10.5,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "9": {
+        "median_price": 25,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 6.72
+    }
+   },
+   "episode": {
+    "id": 40,
+    "name": "Shining Fates",
+    "slug": "shining-fates",
+    "lang": "en",
+    "released_at": "2021-02-19",
+    "logo": "https://images.tcggo.com/tcggo/storage/5947/shining-fates-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63803/shining-fates.png",
+    "code": "SHF",
+    "cards_total": 73,
+    "cards_printed_total": 72,
+    "prices": {
+     "cardmarket": {
+      "total": 428.91,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 494.39,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 2,
+     "name": "Sword & Shield",
+     "slug": "sword-shield",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75976/conversions/SWSH_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 379,
+    "name": "Sanosuke Sakuma",
+    "slug": "sanosuke-sakuma"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/6082/poke-kid-shf-70-shining-fates-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/shining-fates/poke-kid-70",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/6032",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/6032"
+   }
+  },
+  {
+   "id": 7561,
+   "name": "Mega Lopunny & Jigglypuff-GX",
+   "name_numbered": "Mega Lopunny & Jigglypuff-GX 225",
+   "slug": "mega-lopunny-jigglypuff-gx",
+   "card_code_number": "CEC 225",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 225,
+   "hp": 240,
+   "rarity": "Rare Ultra",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sm12-225",
+   "cardmarket_id": 408719,
+   "tcgplayer_id": 201285,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 32,
+     "lowest_near_mint_EU_only": 32,
+     "lowest_near_mint_DE": 23.89,
+     "lowest_near_mint_DE_EU_only": 23.89,
+     "lowest_near_mint_FR": 30,
+     "lowest_near_mint_FR_EU_only": 30,
+     "lowest_near_mint_ES": 70,
+     "lowest_near_mint_ES_EU_only": 70,
+     "lowest_near_mint_IT": 25,
+     "lowest_near_mint_IT_EU_only": 25,
+     "30d_average": 49.68,
+     "7d_average": 36.98,
+     "available_items": 73,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 95.19,
+        "sample_size": 2
+       },
+       "9": {
+        "median_price": 40.8,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 55.44,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 141.81,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 276.85,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 54.46,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 51.14,
+        "sample_size": 2
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 111.88,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 44.15
+    }
+   },
+   "episode": {
+    "id": 50,
+    "name": "Cosmic Eclipse",
+    "slug": "cosmic-eclipse",
+    "lang": "en",
+    "released_at": "2019-11-01",
+    "logo": "https://images.tcggo.com/tcggo/storage/7403/cosmic-eclipse-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63809/cosmic-eclipse.png",
+    "code": "CEC",
+    "cards_total": 272,
+    "cards_printed_total": 236,
+    "prices": {
+     "cardmarket": {
+      "total": 5043.74,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 5808.92,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 4,
+     "name": "Sun & Moon",
+     "slug": "sun-moon",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75975/conversions/SM_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 371,
+    "name": "aky CG Works",
+    "slug": "aky-cg-works"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/7629/mega-lopunny-jigglypuff-gx-cec-225-cosmic-eclipse-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/cosmic-eclipse/mega-lopunny-jigglypuff-gx-225",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/7561",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/7561"
+   }
+  },
+  {
+   "id": 7562,
+   "name": "Mega Lopunny & Jigglypuff-GX",
+   "name_numbered": "Mega Lopunny & Jigglypuff-GX 226",
+   "slug": "mega-lopunny-jigglypuff-gx",
+   "card_code_number": "CEC 226",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 226,
+   "hp": 240,
+   "rarity": "Rare Ultra",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sm12-226",
+   "cardmarket_id": 408724,
+   "tcgplayer_id": 201286,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 290,
+     "lowest_near_mint_EU_only": 290,
+     "lowest_near_mint_DE": 219.99,
+     "lowest_near_mint_DE_EU_only": 219.99,
+     "lowest_near_mint_FR": 280,
+     "lowest_near_mint_FR_EU_only": 280,
+     "lowest_near_mint_ES": 275,
+     "lowest_near_mint_ES_EU_only": 275,
+     "lowest_near_mint_IT": 170,
+     "lowest_near_mint_IT_EU_only": 170,
+     "30d_average": 275.9,
+     "7d_average": 139.41,
+     "available_items": 73,
+     "graded": {
+      "psa": {
+       "psa10": 2999
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 490.03,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 255.54,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 272.09,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 479.6,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 1674.32,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 306.1,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 240.69,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 170.96,
+        "sample_size": 2
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 1695.78,
+        "sample_size": 1
+       },
+       "9": {
+        "median_price": 361.04,
+        "sample_size": 1
+       },
+       "8": {
+        "median_price": 216.34,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 252.28
+    }
+   },
+   "episode": {
+    "id": 50,
+    "name": "Cosmic Eclipse",
+    "slug": "cosmic-eclipse",
+    "lang": "en",
+    "released_at": "2019-11-01",
+    "logo": "https://images.tcggo.com/tcggo/storage/7403/cosmic-eclipse-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63809/cosmic-eclipse.png",
+    "code": "CEC",
+    "cards_total": 272,
+    "cards_printed_total": 236,
+    "prices": {
+     "cardmarket": {
+      "total": 5043.74,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 5808.92,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 4,
+     "name": "Sun & Moon",
+     "slug": "sun-moon",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75975/conversions/SM_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 440,
+    "name": "Shibuzoh.",
+    "slug": "shibuzoh"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/7631/mega-lopunny-jigglypuff-gx-cec-226-cosmic-eclipse-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/cosmic-eclipse/mega-lopunny-jigglypuff-gx-226",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/7562",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/7562"
+   }
+  },
+  {
+   "id": 7575,
+   "name": "Piplup",
+   "name_numbered": "Piplup 239",
+   "slug": "piplup",
+   "card_code_number": "CEC 239",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 239,
+   "hp": 60,
+   "rarity": "Rare Secret",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sm12-239",
+   "cardmarket_id": 398504,
+   "tcgplayer_id": 201350,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 44.99,
+     "lowest_near_mint_EU_only": 45,
+     "lowest_near_mint_DE": 39.99,
+     "lowest_near_mint_DE_EU_only": 39.99,
+     "lowest_near_mint_FR": 44,
+     "lowest_near_mint_FR_EU_only": 44,
+     "lowest_near_mint_ES": 44.9,
+     "lowest_near_mint_ES_EU_only": 44.9,
+     "lowest_near_mint_IT": 29.89,
+     "lowest_near_mint_IT_EU_only": 29.89,
+     "30d_average": 40.76,
+     "7d_average": 35.36,
+     "available_items": 199,
+     "graded": {
+      "psa": {
+       "psa9": 105
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 276.93,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 76.61,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 67.42,
+        "sample_size": 3
+       },
+       "7": {
+        "median_price": 45.84,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 109.61,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 299.99,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 80,
+        "sample_size": 5
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 982.2,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 104.99,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 59.99,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 71.65,
+        "sample_size": 2
+       }
+      },
+      "sgc": {
+       "10": {
+        "median_price": 41,
+        "sample_size": 1
+       },
+       "8": {
+        "median_price": 27.52,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 574.92,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 91.33,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 54.91,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 53.02
+    }
+   },
+   "episode": {
+    "id": 50,
+    "name": "Cosmic Eclipse",
+    "slug": "cosmic-eclipse",
+    "lang": "en",
+    "released_at": "2019-11-01",
+    "logo": "https://images.tcggo.com/tcggo/storage/7403/cosmic-eclipse-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63809/cosmic-eclipse.png",
+    "code": "CEC",
+    "cards_total": 272,
+    "cards_printed_total": 236,
+    "prices": {
+     "cardmarket": {
+      "total": 5043.74,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 5808.92,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 4,
+     "name": "Sun & Moon",
+     "slug": "sun-moon",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75975/conversions/SM_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 481,
+    "name": "Tomomi Kaneko",
+    "slug": "tomomi-kaneko"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/7643/piplup-cec-239-cosmic-eclipse-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/cosmic-eclipse/piplup-239",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/7575",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/7575"
+   }
+  },
+  {
+   "id": 10827,
+   "name": "Flareon-EX",
+   "name_numbered": "Flareon-EX RC28",
+   "slug": "flareon-ex",
+   "card_code_number": "GEN RC28",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "RC28",
+   "hp": 170,
+   "rarity": "Rare Ultra",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "g1-RC28",
+   "cardmarket_id": 288537,
+   "tcgplayer_id": 113748,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 123.05,
+     "lowest_near_mint_EU_only": 160,
+     "lowest_near_mint_DE": 162.99,
+     "lowest_near_mint_DE_EU_only": 162.99,
+     "lowest_near_mint_FR": 82,
+     "lowest_near_mint_FR_EU_only": 82,
+     "lowest_near_mint_ES": 120,
+     "lowest_near_mint_ES_EU_only": 120,
+     "lowest_near_mint_IT": 140,
+     "lowest_near_mint_IT_EU_only": 140,
+     "30d_average": 135.8,
+     "7d_average": 120.71,
+     "available_items": 240,
+     "graded": {
+      "psa": {
+       "psa10": 14000,
+       "psa9": 800,
+       "psa8": 250
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 2439.6,
+        "sample_size": 2
+       },
+       "9": {
+        "median_price": 216.12,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 156.45,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 125.91,
+        "sample_size": 5
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 578.76,
+        "sample_size": 2
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 1511.82,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 313.52,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 206.3,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 168.96,
+        "sample_size": 2
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 6067.08,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 780.66,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 318.27,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 192.17,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "9": {
+        "median_price": 150,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "8": {
+        "median_price": 268.72,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 106.13
+    }
+   },
+   "episode": {
+    "id": 75,
+    "name": "Generations",
+    "slug": "generations",
+    "lang": "en",
+    "released_at": "2016-02-22",
+    "logo": "https://images.tcggo.com/tcggo/storage/10803/generations-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63820/generations.png",
+    "code": "GEN",
+    "cards_total": 117,
+    "cards_printed_total": 83,
+    "prices": {
+     "cardmarket": {
+      "total": 1161.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1421.7,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 5,
+     "name": "XY",
+     "slug": "xy",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75977/conversions/XY_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 512,
+    "name": "kirisAki",
+    "slug": "kirisaki"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/10917/flareon-ex-gen-rc28-generations-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/generations/flareon-ex-rc28",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/10827",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/10827"
+   }
+  },
+  {
+   "id": 10828,
+   "name": "Pikachu",
+   "name_numbered": "Pikachu RC29",
+   "slug": "pikachu",
+   "card_code_number": "GEN RC29",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "RC29",
+   "hp": 60,
+   "rarity": "Rare Ultra",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "g1-RC29",
+   "cardmarket_id": 288538,
+   "tcgplayer_id": 113771,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 94.75,
+     "lowest_near_mint_EU_only": 99,
+     "lowest_near_mint_DE": 110,
+     "lowest_near_mint_DE_EU_only": 110,
+     "lowest_near_mint_FR": 85,
+     "lowest_near_mint_FR_EU_only": 85,
+     "lowest_near_mint_ES": 100,
+     "lowest_near_mint_ES_EU_only": 100,
+     "lowest_near_mint_IT": 99,
+     "lowest_near_mint_IT_EU_only": 99,
+     "30d_average": 75.08,
+     "7d_average": 66.29,
+     "available_items": 265,
+     "graded": {
+      "psa": {
+       "psa9": 750,
+       "psa8": 120
+      },
+      "bgs": {
+       "bgs9": 900
+      },
+      "cgc": {
+       "cgc9": 300
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "9": {
+        "median_price": 272.03,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 142.44,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 98.63,
+        "sample_size": 5
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 480.39,
+        "sample_size": 5
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 2775.03,
+        "sample_size": 2
+       },
+       "9": {
+        "median_price": 406.67,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 144.88,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 134.21,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 9658.79,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 610.03,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 204.06,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 139.8,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "9": {
+        "median_price": 400,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "9": {
+        "median_price": 1289.46,
+        "sample_size": 1
+       },
+       "8": {
+        "median_price": 188.6,
+        "sample_size": 1
+       },
+       "7": {
+        "median_price": 129.63,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 76.47
+    }
+   },
+   "episode": {
+    "id": 75,
+    "name": "Generations",
+    "slug": "generations",
+    "lang": "en",
+    "released_at": "2016-02-22",
+    "logo": "https://images.tcggo.com/tcggo/storage/10803/generations-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63820/generations.png",
+    "code": "GEN",
+    "cards_total": 117,
+    "cards_printed_total": 83,
+    "prices": {
+     "cardmarket": {
+      "total": 1161.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1421.7,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 5,
+     "name": "XY",
+     "slug": "xy",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75977/conversions/XY_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 484,
+    "name": "Kagemaru Himeno",
+    "slug": "kagemaru-himeno"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/10918/pikachu-gen-rc29-generations-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/generations/pikachu-rc29",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/10828",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/10828"
+   }
+  },
+  {
+   "id": 22038,
+   "name": "Wailord",
+   "name_numbered": "Wailord 162",
+   "slug": "wailord",
+   "card_code_number": "JTG 162",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 162,
+   "hp": 240,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Stage 1",
+   "tcgid": "sv9-162",
+   "cardmarket_id": 817314,
+   "tcgplayer_id": 623589,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 4.5,
+     "lowest_near_mint_EU_only": 4.5,
+     "lowest_near_mint_DE": 6.5,
+     "lowest_near_mint_DE_EU_only": 6.5,
+     "lowest_near_mint_FR": 9.9,
+     "lowest_near_mint_FR_EU_only": 9.9,
+     "lowest_near_mint_ES": 6.9,
+     "lowest_near_mint_ES_EU_only": 6.9,
+     "lowest_near_mint_IT": 4.9,
+     "lowest_near_mint_IT_EU_only": 4.9,
+     "30d_average": 9.75,
+     "7d_average": 11.12,
+     "available_items": 1035,
+     "graded": {
+      "psa": {
+       "psa10": 189,
+       "psa9": 29
+      },
+      "bgs": {
+       "bgs9": 40
+      },
+      "cgc": {
+       "cgc10": 300
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 59.06,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 22.49,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 17.53,
+        "sample_size": 2
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 17.5,
+        "sample_size": 3
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 36.01,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 24.01,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 9.6,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 165,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 26.82,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 15,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 12.5,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "9": {
+        "median_price": 14,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 150,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 31.35,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 9.5,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 7.74
+    }
+   },
+   "episode": {
+    "id": 220,
+    "name": "Journey Together",
+    "slug": "journey-together",
+    "lang": "en",
+    "released_at": "2025-03-28",
+    "logo": "https://images.tcggo.com/tcggo/storage/38753/jtg_logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63783/journey-together.png",
+    "code": "JTG",
+    "cards_total": 190,
+    "cards_printed_total": 159,
+    "prices": {
+     "cardmarket": {
+      "total": 345.99,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 318.31,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 367,
+    "name": "Katsunori Sato",
+    "slug": "katsunori-sato"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/22064/wailord-jtg-162-journey-together.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/journey-together/wailord-162",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/22038",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/22038"
+   }
+  },
+  {
+   "id": 22060,
+   "name": "Lillie's Clefairy ex",
+   "name_numbered": "Lillie's Clefairy ex 184",
+   "slug": "lillies-clefairy-ex",
+   "card_code_number": "JTG 184",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 184,
+   "hp": 190,
+   "rarity": "Special Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv9-184",
+   "cardmarket_id": 817337,
+   "tcgplayer_id": 623611,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 89.98,
+     "lowest_near_mint_EU_only": 89.98,
+     "lowest_near_mint_DE": 68,
+     "lowest_near_mint_DE_EU_only": 68,
+     "lowest_near_mint_FR": 85,
+     "lowest_near_mint_FR_EU_only": 85,
+     "lowest_near_mint_ES": 84.95,
+     "lowest_near_mint_ES_EU_only": 84.95,
+     "lowest_near_mint_IT": 44.79,
+     "lowest_near_mint_IT_EU_only": 44.79,
+     "30d_average": 95.67,
+     "7d_average": 106.28,
+     "available_items": 531,
+     "graded": {
+      "psa": {
+       "psa10": 299,
+       "psa9": 99
+      },
+      "bgs": {
+       "bgs9": 115,
+       "bgs8": 210
+      },
+      "cgc": {
+       "cgc10": 500,
+       "cgc9": 155
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 170.04,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 136.14,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 120.29,
+        "sample_size": 1
+       },
+       "7": {
+        "median_price": 168.24,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 732.03,
+        "sample_size": 3
+       },
+       "9": {
+        "median_price": 157.94,
+        "sample_size": 2
+       },
+       "8": {
+        "median_price": 160,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 131.01,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 111.11,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 113.15,
+        "sample_size": 2
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 373.41,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 105.79,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 89.71,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 122.05,
+        "sample_size": 3
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 340.65,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 92.77,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 147.68,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 66.76
+    }
+   },
+   "episode": {
+    "id": 220,
+    "name": "Journey Together",
+    "slug": "journey-together",
+    "lang": "en",
+    "released_at": "2025-03-28",
+    "logo": "https://images.tcggo.com/tcggo/storage/38753/jtg_logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63783/journey-together.png",
+    "code": "JTG",
+    "cards_total": 190,
+    "cards_printed_total": 159,
+    "prices": {
+     "cardmarket": {
+      "total": 345.99,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 318.31,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 452,
+    "name": "Susumu Maeya",
+    "slug": "susumu-maeya"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/22086/lillies-clefairy-ex-jtg-184-journey-together.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/journey-together/lillies-clefairy-ex-184",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/22060",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/22060"
+   }
+  },
+  {
+   "id": 22270,
+   "name": "Misty's Lapras",
+   "name_numbered": "Misty's Lapras 194",
+   "slug": "mistys-lapras",
+   "card_code_number": "DRI 194",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 194,
+   "hp": 110,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "sv10-194",
+   "cardmarket_id": 826068,
+   "tcgplayer_id": 632994,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 19.69,
+     "lowest_near_mint_EU_only": 20.92,
+     "lowest_near_mint_DE": 17,
+     "lowest_near_mint_DE_EU_only": 17,
+     "lowest_near_mint_FR": 21.99,
+     "lowest_near_mint_FR_EU_only": 21.99,
+     "lowest_near_mint_ES": 18.99,
+     "lowest_near_mint_ES_EU_only": 18.99,
+     "lowest_near_mint_IT": 6,
+     "lowest_near_mint_IT_EU_only": 6,
+     "30d_average": 20.82,
+     "7d_average": 19.04,
+     "available_items": 834,
+     "graded": {
+      "psa": {
+       "psa10": 260,
+       "psa9": 38
+      },
+      "cgc": {
+       "cgc10": 75,
+       "cgc8": 44
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 111.56,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 43.21,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 32.08,
+        "sample_size": 5
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 46.8,
+        "sample_size": 5
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 146.25,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 32.9,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 26.41,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 267.11,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 56.06,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 31.48,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 36.51,
+        "sample_size": 5
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 340.1,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 79,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 36.62,
+        "sample_size": 4
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 15.75
+    }
+   },
+   "episode": {
+    "id": 221,
+    "name": "Destined Rivals",
+    "slug": "destined-rivals",
+    "lang": "en",
+    "released_at": "2025-05-30",
+    "logo": "https://images.tcggo.com/tcggo/storage/22104/destined-rivals-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63782/destined-rivals.png",
+    "code": "DRI",
+    "cards_total": 244,
+    "cards_printed_total": 182,
+    "prices": {
+     "cardmarket": {
+      "total": 1299.41,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 1066.54,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 365,
+    "name": "Orca",
+    "slug": "orca"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/22299/mistys-lapras-dri-194-destined-rivals.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/destined-rivals/mistys-lapras-194",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/22270",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/22270"
+   }
+  },
+  {
+   "id": 23349,
+   "name": "Deerling",
+   "name_numbered": "Deerling 91",
+   "slug": "deerling",
+   "card_code_number": "WHT 91",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 91,
+   "hp": 70,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "rsv10pt5-91",
+   "cardmarket_id": 836077,
+   "tcgplayer_id": 642206,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 14,
+     "lowest_near_mint_EU_only": 14,
+     "lowest_near_mint_DE": 14.9,
+     "lowest_near_mint_DE_EU_only": 14.9,
+     "lowest_near_mint_FR": 15,
+     "lowest_near_mint_FR_EU_only": 15,
+     "lowest_near_mint_ES": 9,
+     "lowest_near_mint_ES_EU_only": 9,
+     "lowest_near_mint_IT": 3.8,
+     "lowest_near_mint_IT_EU_only": 3.8,
+     "30d_average": 14.93,
+     "7d_average": 15.23,
+     "available_items": 208,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 60.49,
+        "sample_size": 2
+       },
+       "9": {
+        "median_price": 24.37,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "9": {
+        "median_price": 28.3,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 13.73
+    }
+   },
+   "episode": {
+    "id": 224,
+    "name": "White Flare",
+    "slug": "white-flare",
+    "lang": "en",
+    "released_at": "2025-07-18",
+    "logo": "https://images.tcggo.com/tcggo/storage/23037/white-flare-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63781/white-flare.png",
+    "code": "WHT",
+    "cards_total": 173,
+    "cards_printed_total": 86,
+    "prices": {
+     "cardmarket": {
+      "total": 2026.94,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 2029.1,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 446,
+    "name": "takashi shiraishi",
+    "slug": "takashi-shiraishi"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/23318/deerling.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/white-flare/deerling-91",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/23349",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/23349"
+   }
+  },
+  {
+   "id": 35115,
+   "name": "Froakie",
+   "name_numbered": "Froakie 88",
+   "slug": "froakie",
+   "card_code_number": "CRI 88",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 88,
+   "hp": null,
+   "rarity": "Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "CRI-88",
+   "cardmarket_id": 886480,
+   "tcgplayer_id": 693489,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 4,
+     "lowest_near_mint_EU_only": 4,
+     "lowest_near_mint_DE": 2.99,
+     "lowest_near_mint_DE_EU_only": 3.79,
+     "lowest_near_mint_FR": 4.68,
+     "lowest_near_mint_FR_EU_only": 4.68,
+     "lowest_near_mint_ES": 4.99,
+     "lowest_near_mint_ES_EU_only": 4.99,
+     "lowest_near_mint_IT": 2.99,
+     "lowest_near_mint_IT_EU_only": 2.99,
+     "30d_average": 4.89,
+     "7d_average": 4.88,
+     "available_items": 1388,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 31.97,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 17.01,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 94,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 24.99,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 96.84,
+        "sample_size": 1
+       },
+       "9": {
+        "median_price": 24.5,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 3.42
+    }
+   },
+   "episode": {
+    "id": 413,
+    "name": "Chaos Rising",
+    "slug": "chaos-rising",
+    "lang": "en",
+    "released_at": "2026-05-22",
+    "logo": "https://images.tcggo.com/tcggo/storage/33952/Chaos-Rising.logo.431.webp",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63832/chaos-rising.png",
+    "code": "CRI",
+    "cards_total": 122,
+    "cards_printed_total": 86,
+    "prices": {
+     "cardmarket": {
+      "total": 398.18,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 346.87,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 452,
+    "name": "Susumu Maeya",
+    "slug": "susumu-maeya"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/35938/froakie.webp",
+   "tcggo_url": "https://www.tcggo.com/pokemon/chaos-rising/froakie-88",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/35115",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/35115"
+   }
+  },
+  {
+   "id": 48529,
+   "name": "Victini",
+   "name_numbered": "Victini MEP 102",
+   "slug": "victini",
+   "card_code_number": "MEP 102",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "MEP 102",
+   "hp": null,
+   "rarity": "Promo",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": null,
+   "tcgid": "MEP-MEP 102",
+   "cardmarket_id": 895613,
+   "tcgplayer_id": 713286,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 19.08,
+     "lowest_near_mint_EU_only": 22.9,
+     "lowest_near_mint_DE": 28,
+     "lowest_near_mint_DE_EU_only": 28,
+     "lowest_near_mint_FR": 32,
+     "lowest_near_mint_FR_EU_only": 33.7,
+     "lowest_near_mint_ES": 34.99,
+     "lowest_near_mint_ES_EU_only": 34.99,
+     "lowest_near_mint_IT": 29,
+     "lowest_near_mint_IT_EU_only": 29,
+     "30d_average": 26.69,
+     "7d_average": 26.04,
+     "available_items": 608,
+     "graded": []
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 16.97
+    }
+   },
+   "episode": {
+    "id": 412,
+    "name": "MEP Black Star Promos",
+    "slug": "mep-black-star-promos",
+    "lang": "en",
+    "released_at": "2025-09-26",
+    "logo": "https://images.tcggo.com/tcggo/storage/33951/300px-Black_Star_Promos_Symbol.png",
+    "symbol": null,
+    "code": "MEP",
+    "cards_total": 0,
+    "cards_printed_total": 0,
+    "prices": {
+     "cardmarket": {
+      "total": 2996.64,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 3702.12,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 417,
+    "name": "satoma",
+    "slug": "satoma"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/36773/victini-mep-mep-102-mep-black-star-promos.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/mep-black-star-promos/victini-34",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/48529",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/48529"
+   }
+  },
+  {
+   "id": 48533,
+   "name": "Ditto",
+   "name_numbered": "Ditto MEP 106",
+   "slug": "ditto",
+   "card_code_number": "MEP 106",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "MEP 106",
+   "hp": null,
+   "rarity": "Promo",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": null,
+   "tcgid": "MEP-MEP 106",
+   "cardmarket_id": 895619,
+   "tcgplayer_id": 713287,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 6.89,
+     "lowest_near_mint_EU_only": 6.89,
+     "lowest_near_mint_DE": 3.5,
+     "lowest_near_mint_DE_EU_only": 3.5,
+     "lowest_near_mint_FR": 3.85,
+     "lowest_near_mint_FR_EU_only": 3.9,
+     "lowest_near_mint_ES": 8.5,
+     "lowest_near_mint_ES_EU_only": 8.5,
+     "lowest_near_mint_IT": 1.49,
+     "lowest_near_mint_IT_EU_only": 1.49,
+     "30d_average": 5.86,
+     "7d_average": 5.25,
+     "available_items": 1566,
+     "graded": []
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 12.36
+    }
+   },
+   "episode": {
+    "id": 412,
+    "name": "MEP Black Star Promos",
+    "slug": "mep-black-star-promos",
+    "lang": "en",
+    "released_at": "2025-09-26",
+    "logo": "https://images.tcggo.com/tcggo/storage/33951/300px-Black_Star_Promos_Symbol.png",
+    "symbol": null,
+    "code": "MEP",
+    "cards_total": 0,
+    "cards_printed_total": 0,
+    "prices": {
+     "cardmarket": {
+      "total": 2996.64,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 3702.12,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 361,
+    "name": "Ounishi",
+    "slug": "ounishi"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/36777/ditto-mep-mep-106-mep-black-star-promos.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/mep-black-star-promos/ditto-23",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/48533",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/48533"
+   }
+  },
+  {
+   "id": 48553,
+   "name": "Espeon ex",
+   "name_numbered": "Espeon ex MEP 108",
+   "slug": "espeon-ex",
+   "card_code_number": "MEP 108",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "MEP 108",
+   "hp": null,
+   "rarity": "Promo",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": null,
+   "tcgid": "MEP-MEP 108",
+   "cardmarket_id": 895616,
+   "tcgplayer_id": 713258,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 25,
+     "lowest_near_mint_EU_only": 25,
+     "lowest_near_mint_DE": 30.99,
+     "lowest_near_mint_DE_EU_only": 30.99,
+     "lowest_near_mint_FR": 67,
+     "lowest_near_mint_FR_EU_only": 67,
+     "lowest_near_mint_ES": 41,
+     "lowest_near_mint_ES_EU_only": 41,
+     "lowest_near_mint_IT": 38.99,
+     "lowest_near_mint_IT_EU_only": 38.99,
+     "30d_average": 39.86,
+     "7d_average": 32.78,
+     "available_items": 782,
+     "graded": []
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 24.44
+    }
+   },
+   "episode": {
+    "id": 412,
+    "name": "MEP Black Star Promos",
+    "slug": "mep-black-star-promos",
+    "lang": "en",
+    "released_at": "2025-09-26",
+    "logo": "https://images.tcggo.com/tcggo/storage/33951/300px-Black_Star_Promos_Symbol.png",
+    "symbol": null,
+    "code": "MEP",
+    "cards_total": 0,
+    "cards_printed_total": 0,
+    "prices": {
+     "cardmarket": {
+      "total": 2996.64,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 3702.12,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 470,
+    "name": "REND",
+    "slug": "rend"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/36797/espeon-ex-mep-mep-108-mep-black-star-promos.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/mep-black-star-promos/espeon-ex-1",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/48553",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/48553"
+   }
+  },
+  {
+   "id": 48555,
+   "name": "Umbreon ex",
+   "name_numbered": "Umbreon ex MEP 110",
+   "slug": "umbreon-ex",
+   "card_code_number": "MEP 110",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "MEP 110",
+   "hp": null,
+   "rarity": "Promo",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": null,
+   "tcgid": "MEP-MEP110",
+   "cardmarket_id": 895618,
+   "tcgplayer_id": 713259,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 50,
+     "lowest_near_mint_EU_only": 50,
+     "lowest_near_mint_DE": 51.99,
+     "lowest_near_mint_DE_EU_only": 51.99,
+     "lowest_near_mint_FR": 85,
+     "lowest_near_mint_FR_EU_only": 85,
+     "lowest_near_mint_ES": 72,
+     "lowest_near_mint_ES_EU_only": 72,
+     "lowest_near_mint_IT": 66,
+     "lowest_near_mint_IT_EU_only": 66,
+     "30d_average": 69.7,
+     "7d_average": 64.66,
+     "available_items": 618,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 237.94,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 42.7
+    }
+   },
+   "episode": {
+    "id": 412,
+    "name": "MEP Black Star Promos",
+    "slug": "mep-black-star-promos",
+    "lang": "en",
+    "released_at": "2025-09-26",
+    "logo": "https://images.tcggo.com/tcggo/storage/33951/300px-Black_Star_Promos_Symbol.png",
+    "symbol": null,
+    "code": "MEP",
+    "cards_total": 0,
+    "cards_printed_total": 0,
+    "prices": {
+     "cardmarket": {
+      "total": 2996.64,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 3702.12,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 470,
+    "name": "REND",
+    "slug": "rend"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/36799/umbreon-ex-mep-mep110-mep-black-star-promos.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/mep-black-star-promos/umbreon-ex-1",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/48555",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/48555"
+   }
+  },
+  {
+   "id": 65664,
+   "name": "Galarian Meowth",
+   "name_numbered": "Galarian Meowth 141",
+   "slug": "galarian-meowth",
+   "card_code_number": "30C 141",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 141,
+   "hp": null,
+   "rarity": "Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "30C-141",
+   "cardmarket_id": 907749,
+   "tcgplayer_id": 716226,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 1.7,
+     "lowest_near_mint_EU_only": 2,
+     "lowest_near_mint_DE": 2.2,
+     "lowest_near_mint_DE_EU_only": 2.2,
+     "lowest_near_mint_FR": 2.5,
+     "lowest_near_mint_FR_EU_only": 2.5,
+     "lowest_near_mint_ES": 2.15,
+     "lowest_near_mint_ES_EU_only": 2.15,
+     "lowest_near_mint_IT": 0.95,
+     "lowest_near_mint_IT_EU_only": 0.95,
+     "30d_average": 3.02,
+     "7d_average": 2.81,
+     "available_items": 1655,
+     "graded": []
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 2.14
+    }
+   },
+   "episode": {
+    "id": 431,
+    "name": "30th Celebration",
+    "slug": "30th-celebration",
+    "lang": "en",
+    "released_at": "2026-09-16",
+    "logo": "https://images.tcggo.com/tcggo/storage/36628/30thcelebration.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63830/30th-celebration.png",
+    "code": "30C",
+    "cards_total": 128,
+    "cards_printed_total": 128,
+    "prices": {
+     "cardmarket": {
+      "total": 9592.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 9884.21,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 374,
+    "name": "OKUBO",
+    "slug": "okubo"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/78942/galarian-meowth-30c-141-30th-celebration.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/30th-celebration/galarian-meowth-5",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/65664",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/65664"
+   }
+  },
+  {
+   "id": 65667,
+   "name": "Meowth",
+   "name_numbered": "Meowth 144",
+   "slug": "meowth",
+   "card_code_number": "30C 144",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 144,
+   "hp": null,
+   "rarity": "Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "30C-144",
+   "cardmarket_id": 907751,
+   "tcgplayer_id": 714358,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 2,
+     "lowest_near_mint_EU_only": 2.7,
+     "lowest_near_mint_DE": 2.85,
+     "lowest_near_mint_DE_EU_only": 2.85,
+     "lowest_near_mint_FR": 2.99,
+     "lowest_near_mint_FR_EU_only": 2.99,
+     "lowest_near_mint_ES": 4,
+     "lowest_near_mint_ES_EU_only": 4,
+     "lowest_near_mint_IT": 1.3,
+     "lowest_near_mint_IT_EU_only": 1.3,
+     "30d_average": 3.61,
+     "7d_average": 3.37,
+     "available_items": 1637,
+     "graded": []
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 3.25
+    }
+   },
+   "episode": {
+    "id": 431,
+    "name": "30th Celebration",
+    "slug": "30th-celebration",
+    "lang": "en",
+    "released_at": "2026-09-16",
+    "logo": "https://images.tcggo.com/tcggo/storage/36628/30thcelebration.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63830/30th-celebration.png",
+    "code": "30C",
+    "cards_total": 128,
+    "cards_printed_total": 128,
+    "prices": {
+     "cardmarket": {
+      "total": 9592.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 9884.21,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 374,
+    "name": "OKUBO",
+    "slug": "okubo"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/78943/meowth-30c-144-30th-celebration.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/30th-celebration/meowth-29",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/65667",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/65667"
+   }
+  },
+  {
+   "id": 65668,
+   "name": "Hisuian Zorua",
+   "name_numbered": "Hisuian Zorua 145",
+   "slug": "hisuian-zorua",
+   "card_code_number": "30C 145",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 145,
+   "hp": null,
+   "rarity": "Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "30C-145",
+   "cardmarket_id": 907752,
+   "tcgplayer_id": 696686,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 1.74,
+     "lowest_near_mint_EU_only": 1.75,
+     "lowest_near_mint_DE": 1.75,
+     "lowest_near_mint_DE_EU_only": 1.75,
+     "lowest_near_mint_FR": 2,
+     "lowest_near_mint_FR_EU_only": 2.5,
+     "lowest_near_mint_ES": 3,
+     "lowest_near_mint_ES_EU_only": 3,
+     "lowest_near_mint_IT": 0.99,
+     "lowest_near_mint_IT_EU_only": 0.99,
+     "30d_average": 2.49,
+     "7d_average": 2.3,
+     "available_items": 1540,
+     "graded": []
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 1.62
+    }
+   },
+   "episode": {
+    "id": 431,
+    "name": "30th Celebration",
+    "slug": "30th-celebration",
+    "lang": "en",
+    "released_at": "2026-09-16",
+    "logo": "https://images.tcggo.com/tcggo/storage/36628/30thcelebration.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63830/30th-celebration.png",
+    "code": "30C",
+    "cards_total": 128,
+    "cards_printed_total": 128,
+    "prices": {
+     "cardmarket": {
+      "total": 9592.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 9884.21,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 507,
+    "name": "0313",
+    "slug": "0313"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/60070/hisuian-zorua-30c-145-30th-celebration.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/30th-celebration/hisuian-zorua-3",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/65668",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/65668"
+   }
+  },
+  {
+   "id": 65672,
+   "name": "Pikachu ex",
+   "name_numbered": "Pikachu ex 149",
+   "slug": "pikachu-ex",
+   "card_code_number": "30C 149",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 149,
+   "hp": null,
+   "rarity": "Special Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "30C-149",
+   "cardmarket_id": 907756,
+   "tcgplayer_id": 712953,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 29,
+     "lowest_near_mint_EU_only": 29,
+     "lowest_near_mint_DE": 30,
+     "lowest_near_mint_DE_EU_only": 30,
+     "lowest_near_mint_FR": 42,
+     "lowest_near_mint_FR_EU_only": 43,
+     "lowest_near_mint_ES": 28,
+     "lowest_near_mint_ES_EU_only": 28,
+     "lowest_near_mint_IT": 28,
+     "lowest_near_mint_IT_EU_only": 28,
+     "30d_average": 37.12,
+     "7d_average": 36.3,
+     "available_items": 874,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 83.99,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 51.14,
+        "sample_size": 1
+       },
+       "8": {
+        "median_price": 45.02,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 354.27,
+        "sample_size": 2
+       },
+       "9": {
+        "median_price": 41.07,
+        "sample_size": 2
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 196.53,
+        "sample_size": 3
+       },
+       "9": {
+        "median_price": 78.59,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 215,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 122.56,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 190,
+        "sample_size": 5
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 26.74
+    }
+   },
+   "episode": {
+    "id": 431,
+    "name": "30th Celebration",
+    "slug": "30th-celebration",
+    "lang": "en",
+    "released_at": "2026-09-16",
+    "logo": "https://images.tcggo.com/tcggo/storage/36628/30thcelebration.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63830/30th-celebration.png",
+    "code": "30C",
+    "cards_total": 128,
+    "cards_printed_total": 128,
+    "prices": {
+     "cardmarket": {
+      "total": 9592.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 9884.21,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 454,
+    "name": "kantaro",
+    "slug": "kantaro"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/60075/pikachu-ex-30c-149-30th-celebration.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/30th-celebration/pikachu-ex-4",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/65672",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/65672"
+   }
+  },
+  {
+   "id": 65673,
+   "name": "Pikachu ex",
+   "name_numbered": "Pikachu ex 150",
+   "slug": "pikachu-ex",
+   "card_code_number": "30C 150",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 150,
+   "hp": null,
+   "rarity": "Special Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "30C-150",
+   "cardmarket_id": 907757,
+   "tcgplayer_id": 712954,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 36.75,
+     "lowest_near_mint_EU_only": 36.75,
+     "lowest_near_mint_DE": 33,
+     "lowest_near_mint_DE_EU_only": 33,
+     "lowest_near_mint_FR": 50,
+     "lowest_near_mint_FR_EU_only": 50,
+     "lowest_near_mint_ES": 33,
+     "lowest_near_mint_ES_EU_only": 33,
+     "lowest_near_mint_IT": 27,
+     "lowest_near_mint_IT_EU_only": 27,
+     "30d_average": 42.26,
+     "7d_average": 39.43,
+     "available_items": 825,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 109.54,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 52.7,
+        "sample_size": 2
+       },
+       "8": {
+        "median_price": 38.31,
+        "sample_size": 1
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 500,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 85,
+        "sample_size": 2
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 131.01,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 45,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 299.62,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 120.41,
+        "sample_size": 4
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 191,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 121.54,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 30.43
+    }
+   },
+   "episode": {
+    "id": 431,
+    "name": "30th Celebration",
+    "slug": "30th-celebration",
+    "lang": "en",
+    "released_at": "2026-09-16",
+    "logo": "https://images.tcggo.com/tcggo/storage/36628/30thcelebration.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63830/30th-celebration.png",
+    "code": "30C",
+    "cards_total": 128,
+    "cards_printed_total": 128,
+    "prices": {
+     "cardmarket": {
+      "total": 9592.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 9884.21,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 454,
+    "name": "kantaro",
+    "slug": "kantaro"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/60077/pikachu-ex-30c-150-30th-celebration.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/30th-celebration/pikachu-ex-5",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/65673",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/65673"
+   }
+  },
+  {
+   "id": 65674,
+   "name": "Sylveon ex",
+   "name_numbered": "Sylveon ex 153",
+   "slug": "sylveon-ex",
+   "card_code_number": "30C 153",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 153,
+   "hp": null,
+   "rarity": "Special Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Stage 1",
+   "tcgid": "30C-153",
+   "cardmarket_id": 907758,
+   "tcgplayer_id": 716231,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 25,
+     "lowest_near_mint_EU_only": 25,
+     "lowest_near_mint_DE": 25,
+     "lowest_near_mint_DE_EU_only": 25,
+     "lowest_near_mint_FR": 35,
+     "lowest_near_mint_FR_EU_only": 37,
+     "lowest_near_mint_ES": 25,
+     "lowest_near_mint_ES_EU_only": 25,
+     "lowest_near_mint_IT": 16,
+     "lowest_near_mint_IT_EU_only": 16,
+     "30d_average": 29.25,
+     "7d_average": 30.05,
+     "available_items": 854,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 80.49,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 36.73,
+        "sample_size": 3
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 241.25,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 30,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 100.14,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 165,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 48,
+        "sample_size": 5
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 124.99,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 67.5,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 26.11
+    }
+   },
+   "episode": {
+    "id": 431,
+    "name": "30th Celebration",
+    "slug": "30th-celebration",
+    "lang": "en",
+    "released_at": "2026-09-16",
+    "logo": "https://images.tcggo.com/tcggo/storage/36628/30thcelebration.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63830/30th-celebration.png",
+    "code": "30C",
+    "cards_total": 128,
+    "cards_printed_total": 128,
+    "prices": {
+     "cardmarket": {
+      "total": 9592.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 9884.21,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 522,
+    "name": "You Iribi",
+    "slug": "you-iribi"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/60079/sylveon-ex-30c-153-30th-celebration.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/30th-celebration/sylveon-ex-1",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/65674",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/65674"
+   }
+  },
+  {
+   "id": 65675,
+   "name": "Jirachi ex",
+   "name_numbered": "Jirachi ex 155",
+   "slug": "jirachi-ex",
+   "card_code_number": "30C 155",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 155,
+   "hp": null,
+   "rarity": "Special Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "30C-155",
+   "cardmarket_id": 907759,
+   "tcgplayer_id": 716232,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 23.94,
+     "lowest_near_mint_EU_only": 23.94,
+     "lowest_near_mint_DE": 25,
+     "lowest_near_mint_DE_EU_only": 25,
+     "lowest_near_mint_FR": 32,
+     "lowest_near_mint_FR_EU_only": 32,
+     "lowest_near_mint_ES": 25.99,
+     "lowest_near_mint_ES_EU_only": 25.99,
+     "lowest_near_mint_IT": 18,
+     "lowest_near_mint_IT_EU_only": 18,
+     "30d_average": 27.32,
+     "7d_average": 27.74,
+     "available_items": 788,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 59.94,
+        "sample_size": 5
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 234.99,
+        "sample_size": 4
+       },
+       "9": {
+        "median_price": 34,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 86,
+        "sample_size": 5
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 160,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 60,
+        "sample_size": 2
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 159.95,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 60.72,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 22.04
+    }
+   },
+   "episode": {
+    "id": 431,
+    "name": "30th Celebration",
+    "slug": "30th-celebration",
+    "lang": "en",
+    "released_at": "2026-09-16",
+    "logo": "https://images.tcggo.com/tcggo/storage/36628/30thcelebration.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63830/30th-celebration.png",
+    "code": "30C",
+    "cards_total": 128,
+    "cards_printed_total": 128,
+    "prices": {
+     "cardmarket": {
+      "total": 9592.77,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 9884.21,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 434,
+    "name": "AKIRA EGAWA",
+    "slug": "akira-egawa"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/60080/jirachi-ex-30c-155-30th-celebration.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/30th-celebration/jirachi-ex",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/65675",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/65675"
+   }
+  },
+  {
+   "id": 81874,
+   "name": "Eevee",
+   "name_numbered": "Eevee 114",
+   "slug": "eevee",
+   "card_code_number": "DLR 114",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 114,
+   "hp": null,
+   "rarity": "Illustration Rare",
+   "supertype": null,
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "DLR-114",
+   "cardmarket_id": 918953,
+   "tcgplayer_id": 726565,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 19.69,
+     "lowest_near_mint_EU_only": 20,
+     "lowest_near_mint_DE": 18.46,
+     "lowest_near_mint_DE_EU_only": 19.99,
+     "lowest_near_mint_FR": 19.95,
+     "lowest_near_mint_FR_EU_only": 23,
+     "lowest_near_mint_ES": 12,
+     "lowest_near_mint_ES_EU_only": 12,
+     "lowest_near_mint_IT": 8.8,
+     "lowest_near_mint_IT_EU_only": 8.8,
+     "30d_average": 20.27,
+     "7d_average": 20.44,
+     "available_items": 393,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 107.19,
+        "sample_size": 1
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 162.6,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 15.19
+    }
+   },
+   "episode": {
+    "id": 437,
+    "name": "Delta Reign",
+    "slug": "delta-reign",
+    "lang": "en",
+    "released_at": "2026-11-06",
+    "logo": "https://images.tcggo.com/tcggo/storage/40198/deltareignlogo.png",
+    "symbol": null,
+    "code": "DLR",
+    "cards_total": 0,
+    "cards_printed_total": 0,
+    "prices": {
+     "cardmarket": {
+      "total": 654.99,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 650.78,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 456,
+    "name": "Hideki Ishikawa",
+    "slug": "hideki-ishikawa"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/89064/eevee-dlr-114-delta-reign.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/delta-reign/eevee-68",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/81874",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/81874"
+   }
+  },
+  {
+   "id": 12138,
+   "name": "Manaphy",
+   "name_numbered": "Manaphy XY113",
+   "slug": "manaphy",
+   "card_code_number": "PR-XY XY113",
+   "type": "singles",
+   "lang": "en",
+   "card_number": "XY113",
+   "hp": 70,
+   "rarity": "Promo",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "xyp-XY113",
+   "cardmarket_id": 291576,
+   "tcgplayer_id": 118861,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 47.52,
+     "lowest_near_mint_EU_only": 55,
+     "lowest_near_mint_DE": 333.33,
+     "lowest_near_mint_DE_EU_only": 333.33,
+     "lowest_near_mint_FR": 18,
+     "lowest_near_mint_FR_EU_only": 18,
+     "lowest_near_mint_ES": 30,
+     "lowest_near_mint_ES_EU_only": 30,
+     "lowest_near_mint_IT": 19.67,
+     "lowest_near_mint_IT_EU_only": 19.67,
+     "30d_average": 43.9,
+     "7d_average": 45.35,
+     "available_items": 92,
+     "graded": {
+      "psa": {
+       "psa8": 60
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "9": {
+        "median_price": 105.43,
+        "sample_size": 2
+       },
+       "8": {
+        "median_price": 55.19,
+        "sample_size": 2
+       }
+      },
+      "bgs": {
+       "9": {
+        "median_price": 125,
+        "sample_size": 1
+       }
+      },
+      "cgc": {
+       "9": {
+        "median_price": 43,
+        "sample_size": 3
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 3084.61,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 626.81,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 164.63,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 66.74,
+        "sample_size": 5
+       }
+      },
+      "tag": {
+       "8": {
+        "median_price": 63.83,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 40.54
+    }
+   },
+   "episode": {
+    "id": 90,
+    "name": "XY Black Star Promos",
+    "slug": "xy-black-star-promos",
+    "lang": "en",
+    "released_at": "2013-10-12",
+    "logo": "https://images.tcggo.com/tcggo/storage/12538/xy-black-star-promos-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63732/xy-black-star-promos.png",
+    "code": "PR-XY",
+    "cards_total": 216,
+    "cards_printed_total": 211,
+    "prices": {
+     "cardmarket": {
+      "total": 14968.23,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 11537.23,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 5,
+     "name": "XY",
+     "slug": "xy",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75977/conversions/XY_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 402,
+    "name": "Hitoshi Ariga",
+    "slug": "hitoshi-ariga"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/12225/manaphy-xy-xy113-xy-pokemon.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/xy-black-star-promos/manaphy-xy113",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/12138",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/12138"
+   }
+  },
+  {
+   "id": 23412,
+   "name": "Lillipup",
+   "name_numbered": "Lillipup 154",
+   "slug": "lillipup",
+   "card_code_number": "WHT 154",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 154,
+   "hp": 60,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "rsv10pt5-154",
+   "cardmarket_id": 836189,
+   "tcgplayer_id": 642268,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 19.99,
+     "lowest_near_mint_EU_only": 19.99,
+     "lowest_near_mint_DE": 22.35,
+     "lowest_near_mint_DE_EU_only": 22.35,
+     "lowest_near_mint_FR": 15,
+     "lowest_near_mint_FR_EU_only": 15.99,
+     "lowest_near_mint_ES": 17.99,
+     "lowest_near_mint_ES_EU_only": 17.99,
+     "lowest_near_mint_IT": 6,
+     "lowest_near_mint_IT_EU_only": 6,
+     "30d_average": 19.33,
+     "7d_average": 21.56,
+     "available_items": 177,
+     "graded": {
+      "psa": {
+       "psa10": 292
+      }
+     }
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 99.21,
+        "sample_size": 3
+       },
+       "9": {
+        "median_price": 36.32,
+        "sample_size": 5
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 121.31,
+        "sample_size": 3
+       },
+       "9": {
+        "median_price": 21.25,
+        "sample_size": 2
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 340.12,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 39.37,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 22.28,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 25.25,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 200,
+        "sample_size": 3
+       },
+       "9": {
+        "median_price": 32.96,
+        "sample_size": 2
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 21.37
+    }
+   },
+   "episode": {
+    "id": 224,
+    "name": "White Flare",
+    "slug": "white-flare",
+    "lang": "en",
+    "released_at": "2025-07-18",
+    "logo": "https://images.tcggo.com/tcggo/storage/23037/white-flare-logo.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63781/white-flare.png",
+    "code": "WHT",
+    "cards_total": 173,
+    "cards_printed_total": 86,
+    "prices": {
+     "cardmarket": {
+      "total": 2026.94,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 2029.1,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 1,
+     "name": "Scarlet & Violet",
+     "slug": "scarlet-violet",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75974/conversions/SV_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 406,
+    "name": "Narumi Sato",
+    "slug": "narumi-sato"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/23381/lillipup.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/white-flare/lillipup-154",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/23412",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/23412"
+   }
+  },
+  {
+   "id": 31677,
+   "name": "Psyduck",
+   "name_numbered": "Psyduck 226",
+   "slug": "psyduck",
+   "card_code_number": "ASC 226",
+   "type": "singles",
+   "lang": "en",
+   "card_number": 226,
+   "hp": 70,
+   "rarity": "Illustration Rare",
+   "supertype": "Pok\u00e9mon",
+   "card_type": "Pok\u00e9mon",
+   "card_subtype": "Basic",
+   "tcgid": "me2pt5-226",
+   "cardmarket_id": 869837,
+   "tcgplayer_id": 676038,
+   "prices": {
+    "cardmarket": {
+     "currency": "EUR",
+     "lowest_near_mint": 44,
+     "lowest_near_mint_EU_only": 44.98,
+     "lowest_near_mint_DE": 41,
+     "lowest_near_mint_DE_EU_only": 41,
+     "lowest_near_mint_FR": 43.9,
+     "lowest_near_mint_FR_EU_only": 43.9,
+     "lowest_near_mint_ES": 31.95,
+     "lowest_near_mint_ES_EU_only": 31.95,
+     "lowest_near_mint_IT": 14,
+     "lowest_near_mint_IT_EU_only": 14,
+     "30d_average": 48.8,
+     "7d_average": 48.66,
+     "available_items": 693,
+     "graded": []
+    },
+    "ebay": {
+     "currency": "USD",
+     "graded": {
+      "ace": {
+       "10": {
+        "median_price": 89.43,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 53.91,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 89.61,
+        "sample_size": 5
+       }
+      },
+      "bgs": {
+       "10": {
+        "median_price": 1020.73,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 37.55,
+        "sample_size": 5
+       }
+      },
+      "cgc": {
+       "10": {
+        "median_price": 104.77,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 50,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 23,
+        "sample_size": 4
+       }
+      },
+      "psa": {
+       "10": {
+        "median_price": 234.26,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 58.94,
+        "sample_size": 5
+       },
+       "8": {
+        "median_price": 50,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 38,
+        "sample_size": 5
+       }
+      },
+      "sgc": {
+       "9": {
+        "median_price": 29,
+        "sample_size": 1
+       }
+      },
+      "tag": {
+       "10": {
+        "median_price": 180,
+        "sample_size": 5
+       },
+       "9": {
+        "median_price": 63,
+        "sample_size": 5
+       },
+       "7": {
+        "median_price": 27,
+        "sample_size": 1
+       }
+      }
+     }
+    },
+    "tcg_player": {
+     "currency": "EUR",
+     "market_price": 34.55
+    }
+   },
+   "episode": {
+    "id": 396,
+    "name": "Ascended Heroes",
+    "slug": "ascended-heroes",
+    "lang": "en",
+    "released_at": "2026-01-30",
+    "logo": "https://images.tcggo.com/tcggo/storage/34000/ascended_heroes.png",
+    "symbol": "https://images.tcggo.com/tcggo/storage/63834/ascended-heroes.png",
+    "code": "ASC",
+    "cards_total": 295,
+    "cards_printed_total": 217,
+    "prices": {
+     "cardmarket": {
+      "total": 3216.05,
+      "currency": "EUR"
+     },
+     "tcgplayer": {
+      "total": 2748.62,
+      "currency": "EUR"
+     }
+    },
+    "game": {
+     "name": "Pok\u00e9mon",
+     "slug": "pokemon"
+    },
+    "series": {
+     "id": 17,
+     "name": "Mega Evolution",
+     "slug": "mega-evolution",
+     "lang": "en",
+     "logo": "https://images.tcggo.com/tcggo/storage/75971/conversions/ME_era-small.webp"
+    }
+   },
+   "artist": {
+    "id": 470,
+    "name": "REND",
+    "slug": "rend"
+   },
+   "image": "https://images.tcggo.com/tcggo/storage/31898/psyduck-asc-226-ascended-heroes.png",
+   "tcggo_url": "https://www.tcggo.com/pokemon/ascended-heroes/psyduck-226",
+   "links": {
+    "cardmarket": "https://www.tcggo.com/external/cm/31677",
+    "tcgplayer": "https://www.tcggo.com/external/tcgplayer/31677"
+   }
+  }
+ ]
+}

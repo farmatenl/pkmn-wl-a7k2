@@ -32,7 +32,7 @@ def norm_num(s):
 
 
 def full_price(rec):
-    """Build the full price block from a TCGGO record (same shape as update_prices_tcggo)."""
+    """Build the full price block from a TCGGO record (same shape as refresh_prices.py)."""
     cm = rec["prices"]["cardmarket"]
     countries = {}
     for k, v in cm.items():

@@ -32,9 +32,9 @@ scripts/              python data pipeline (stdlib only, except update_epick_sto
 1. `scripts/write_cards.py` — regenerates `data/cards.json` from `cards.raw.json` +
    verified API picks (PICKS table = visually disambiguated matchings). Rerunning it
    **overwrites** later price updates, so prefer the targeted scripts below.
-2. `scripts/update_prices_tcggo.py` — applies TCGGO (live Cardmarket) prices onto
-   cards.json using `data/tcggo/*.json` evidence files. Keeps PriceCharting for the
-   Chinese card and pokemontcg.io for XY promos (not in TCGGO).
+2. `uv run scripts/refresh_prices.py` — fresh Cardmarket prices from the TCGGO API
+   (~4 requests), evidence in `data/tcggo/refresh-<date>.json`. Leaves PriceCharting and
+   non-English cards alone. Run it, commit, push.
 3. `uv run scripts/update_epick_stock.py` — rewrites every card's `epick` block from
    e-pick.xyz (headless browser, ~3 min). Run it, commit, push; the page shows the date.
 
@@ -54,8 +54,12 @@ Price fields on a card (`price.source` decides the modal layout):
 - TCGGO's `lowest_near_mint_DE/FR/ES/IT` are lows per **card language**, not per seller
   country (they differ from their own `_EU_only` variants and undercut the overall low).
 - TCGGO has no seller-country price for NL. True NL price = e-pick.
-- TCGGO via RapidAPI: BASIC plan, 30 req/min. Sleep ≥2 s between calls. Key lives in
-  `~/.rapidapi_key` (chmod 600) — **never commit, never paste it in chat or logs**.
+- TCGGO via RapidAPI: BASIC plan, 100 req/day then billed per request, 30 req/min (sleep
+  ≥2 s). Key lives in `~/.rapidapi_key` (chmod 600) — **never commit, never paste it in
+  chat or logs**. The key is made per RapidAPI app (app → Authorization).
+- TCGGO paths on RapidAPI drop the docs' `/v1/tcgapi` prefix (`/pokemon/cards?ids=…`, max
+  20 ids). A wrong or unsubscribed key says 403 "not subscribed"; the Japanese/Chinese
+  catalog needs an Ultra plan (403 `japanese_catalog`, fails the whole batch).
 - e-pick.xyz (moved from Shopify, seen 2026-12-29) sends no CORS headers and has a bot check:
   the page cannot check stock live, plain HTTP clients get 429, a headless browser passes.
   Product images and SKUs are Cardmarket ids. Graded slabs share the card's page, so only
@@ -92,20 +96,14 @@ Price fields on a card (`price.source` decides the modal layout):
 
 ## Known open items
 
-- Batch-3 (`20261229-*`) is priced from public TCGGO card pages, not the API: 7-day average and
-  Cardmarket low only (`data/tcggo/web-batch3.json`, `scripts/add_batch3.py`). The key in
-  `~/.rapidapi_key` answered 403 "not subscribed" on 2026-12-29.
-- e-pick stock is only as fresh as the last `update_epick_stock.py` run (not scheduled).
+- Azurill (`20261229-WA0010`, Japanese) keeps its 2026-12-29 price from the public TCGGO
+  page (`data/tcggo/web-batch3.json`): the BASIC plan cannot query the Japanese catalog.
 - **Resolved 2026-08-28:** the 5 identity-flagged cards (WA0035/41/55/58/65) were
   photo-re-verified by the owner (names were right, set/numbers wrong — see
   `scripts/resolve_identity_round2.py`) and re-priced from fresh TCGGO evidence
   (`fetch_tcggo_round3.py` + `apply_round3.py`). 41/47 cards now full-tier.
-- Manaphy XY113 (`20260827-WA0021`) is the only card left on the stale pokemontcg.io
-  source (labeled as such in the modal) — recheck when TCGGO covers XY Black Star Promos.
-- Cards on non-CM sources by design: Cubone WA0022 + Sylveon WA0051 (PriceCharting),
-  Psyduck WA0013 (e-pick retail), Lillipup WA0042 (manual CM visit, 2026-08-27 — consider
-  re-checking on TCGGO next refresh).
+- Cards on non-CM sources by design: Cubone WA0022 + Sylveon WA0051 (PriceCharting, priced
+  2026-08-27; re-check by hand).
 - NL-specific price exists only for cards in stock at e-pick; candidate fix: add 1–2 more NL
   webshops.
-- Weekly price refresh (rerun TCGGO fetch + `update_prices_tcggo.py` + push) is cron-ready;
-  free tier covers it (~30 calls/run at 30 req/min with sleeps).
+- Price and stock refreshes are manual (not scheduled).
