@@ -1,0 +1,234 @@
+{
+ "fetched": "2026-12-29",
+ "source": "public tcggo.com card pages (web, not the API)",
+ "cards": {
+  "pokemon/mep-black-star-promos/espeon-ex-1": {
+   "url": "https://www.tcggo.com/pokemon/mep-black-star-promos/espeon-ex-1",
+   "title": "Espeon ex (MEP MEP 108) MEP Black Star Promos - TCGGO",
+   "description": "Espeon ex (MEP MEP 108) MEP Black Star Promos Promo with actual price 25,00 \u20ac, card number MEP 108 illustrated by REND, released in MEP Black Star Promos  on Sep 26, 2025.",
+   "euLow": "25,00 \u20ac",
+   "avg7": "32,78 \u20ac",
+   "avg30": "39,86 \u20ac",
+   "languageLows": {
+    "English": "25,00 \u20ac",
+    "German": "30,99 \u20ac",
+    "French": "67,00 \u20ac",
+    "Spanish": "41,00 \u20ac",
+    "Italian": "38,99 \u20ac"
+   },
+   "tcgid": "MEP-MEP 108",
+   "cardmarketId": "895616",
+   "item": "48553"
+  },
+  "pokemon/mep-black-star-promos/ditto-23": {
+   "url": "https://www.tcggo.com/pokemon/mep-black-star-promos/ditto-23",
+   "title": "Ditto (MEP MEP 106) MEP Black Star Promos - TCGGO",
+   "description": "Ditto (MEP MEP 106) MEP Black Star Promos Promo with actual price 6,89 \u20ac, card number MEP 106 illustrated by Ounishi, released in MEP Black Star Promos  on Sep 26, 2025.",
+   "euLow": "6,89 \u20ac",
+   "avg7": "5,25 \u20ac",
+   "avg30": "5,86 \u20ac",
+   "languageLows": {
+    "English": "6,89 \u20ac",
+    "German": "3,50 \u20ac",
+    "French": "3,85 \u20ac",
+    "Spanish": "8,50 \u20ac",
+    "Italian": "1,49 \u20ac"
+   },
+   "tcgid": "MEP-MEP 106",
+   "cardmarketId": "895619",
+   "item": "48533"
+  },
+  "pokemon/mep-black-star-promos/victini-34": {
+   "url": "https://www.tcggo.com/pokemon/mep-black-star-promos/victini-34",
+   "title": "Victini (MEP MEP 102) MEP Black Star Promos - TCGGO",
+   "description": "Victini (MEP MEP 102) MEP Black Star Promos Promo with actual price 19,08 \u20ac, card number MEP 102 illustrated by satoma, released in MEP Black Star Promos  on Sep 26, 2025.",
+   "euLow": "19,08 \u20ac",
+   "avg7": "26,04 \u20ac",
+   "avg30": "26,69 \u20ac",
+   "languageLows": {
+    "English": "19,08 \u20ac",
+    "German": "28,00 \u20ac",
+    "French": "32,00 \u20ac",
+    "Spanish": "34,99 \u20ac",
+    "Italian": "29,00 \u20ac"
+   },
+   "tcgid": "MEP-MEP 102",
+   "cardmarketId": "895613",
+   "item": "48529"
+  },
+  "pokemon/30th-celebration/jirachi-ex": {
+   "url": "https://www.tcggo.com/pokemon/30th-celebration/jirachi-ex",
+   "title": "Jirachi ex (30C 155) 30th Celebration - TCGGO",
+   "description": "Jirachi ex (30C 155) 30th Celebration Special Illustration Rare with actual price 23,94 \u20ac, card number 155/128 illustrated by AKIRA EGAWA, released in 30th Celebration  on Sep 16, 2026.",
+   "euLow": "23,94 \u20ac",
+   "avg7": "27,74 \u20ac",
+   "avg30": "27,32 \u20ac",
+   "languageLows": {
+    "English": "23,94 \u20ac",
+    "German": "25,00 \u20ac",
+    "French": "32,00 \u20ac",
+    "Spanish": "25,99 \u20ac",
+    "Italian": "18,00 \u20ac"
+   },
+   "tcgid": "30C-155",
+   "cardmarketId": "907759",
+   "item": "65675"
+  },
+  "pokemon/mep-black-star-promos/umbreon-ex-1": {
+   "url": "https://www.tcggo.com/pokemon/mep-black-star-promos/umbreon-ex-1",
+   "title": "Umbreon ex (MEP MEP 110) MEP Black Star Promos - TCGGO",
+   "description": "Umbreon ex (MEP MEP 110) MEP Black Star Promos Promo with actual price 50,00 \u20ac, card number MEP 110 illustrated by REND, released in MEP Black Star Promos  on Sep 26, 2025.",
+   "euLow": "50,00 \u20ac",
+   "avg7": "64,66 \u20ac",
+   "avg30": "69,70 \u20ac",
+   "languageLows": {
+    "English": "50,00 \u20ac",
+    "German": "51,99 \u20ac",
+    "French": "85,00 \u20ac",
+    "Spanish": "72,00 \u20ac",
+    "Italian": "66,00 \u20ac"
+   },
+   "tcgid": "MEP-MEP110",
+   "cardmarketId": "895618",
+   "item": "48555"
+  },
+  "pokemon/30th-celebration/pikachu-ex-5": {
+   "url": "https://www.tcggo.com/pokemon/30th-celebration/pikachu-ex-5",
+   "title": "Pikachu ex (30C 150) 30th Celebration - TCGGO",
+   "description": "Pikachu ex (30C 150) 30th Celebration Special Illustration Rare with actual price 36,75 \u20ac, card number 150/128 illustrated by kantaro, released in 30th Celebration  on Sep 16, 2026.",
+   "euLow": "36,75 \u20ac",
+   "avg7": "39,43 \u20ac",
+   "avg30": "42,26 \u20ac",
+   "languageLows": {
+    "English": "36,75 \u20ac",
+    "German": "33,00 \u20ac",
+    "French": "50,00 \u20ac",
+    "Spanish": "33,00 \u20ac",
+    "Italian": "27,00 \u20ac"
+   },
+   "tcgid": "30C-150",
+   "cardmarketId": "907757",
+   "item": "65673"
+  },
+  "pokemon/30th-celebration/pikachu-ex-4": {
+   "url": "https://www.tcggo.com/pokemon/30th-celebration/pikachu-ex-4",
+   "title": "Pikachu ex (30C 149) 30th Celebration - TCGGO",
+   "description": "Pikachu ex (30C 149) 30th Celebration Special Illustration Rare with actual price 29,00 \u20ac, card number 149/128 illustrated by kantaro, released in 30th Celebration  on Sep 16, 2026.",
+   "euLow": "29,00 \u20ac",
+   "avg7": "36,30 \u20ac",
+   "avg30": "37,12 \u20ac",
+   "languageLows": {
+    "English": "29,00 \u20ac",
+    "German": "30,00 \u20ac",
+    "French": "42,00 \u20ac",
+    "Spanish": "28,00 \u20ac",
+    "Italian": "28,00 \u20ac"
+   },
+   "tcgid": "30C-149",
+   "cardmarketId": "907756",
+   "item": "65672"
+  },
+  "pokemon/30th-celebration/hisuian-zorua-3": {
+   "url": "https://www.tcggo.com/pokemon/30th-celebration/hisuian-zorua-3",
+   "title": "Hisuian Zorua (30C 145) 30th Celebration - TCGGO",
+   "description": "Hisuian Zorua (30C 145) 30th Celebration Illustration Rare with actual price 1,74 \u20ac, card number 145/128 illustrated by 0313, released in 30th Celebration  on Sep 16, 2026.",
+   "euLow": "1,74 \u20ac",
+   "avg7": "2,30 \u20ac",
+   "avg30": "2,49 \u20ac",
+   "languageLows": {
+    "English": "1,74 \u20ac",
+    "German": "1,75 \u20ac",
+    "French": "2,00 \u20ac",
+    "Spanish": "3,00 \u20ac",
+    "Italian": "0,99 \u20ac"
+   },
+   "tcgid": "30C-145",
+   "cardmarketId": "907752",
+   "item": "65668"
+  },
+  "pokemon/delta-reign/eevee-68": {
+   "url": "https://www.tcggo.com/pokemon/delta-reign/eevee-68",
+   "title": "Eevee (DLR 114) Delta Reign - TCGGO",
+   "description": "Eevee (DLR 114) Delta Reign Illustration Rare with actual price 19,69 \u20ac, card number 114 illustrated by Hideki Ishikawa, released in Delta Reign  on Nov 06, 2026.",
+   "euLow": "19,69 \u20ac",
+   "avg7": "20,44 \u20ac",
+   "avg30": "20,27 \u20ac",
+   "languageLows": {
+    "English": "19,69 \u20ac",
+    "German": "18,46 \u20ac",
+    "French": "19,95 \u20ac",
+    "Spanish": "12,00 \u20ac",
+    "Italian": "8,80 \u20ac"
+   },
+   "tcgid": "DLR-114",
+   "cardmarketId": "918953",
+   "item": "81874"
+  },
+  "pokemon-jp/storm-emeralda/azurill-086": {
+   "url": "https://www.tcggo.com/pokemon-jp/storm-emeralda/azurill-086",
+   "title": "\u30eb\u30ea\u30ea (Azurill) (M6 086) Storm Emeralda - TCGGO",
+   "description": "\u30eb\u30ea\u30ea (Azurill) (M6 086) Storm Emeralda Art Rare with actual price N/A \u20ac, card number 086/76 illustrated by Narumi Sato, released in Storm Emeralda  on Jul 31, 2026.",
+   "euLow": "1,00 \u20ac",
+   "avg7": "2,23 \u20ac",
+   "avg30": "2,37 \u20ac",
+   "languageLows": {},
+   "tcgid": null,
+   "cardmarketId": "900112",
+   "item": "63462"
+  },
+  "pokemon/30th-celebration/sylveon-ex-1": {
+   "url": "https://www.tcggo.com/pokemon/30th-celebration/sylveon-ex-1",
+   "title": "Sylveon ex (30C 153) 30th Celebration - TCGGO",
+   "description": "Sylveon ex (30C 153) 30th Celebration Special Illustration Rare with actual price 25,00 \u20ac, card number 153/128 illustrated by You Iribi, released in 30th Celebration  on Sep 16, 2026.",
+   "euLow": "25,00 \u20ac",
+   "avg7": "30,05 \u20ac",
+   "avg30": "29,25 \u20ac",
+   "languageLows": {
+    "English": "25,00 \u20ac",
+    "German": "25,00 \u20ac",
+    "French": "35,00 \u20ac",
+    "Spanish": "25,00 \u20ac",
+    "Italian": "16,00 \u20ac"
+   },
+   "tcgid": "30C-153",
+   "cardmarketId": "907758",
+   "item": "65674"
+  },
+  "pokemon/30th-celebration/meowth-29": {
+   "url": "https://www.tcggo.com/pokemon/30th-celebration/meowth-29",
+   "title": "Meowth (30C 144) 30th Celebration - TCGGO",
+   "description": "Meowth (30C 144) 30th Celebration Illustration Rare with actual price 2,00 \u20ac, card number 144/128 illustrated by OKUBO, released in 30th Celebration  on Sep 16, 2026.",
+   "euLow": "2,00 \u20ac",
+   "avg7": "3,37 \u20ac",
+   "avg30": "3,61 \u20ac",
+   "languageLows": {
+    "English": "2,00 \u20ac",
+    "German": "2,85 \u20ac",
+    "French": "2,99 \u20ac",
+    "Spanish": "4,00 \u20ac",
+    "Italian": "1,30 \u20ac"
+   },
+   "tcgid": "30C-144",
+   "cardmarketId": "907751",
+   "item": "65667"
+  },
+  "pokemon/30th-celebration/galarian-meowth-5": {
+   "url": "https://www.tcggo.com/pokemon/30th-celebration/galarian-meowth-5",
+   "title": "Galarian Meowth (30C 141) 30th Celebration - TCGGO",
+   "description": "Galarian Meowth (30C 141) 30th Celebration Illustration Rare with actual price 1,70 \u20ac, card number 141/128 illustrated by OKUBO, released in 30th Celebration  on Sep 16, 2026.",
+   "euLow": "1,70 \u20ac",
+   "avg7": "2,81 \u20ac",
+   "avg30": "3,02 \u20ac",
+   "languageLows": {
+    "English": "1,70 \u20ac",
+    "German": "2,20 \u20ac",
+    "French": "2,50 \u20ac",
+    "Spanish": "2,15 \u20ac",
+    "Italian": "0,95 \u20ac"
+   },
+   "tcgid": "30C-141",
+   "cardmarketId": "907749",
+   "item": "65664"
+  }
+ }
+}

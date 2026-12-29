@@ -1616,5 +1616,342 @@
   "notes": "Batch-2.",
   "rarity": "Illustration Rare",
   "apiId": "me1-154"
+ },
+ {
+  "id": "20261229-WA0001",
+  "image": "images/IMG-20261229-WA0001.jpg",
+  "name": "Espeon ex",
+  "language": "English",
+  "priority": "high",
+  "set": "Mega Evolution Black Star Promos",
+  "number": "108",
+  "rarity": "Promo",
+  "price": {
+   "trend": 32.78,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 25.0,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/48553",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/mep-black-star-promos/espeon-ex-1",
+   "cardmarketId": 895616,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "MEP-MEP 108"
+ },
+ {
+  "id": "20261229-WA0002",
+  "image": "images/IMG-20261229-WA0002.jpg",
+  "name": "Ditto",
+  "language": "English",
+  "priority": "high",
+  "set": "Mega Evolution Black Star Promos",
+  "number": "106",
+  "rarity": "Promo",
+  "price": {
+   "trend": 5.25,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 6.89,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/48533",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/mep-black-star-promos/ditto-23",
+   "cardmarketId": 895619,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "MEP-MEP 106"
+ },
+ {
+  "id": "20261229-WA0003",
+  "image": "images/IMG-20261229-WA0003.jpg",
+  "name": "Victini",
+  "language": "English",
+  "priority": "high",
+  "set": "Mega Evolution Black Star Promos",
+  "number": "102",
+  "rarity": "Promo",
+  "price": {
+   "trend": 26.04,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 19.08,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/48529",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/mep-black-star-promos/victini-34",
+   "cardmarketId": 895613,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "MEP-MEP 102"
+ },
+ {
+  "id": "20261229-WA0004",
+  "image": "images/IMG-20261229-WA0004.jpg",
+  "name": "Jirachi ex",
+  "language": "English",
+  "priority": "high",
+  "set": "30th Celebration",
+  "number": "155",
+  "rarity": "Special Illustration Rare",
+  "price": {
+   "trend": 27.74,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 23.94,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/65675",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/30th-celebration/jirachi-ex",
+   "cardmarketId": 907759,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "30C-155"
+ },
+ {
+  "id": "20261229-WA0005",
+  "image": "images/IMG-20261229-WA0005.jpg",
+  "name": "Umbreon ex",
+  "language": "English",
+  "priority": "high",
+  "set": "Mega Evolution Black Star Promos",
+  "number": "110",
+  "rarity": "Promo",
+  "price": {
+   "trend": 64.66,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 50.0,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/48555",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/mep-black-star-promos/umbreon-ex-1",
+   "cardmarketId": 895618,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "MEP-MEP110"
+ },
+ {
+  "id": "20261229-WA0006",
+  "image": "images/IMG-20261229-WA0006.jpg",
+  "name": "Pikachu ex",
+  "language": "English",
+  "priority": "high",
+  "set": "30th Celebration",
+  "number": "150",
+  "rarity": "Special Illustration Rare",
+  "price": {
+   "trend": 39.43,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 36.75,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/65673",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/30th-celebration/pikachu-ex-5",
+   "cardmarketId": 907757,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "30C-150"
+ },
+ {
+  "id": "20261229-WA0007",
+  "image": "images/IMG-20261229-WA0007.jpg",
+  "name": "Pikachu ex",
+  "language": "English",
+  "priority": "high",
+  "set": "30th Celebration",
+  "number": "149",
+  "rarity": "Special Illustration Rare",
+  "price": {
+   "trend": 36.3,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 29.0,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/65672",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/30th-celebration/pikachu-ex-4",
+   "cardmarketId": 907756,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "30C-149"
+ },
+ {
+  "id": "20261229-WA0008",
+  "image": "images/IMG-20261229-WA0008.jpg",
+  "name": "Hisuian Zorua",
+  "language": "English",
+  "priority": "high",
+  "set": "30th Celebration",
+  "number": "145",
+  "rarity": "Illustration Rare",
+  "price": {
+   "trend": 2.3,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 1.74,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/65668",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/30th-celebration/hisuian-zorua-3",
+   "cardmarketId": 907752,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "30C-145"
+ },
+ {
+  "id": "20261229-WA0009",
+  "image": "images/IMG-20261229-WA0009.jpg",
+  "name": "Eevee",
+  "language": "English",
+  "priority": "high",
+  "set": "Delta Reign",
+  "number": "114",
+  "rarity": "Illustration Rare",
+  "price": {
+   "trend": 20.44,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 19.69,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/81874",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/delta-reign/eevee-68",
+   "cardmarketId": 918953,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "DLR-114"
+ },
+ {
+  "id": "20261229-WA0010",
+  "image": "images/IMG-20261229-WA0010.jpg",
+  "name": "Azurill",
+  "language": "Japanese",
+  "priority": "high",
+  "set": "Storm Emeralda",
+  "number": "086",
+  "rarity": "Art Rare",
+  "price": {
+   "trend": 2.23,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 1.0,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/63462",
+   "tcggoUrl": "https://www.tcggo.com/pokemon-jp/storm-emeralda/azurill-086",
+   "cardmarketId": 900112,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API."
+ },
+ {
+  "id": "20261229-WA0011",
+  "image": "images/IMG-20261229-WA0011.jpg",
+  "name": "Sylveon ex",
+  "language": "English",
+  "priority": "high",
+  "set": "30th Celebration",
+  "number": "153",
+  "rarity": "Special Illustration Rare",
+  "price": {
+   "trend": 30.05,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 25.0,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/65674",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/30th-celebration/sylveon-ex-1",
+   "cardmarketId": 907758,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "30C-153"
+ },
+ {
+  "id": "20261229-WA0012",
+  "image": "images/IMG-20261229-WA0012.jpg",
+  "name": "Meowth",
+  "language": "English",
+  "priority": "high",
+  "set": "30th Celebration",
+  "number": "144",
+  "rarity": "Illustration Rare",
+  "price": {
+   "trend": 3.37,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 2.0,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/65667",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/30th-celebration/meowth-29",
+   "cardmarketId": 907751,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "30C-144"
+ },
+ {
+  "id": "20261229-WA0013",
+  "image": "images/IMG-20261229-WA0013.jpg",
+  "name": "Galarian Meowth",
+  "language": "English",
+  "priority": "high",
+  "set": "30th Celebration",
+  "number": "141",
+  "rarity": "Illustration Rare",
+  "price": {
+   "trend": 2.81,
+   "trendLabel": "Cardmarket 7-day average",
+   "low": 1.7,
+   "currency": "EUR",
+   "source": "cardmarket-tcggo",
+   "url": "https://www.tcggo.com/external/cm/65664",
+   "tcggoUrl": "https://www.tcggo.com/pokemon/30th-celebration/galarian-meowth-5",
+   "cardmarketId": 907749,
+   "asOf": "2026-12-29"
+  },
+  "epick": {
+   "matched": false
+  },
+  "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
+  "apiId": "30C-141"
  }
 ]
