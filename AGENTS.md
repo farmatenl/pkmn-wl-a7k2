@@ -55,8 +55,9 @@ Price fields on a card (`price.source` decides the modal layout):
 - TCGGO has **no NL country field** (DE/FR/ES/IT only). True NL price = e-pick (live badge).
 - TCGGO via RapidAPI: BASIC plan, 30 req/min. Sleep ≥2 s between calls. Key lives in
   `~/.rapidapi_key` (chmod 600) — **never commit, never paste it in chat or logs**.
-- store.e-pick.xyz (Shopify) sends `CORS: *` on `/products.json` and `/products/<handle>.js`.
-  The page live-checks stock client-side (6h sessionStorage cache). `.js` prices are in CENTS.
+- e-pick moved to e-pick.xyz (seen 2026-12-29). The Shopify endpoints are gone (`.js` answers
+  "Gone", `products.json` is an HTML page), so the live check in `app.js` always falls back to
+  the build-time snapshot. Old product links redirect; search on the new site has a bot check.
 - GitHub Pages CDN caches ~10 min (`max-age=600`). After deploying, verify with cache-busting
   (`curl "...?nocache=$(date +%s)"`) and test in a **fresh browser tab** — reused tabs serve
   stale JS and will gaslight your verification.
@@ -90,6 +91,11 @@ Price fields on a card (`price.source` decides the modal layout):
 
 ## Known open items
 
+- Batch-3 (`20261229-*`) is priced from public TCGGO card pages, not the API: 7-day average and
+  Cardmarket low only (`data/tcggo/web-batch3.json`, `scripts/add_batch3.py`). The key in
+  `~/.rapidapi_key` answered 403 "not subscribed" on 2026-12-29.
+- TCGGO's DE/FR/ES/IT lows are per card language, not seller country (they can undercut the
+  overall low); the modal still labels them "Lowest NM by country".
 - **Resolved 2026-08-28:** the 5 identity-flagged cards (WA0035/41/55/58/65) were
   photo-re-verified by the owner (names were right, set/numbers wrong — see
   `scripts/resolve_identity_round2.py`) and re-priced from fresh TCGGO evidence

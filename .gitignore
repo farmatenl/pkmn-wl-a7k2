@@ -1,3 +1,5 @@
 __pycache__/
 # incoming photos: filenames can carry personal names
 backlog/
+# API key belongs in ~/.rapidapi_key, never in the repo
+.rapidapi_key
