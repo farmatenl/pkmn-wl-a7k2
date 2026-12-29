@@ -104,7 +104,7 @@ function renderGrid() {
 
   const priced = CARDS.filter((c) => c.price && c.price.trend != null);
   const total = priced.reduce((s, c) => s + c.price.trend, 0);
-  const asOf = priced.find((c) => c.price.asOf)?.price.asOf;
+  const asOf = priced.map((c) => c.price.asOf).filter(Boolean).sort().at(-1);
   document.getElementById("meta-line").textContent =
     `${CARDS.length} cards, ${eur(total)} total${asOf ? ` (updated ${asOf})` : ""}`;
 
