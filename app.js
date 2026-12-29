@@ -1,10 +1,6 @@
 /* Pokémon wishlist - vanilla JS, no dependencies. */
 "use strict";
 
-const STORE = "https://store.e-pick.xyz";
-const CACHE_KEY = "epick-live-v1";
-const CACHE_TTL = 6 * 60 * 60 * 1000; // 6h politeness window
-
 let CARDS = [];
 
 const eur = (n) =>
@@ -67,9 +63,7 @@ let activeSort = "default";
 let stockOnly = false;
 
 function inStock(card) {
-  return !!(card.epick && card.epick.matched &&
-    ((card.epick.live && card.epick.live.some((p) => p.available)) ||
-     (!card.epick.live && (card.epick.products || []).some((p) => p.available))));
+  return !!(card.epick && card.epick.matched && card.epick.products.some((p) => p.available));
 }
 
 function visibleCards() {
@@ -100,7 +94,7 @@ function renderGrid() {
   if (!list.length) {
     grid.innerHTML = CARDS.length
       ? `<div class="state">
-           <p class="state-title">Nothing is in stock at e-pick right now.</p>
+           <p class="state-title">Nothing was in stock at e-pick at the last check.</p>
            <p>Local stock moves fast. <button type="button" class="linklike" data-action="show-all">Show the full wishlist</button> instead.</p>
          </div>`
       : `<div class="state"><p class="state-title">No cards yet.</p></div>`;
@@ -126,25 +120,13 @@ const modal = document.getElementById("card-modal");
 let modalOpen = false;
 let closingFromHistory = false;
 
-function epickProductsLiveFirst(card) {
-  const any = card.epick.products || [];
-  const live = card.epick.live;
-  const available = (list) => list.some((p) => p.available);
-  if (live) return available(live) ? live : any;
-  const snapshot = any.filter((p) => p.available);
-  return snapshot.length ? snapshot : any;
-}
-
 function modalEpickLine(card) {
   if (!card.epick || !card.epick.matched) return "";
-  const list = epickProductsLiveFirst(card);
-  if (!list.length) return "";
-  const best = list.reduce((a, b) => (Number(a.price) <= Number(b.price) ? a : b));
-  const liveMark = card.epick.live ? "" : " (build-time snapshot)";
-  if (list.some((p) => p.available)) {
-    return `<p class="epick-line in">In stock at e-pick (NL) for ${eur(best.price)}${liveMark}.</p>`;
-  }
-  return `<p class="epick-line out">Seen at e-pick (NL) at ${eur(best.price)}, currently out of stock${liveMark}.</p>`;
+  const [listing] = card.epick.products;
+  const when = `<span class="nowrap">(checked ${card.epick.checked})</span>`;
+  return listing.available
+    ? `<p class="epick-line in">In stock at e-pick (NL) from ${eur(listing.price)} ${when}.</p>`
+    : `<p class="epick-line out">Listed at e-pick (NL), out of stock ${when}.</p>`;
 }
 
 function openModal(card) {
@@ -168,9 +150,9 @@ function openModal(card) {
     links.push(`<a class="btn" href="${card.links.cardmarket}" target="_blank" rel="noopener">View on Cardmarket</a>`);
   }
   if (card.epick && card.epick.matched) {
-    const best = (card.epick.products || []).reduce((a, b) => (Number(a.price) <= Number(b.price) ? a : b));
-    if (best && best.url !== p.url) {
-      links.push(`<a class="btn secondary" href="${best.url}" target="_blank" rel="noopener">View e-pick listing</a>`);
+    const [listing] = card.epick.products;
+    if (listing.url !== p.url) {
+      links.push(`<a class="btn secondary" href="${listing.url}" target="_blank" rel="noopener">View e-pick listing</a>`);
     }
   }
 
@@ -227,65 +209,13 @@ window.addEventListener("popstate", () => {
   modalOpen = false;
 });
 
-/* ---------- live e-pick stock ---------- */
+/* ---------- e-pick stock (snapshot from scripts/update_epick_stock.py) ---------- */
 
-function readCache() {
-  try {
-    const c = JSON.parse(sessionStorage.getItem(CACHE_KEY) || "null");
-    if (c && Date.now() - c.t < CACHE_TTL) return c.data;
-  } catch (_) {}
-  return null;
-}
-function writeCache(data) {
-  try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), data })); } catch (_) {}
-}
-
-function setStockLine(text, cls) {
-  document.getElementById("stock-line").innerHTML = text;
-  document.getElementById("stock-line").className = "meta stock" + (cls ? " " + cls : "");
-}
-
-async function refreshLiveStock() {
-  const matched = CARDS.filter((c) => c.epick && c.epick.matched);
-  const cached = readCache();
-  if (cached) return applyLive(cached, true);
-  setStockLine("Checking live stock at e-pick…", "checking");
-  const urls = [...new Set(matched.flatMap((c) => (c.epick.products || []).map((p) => p.url)))];
-  const results = await Promise.all(urls.map(async (u) => {
-    try {
-      const handle = u.split("/products/")[1];
-      const res = await fetch(`${STORE}/products/${handle}.js`, { cache: "no-store" });
-      if (!res.ok) throw new Error(res.status);
-      const d = await res.json();
-      return { url: u, price: (d.variants[0].price / 100).toFixed(2), available: !!d.variants[0].available };
-    } catch (_) {
-      return null; // network/CORS/shape problem -> keep snapshot
-    }
-  }));
-  const ok = results.filter(Boolean);
-  if (!ok.length) {
-    setStockLine("Live check unavailable, showing the build-time snapshot.", "snapshot");
-    return;
-  }
-  writeCache(ok);
-  applyLive(ok, false);
-}
-
-function applyLive(live, fromCache) {
-  const byUrl = Object.fromEntries(live.map((r) => [r.url, r]));
-  for (const c of CARDS) {
-    if (c.epick && c.epick.matched) {
-      c.epick.live = (c.epick.products || []).map((p) => ({
-        ...p, ...(byUrl[p.url] || {}),
-      }));
-    }
-  }
-  renderGrid();
-  const inStockCount = CARDS.filter(inStock).length;
-  setStockLine(
-    `Live: ${inStockCount} of ${CARDS.length} cards in stock at e-pick (NL)${fromCache ? ", cached result" : ""}`,
-    "live"
-  );
+function renderStockLine() {
+  const checked = CARDS.map((c) => c.epick && c.epick.checked).filter(Boolean).sort()[0];
+  if (!checked) return;
+  document.getElementById("stock-line").innerHTML =
+    `${CARDS.filter(inStock).length} of ${CARDS.length} cards in stock at e-pick (NL), <span class="nowrap">checked ${checked}</span>.`;
 }
 
 /* ---------- toolbar ---------- */
@@ -321,8 +251,7 @@ function wireToolbar() {
     await loadCards();
     wireToolbar();
     renderGrid();
-    setStockLine("Using stock snapshot from build time.", "snapshot");
-    refreshLiveStock().catch(() => setStockLine("Live check unavailable, showing the build-time snapshot.", "snapshot"));
+    renderStockLine();
   } catch (e) {
     document.getElementById("meta-line").textContent = "Data unavailable.";
     document.getElementById("grid").innerHTML =

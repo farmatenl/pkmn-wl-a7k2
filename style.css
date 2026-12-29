@@ -3,7 +3,7 @@
    Redesign tokens and rules:
    - One accent: Poké yellow. Used as fill (dark ink on top) and,
      in light mode, deepened for text/rings to keep WCAG AA.
-   - ok / warn are semantic stock states, not accents.
+   - ok is the semantic in-stock state, not an accent.
    - Radius system: tiles 14px, modal 18px, interactive controls
      full pill. Nothing else gets a radius.
    - Dual theme via prefers-color-scheme, one token set per mode.
@@ -26,7 +26,6 @@
   --accent-strong: #7a6400; /* yellow-family color safe for text/rings on light bg */
 
   --ok: #1d7a4f;
-  --warn: #8a6114;
 
   --bg: #f4f4f2;
   --surface: #ffffff;
@@ -53,7 +52,6 @@
   :root {
     --accent-strong: #f5c518;
     --ok: #4cc38a;
-    --warn: #e0a94e;
 
     --bg: #101214;
     --surface: #171a1e;
@@ -147,9 +145,7 @@ a:hover { text-decoration-color: var(--accent-strong); }
 }
 
 .meta.stock { margin-top: 3px; }
-.meta.stock.live { color: var(--ok); font-weight: 600; }
-.meta.stock.snapshot { color: var(--warn); }
-.meta.stock.checking { color: var(--muted); }
+.nowrap { white-space: nowrap; }
 
 /* ---------- toolbar ---------- */
 

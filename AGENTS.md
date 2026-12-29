@@ -17,14 +17,14 @@ id before they go into `images/`.
 ```
 index.html            page shell (header, toolbar, grid, modal)
 style.css             mobile-first; CSS custom props at top define the theme
-app.js                all logic: render, filters/sort, modal, live stock
+app.js                all logic: render, filters/sort, modal, e-pick stock snapshot
 fonts/                self-hosted Outfit variable font (latin, OFL, see fonts/README.md)
 images/               card scans (filenames are the stable card ids, e.g. 20260629-WA0019)
-data/cards.json       THE data file the page renders (generated — see pipeline)
+data/cards.json       THE data file the page renders (generated — see pipeline); each card's
+                      `epick` block is the e-pick match + stock snapshot
 data/cards.raw.json   vision-identification notes (input to write_cards.py)
-data/epick-stock.json e-pick catalog snapshot at build time (fallback for live check)
 data/tcggo/           raw TCGGO API responses per episode (evidence trail)
-scripts/              python data pipeline (stdlib only)
+scripts/              python data pipeline (stdlib only, except update_epick_stock.py)
 ```
 
 ## Data pipeline (how cards.json is made)
@@ -35,8 +35,8 @@ scripts/              python data pipeline (stdlib only)
 2. `scripts/update_prices_tcggo.py` — applies TCGGO (live Cardmarket) prices onto
    cards.json using `data/tcggo/*.json` evidence files. Keeps PriceCharting for the
    Chinese card and pokemontcg.io for XY promos (not in TCGGO).
-3. `scripts/fetch_epick_stock.py` + `finalize_matches.py` — store snapshot + the 6
-   human-verified e-pick matches. Verified matches live in `finalize_matches.py`.
+3. `uv run scripts/update_epick_stock.py` — rewrites every card's `epick` block from
+   e-pick.xyz (headless browser, ~3 min). Run it, commit, push; the page shows the date.
 
 Price fields on a card (`price.source` decides the modal layout):
 - `cardmarket-tcggo`: `trend` = CM **7-day average** (headline), `lowNm` = lowest NM offer,
@@ -56,14 +56,14 @@ Price fields on a card (`price.source` decides the modal layout):
 - TCGGO has no seller-country price for NL. True NL price = e-pick.
 - TCGGO via RapidAPI: BASIC plan, 30 req/min. Sleep ≥2 s between calls. Key lives in
   `~/.rapidapi_key` (chmod 600) — **never commit, never paste it in chat or logs**.
-- e-pick moved to e-pick.xyz (seen 2026-12-29). The Shopify endpoints are gone (`.js` answers
-  "Gone", `products.json` is an HTML page), so the live check in `app.js` always falls back to
-  the build-time snapshot. Old product links redirect; search on the new site has a bot check.
+- e-pick.xyz (moved from Shopify, seen 2026-12-29) sends no CORS headers and has a bot check:
+  the page cannot check stock live, plain HTTP clients get 429, a headless browser passes.
+  Product images and SKUs are Cardmarket ids. Graded slabs share the card's page, so only
+  ungraded copies count. Its card sitemaps are incomplete; use `/api/search/suggest`.
 - GitHub Pages CDN caches ~10 min (`max-age=600`). After deploying, verify with cache-busting
   (`curl "...?nocache=$(date +%s)"`) and test in a **fresh browser tab** — reused tabs serve
   stale JS and will gaslight your verification.
-- e-pick descriptions are parseable: `single card from {Set} ({number}). Language: {lang}.`
-  Store stocks Japanese prints too ("White Flare JP") — matches must filter `language: English`
+- e-pick stocks Japanese prints too; a match must be in the card's own language
   (wishlist convention: EN primary, JP/CN secondary).
 - pokemontcg.io set ids: **Cosmic Eclipse = sm12** (sm11 = Unified Minds). Batch-2's
   confusion around the Lopunny GX cards came from grabbing sm11-225/226 records
@@ -79,8 +79,8 @@ Price fields on a card (`price.source` decides the modal layout):
 
 - **Never invent a price.** Every number traces to an API response, a manual page visit
   (recorded in `notes`), or a verified store listing. Unpriced beats fabricated.
-- **Every store match is human-verified** (same set, same printing, right language).
-  No-match → no badge; absence is honest.
+- **A store match must be the same printing** (Cardmarket id, else set + number + name) and
+  language. No match → no badge; absence is honest.
 - Card identity changes go through visual disambiguation (see `scripts/disambiguate.py`
   pattern: user photo | candidate images side-by-side) — never match on name alone.
 - `node --check app.js` before every commit. Commit after every logical change; push = deploy.
@@ -95,8 +95,7 @@ Price fields on a card (`price.source` decides the modal layout):
 - Batch-3 (`20261229-*`) is priced from public TCGGO card pages, not the API: 7-day average and
   Cardmarket low only (`data/tcggo/web-batch3.json`, `scripts/add_batch3.py`). The key in
   `~/.rapidapi_key` answered 403 "not subscribed" on 2026-12-29.
-- TCGGO's DE/FR/ES/IT lows are per card language, not seller country (they can undercut the
-  overall low); the modal still labels them "Lowest NM by country".
+- e-pick stock is only as fresh as the last `update_epick_stock.py` run (not scheduled).
 - **Resolved 2026-08-28:** the 5 identity-flagged cards (WA0035/41/55/58/65) were
   photo-re-verified by the owner (names were right, set/numbers wrong — see
   `scripts/resolve_identity_round2.py`) and re-priced from fresh TCGGO evidence
@@ -106,7 +105,7 @@ Price fields on a card (`price.source` decides the modal layout):
 - Cards on non-CM sources by design: Cubone WA0022 + Sylveon WA0051 (PriceCharting),
   Psyduck WA0013 (e-pick retail), Lillipup WA0042 + Milcery WA0043 (manual CM visits,
   2026-08-27 — consider re-checking on TCGGO next refresh).
-- NL-specific price exists only for the e-pick matched cards (10 as of batch-2); candidate
-  fix: add 1–2 more NL webshops with clean JSON endpoints (same pattern as e-pick).
+- NL-specific price exists only for cards in stock at e-pick; candidate fix: add 1–2 more NL
+  webshops.
 - Weekly price refresh (rerun TCGGO fetch + `update_prices_tcggo.py` + push) is cron-ready;
   free tier covers it (~30 calls/run at 30 req/min with sleeps).

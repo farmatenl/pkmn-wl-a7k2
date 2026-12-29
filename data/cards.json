@@ -19,7 +19,8 @@
   },
   "notes": "Simplified Chinese Art Rare; verified identical artwork to PC #407. Ungraded $226.09 converted at USD/EUR 0.85874 (2026-08-27). No Cardmarket listing found.",
   "epick": {
-   "matched": false
+   "matched": false,
+   "checked": "2026-12-29"
   }
  },
  {
@@ -53,14 +54,14 @@
   },
   "epick": {
    "matched": true,
-   "verifiedBy": "hermes",
+   "checked": "2026-12-29",
    "products": [
     {
-     "url": "https://store.e-pick.xyz/products/shaymin-11",
+     "url": "https://e-pick.xyz/pokemon/dri-destined-rivals-en/shaymin-185-v2",
      "title": "Shaymin",
-     "price": "13.00",
+     "price": null,
      "available": false,
-     "condition": "Near Mint"
+     "condition": null
     }
    ]
   }
@@ -96,14 +97,14 @@
   },
   "epick": {
    "matched": true,
+   "checked": "2026-12-29",
    "products": [
     {
-     "handle": "lapras-18",
-     "url": "https://store.e-pick.xyz/products/lapras-18",
-     "title": "Lapras GG05",
-     "price": 30.0,
+     "url": "https://e-pick.xyz/pokemon/crz-crown-zenith-en/lapras-gg05",
+     "title": "Lapras",
+     "price": null,
      "available": false,
-     "live": null
+     "condition": null
     }
    ]
   }
@@ -138,7 +139,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/asr-astral-radiance-en/beedrill-v-161-v3",
+     "title": "Beedrill V",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -171,8 +182,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false,
-   "products": []
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/crz-crown-zenith-en/leafeon-vstar-014-v1",
+     "title": "Leafeon VSTAR",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Crown Zenith #14 per batch-1 visual disambiguation; e-pick stocks GG35 (different print), not this."
  },
@@ -206,7 +226,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/sfa-shrouded-fable-en/horsea-067-v2",
+     "title": "Horsea",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -240,12 +270,12 @@
   },
   "epick": {
    "matched": true,
-   "verifiedBy": "hermes",
+   "checked": "2026-12-29",
    "products": [
     {
-     "url": "https://store.e-pick.xyz/products/psyduck-56",
+     "url": "https://e-pick.xyz/pokemon/mew-151-en/psyduck-175-v2",
      "title": "Psyduck",
-     "price": "60.00",
+     "price": 54.0,
      "available": true,
      "condition": "Near Mint"
     }
@@ -282,7 +312,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/brs-brilliant-stars-en/vaporeon-tg02",
+     "title": "Vaporeon",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -295,23 +335,23 @@
   "number": "226/226",
   "rarity": "Illustration Rare",
   "price": {
-   "trend": 81.0,
+   "trend": 52.0,
    "avg7": null,
    "low": null,
    "currency": "EUR",
    "source": "e-pick retail",
-   "url": "https://store.e-pick.xyz/products/psyduck-53",
-   "asOf": "2026-08-27"
+   "url": "https://e-pick.xyz/pokemon/asc-ascended-heroes-en/psyduck-226-v2",
+   "asOf": "2026-12-29"
   },
   "notes": "Set released Aug 2026; no Cardmarket market data yet. Price shown is e-pick retail (in stock there).",
   "epick": {
    "matched": true,
-   "verifiedBy": "hermes",
+   "checked": "2026-12-29",
    "products": [
     {
-     "url": "https://store.e-pick.xyz/products/psyduck-53",
+     "url": "https://e-pick.xyz/pokemon/asc-ascended-heroes-en/psyduck-226-v2",
      "title": "Psyduck",
-     "price": "81.00",
+     "price": 52.0,
      "available": true,
      "condition": "Near Mint"
     }
@@ -349,14 +389,14 @@
   },
   "epick": {
    "matched": true,
-   "verifiedBy": "hermes",
+   "checked": "2026-12-29",
    "products": [
     {
-     "url": "https://store.e-pick.xyz/products/mistys-psyduck-11",
+     "url": "https://e-pick.xyz/pokemon/dri-destined-rivals-en/misty-s-psyduck-193-v2",
      "title": "Misty's Psyduck",
-     "price": "70.00",
+     "price": null,
      "available": false,
-     "condition": "Near Mint"
+     "condition": null
     }
    ]
   }
@@ -392,21 +432,14 @@
   },
   "epick": {
    "matched": true,
-   "verifiedBy": "hermes",
+   "checked": "2026-12-29",
    "products": [
     {
-     "url": "https://store.e-pick.xyz/products/pikachu-226",
+     "url": "https://e-pick.xyz/pokemon/mew-151-en/pikachu-173-v2",
      "title": "Pikachu",
-     "price": "76.00",
+     "price": 65.0,
      "available": true,
-     "condition": "Good"
-    },
-    {
-     "url": "https://store.e-pick.xyz/products/pikachu-225",
-     "title": "Pikachu",
-     "price": "87.00",
-     "available": true,
-     "condition": "Excellent"
+     "condition": "Near Mint"
     }
    ]
   }
@@ -441,7 +474,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/ssp-surging-sparks-en/lisia-s-appeal-246-v3",
+     "title": "Lisia's Appeal",
+     "price": 27.0,
+     "available": true,
+     "condition": "Near Mint"
+    }
+   ]
   }
  },
  {
@@ -474,7 +517,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/dri-destined-rivals-en/team-rocket-s-meowth-203-v2",
+     "title": "Team Rocket's Meowth",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -507,7 +560,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/wht-white-flare-en/tepig-096-v2",
+     "title": "Tepig",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -540,7 +603,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/blk-black-bolt-en/dwebble-129-v2",
+     "title": "Dwebble",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -573,7 +646,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/sv-black-star-promos-en/marnie-s-morpeko-206",
+     "title": "Marnie's Morpeko",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -606,7 +689,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/sv-black-star-promos-en/pikachu-088",
+     "title": "Pikachu",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -639,7 +732,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/twm-twilight-masquerade-en/chansey-187-v2",
+     "title": "Chansey",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -672,7 +775,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/blk-black-bolt-en/foongus-095-v2",
+     "title": "Foongus",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -705,7 +818,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/wht-white-flare-en/whimsicott-ex-165-v3",
+     "title": "Whimsicott ex",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -738,7 +861,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/pal-paldea-evolved-en/maushold-226-v2",
+     "title": "Maushold",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -771,7 +904,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/unb-unbroken-bonds-en/dedenne-gx-195-v2",
+     "title": "Dedenne GX",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -804,7 +947,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/crz-crown-zenith-en/mew-gg10",
+     "title": "Mew",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   }
  },
  {
@@ -828,7 +981,8 @@
    "note": "pokemontcg.io trend (may lag; not in TCGGO coverage)"
   },
   "epick": {
-   "matched": false
+   "matched": false,
+   "checked": "2026-12-29"
   }
  },
  {
@@ -859,7 +1013,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/pal-paldea-evolved-en/tinkatuff-217-v2",
+     "title": "Tinkatuff",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "rarity": "Illustration Rare"
  },
@@ -891,7 +1055,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/pal-paldea-evolved-en/iono-269-v3",
+     "title": "Iono",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "rarity": "Special Illustration Rare"
  },
@@ -923,7 +1097,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/pal-paldea-evolved-en/tinkaton-ex-262-v2",
+     "title": "Tinkaton ex",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "rarity": "Special Illustration Rare"
  },
@@ -955,7 +1139,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/jtg-journey-together-en/lillie-s-clefairy-ex-184-v3",
+     "title": "Lillie's Clefairy ex",
+     "price": 105.0,
+     "available": true,
+     "condition": "Near Mint"
+    }
+   ]
   },
   "rarity": "Special Illustration Rare"
  },
@@ -987,7 +1181,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/svi-scarlet-violet-en/pawmot-209-v2",
+     "title": "Pawmot",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "rarity": "Illustration Rare"
  },
@@ -1019,7 +1223,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/wht-white-flare-en/deerling-091-v2",
+     "title": "Deerling",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-2. Price via pokemontcg.io Cardmarket avg (TCGGO lookup failed). Identity corrected 2026-08-28 after owner photo re-check: Deerling, White Flare #091 (was listed as Black Bolt #091, which belongs to a different card). Re-priced from TCGGO/Cardmarket 7-day avg, 2026-08-28.",
   "apiId": "rsv10pt5-91",
@@ -1054,22 +1268,14 @@
   },
   "epick": {
    "matched": true,
+   "checked": "2026-12-29",
    "products": [
     {
-     "handle": "froakie-3",
-     "url": "https://store.e-pick.xyz/products/froakie-3",
-     "title": "Froakie (NM)",
-     "price": 10.0,
-     "available": false,
-     "live": null
-    },
-    {
-     "handle": "froakie-4",
-     "url": "https://store.e-pick.xyz/products/froakie-4",
-     "title": "Froakie (M)",
-     "price": 10.0,
-     "available": false,
-     "live": null
+     "url": "https://e-pick.xyz/pokemon/cri-chaos-rising-en/froakie-088-v2",
+     "title": "Froakie",
+     "price": 7.0,
+     "available": true,
+     "condition": "Near Mint"
     }
    ]
   },
@@ -1103,7 +1309,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/cec-cosmic-eclipse-en/piplup-239-v2",
+     "title": "Piplup",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-2. Price via pokemontcg.io Cardmarket avg (TCGGO lookup failed). Identity corrected 2026-08-28 after owner photo re-check: Piplup, Cosmic Eclipse #239 (was listed as Unified Minds #239, which belongs to a different card). Re-priced from TCGGO/Cardmarket 7-day avg, 2026-08-28.",
   "apiId": "sm12-239",
@@ -1137,8 +1353,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false,
-   "products": []
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/shf-shining-fates-en/poke-kid-070",
+     "title": "Pok\u00e9 Kid",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "rarity": "Rare Ultra",
   "apiId": "swsh45-70",
@@ -1175,7 +1400,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/gen-generations-en/flareon-ex-rc28",
+     "title": "Flareon-EX",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "PriceCharting ungraded $123.49 x 0.85874 (2026-08-27). Earlier 54.00 was a bad fallback default. Identity corrected 2026-08-28 after owner photo re-check: Flareon-EX, Generations #RC28 (was listed as Generations #RC29, which belongs to a different card). Re-priced from TCGGO/Cardmarket 7-day avg, 2026-08-28.",
   "apiId": "g1-RC28",
@@ -1209,7 +1444,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/gen-generations-en/pikachu-rc29-v2",
+     "title": "Pikachu",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-2. Price via pokemontcg.io Cardmarket avg (TCGGO lookup failed). Identity corrected 2026-08-28 after owner photo re-check: Pikachu, Generations #RC29 (was listed as Generations #RC23, which belongs to a different card). Re-priced from TCGGO/Cardmarket 7-day avg, 2026-08-28.",
   "apiId": "g1-RC29",
@@ -1243,7 +1488,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/scr-stellar-crown-en/bulbasaur-143",
+     "title": "Bulbasaur",
+     "price": 80.0,
+     "available": true,
+     "condition": "Excellent"
+    }
+   ]
   },
   "notes": "Batch-2. Price via pokemontcg.io Cardmarket avg (TCGGO lookup failed). Identity corrected 2026-08-28 after owner photo re-check: Bulbasaur, Stellar Crown #143 (was listed as Black Bolt #013, which belongs to a different card). Re-priced from TCGGO/Cardmarket 7-day avg, 2026-08-28.",
   "apiId": "sv7-143",
@@ -1277,7 +1532,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/crz-crown-zenith-en/altaria-gg19",
+     "title": "Altaria",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-2. Price via pokemontcg.io Cardmarket avg (TCGGO lookup failed).",
   "rarity": "Trainer Gallery Rare Holo",
@@ -1312,14 +1577,14 @@
   },
   "epick": {
    "matched": true,
+   "checked": "2026-12-29",
    "products": [
     {
-     "handle": "wailord-5",
-     "url": "https://store.e-pick.xyz/products/wailord-5",
-     "title": "Wailord JTG 162",
-     "price": 15.0,
-     "available": false,
-     "live": null
+     "url": "https://e-pick.xyz/pokemon/jtg-journey-together-en/wailord-162-v2",
+     "title": "Wailord",
+     "price": 13.0,
+     "available": true,
+     "condition": "Excellent"
     }
    ]
   },
@@ -1354,14 +1619,14 @@
   },
   "epick": {
    "matched": true,
+   "checked": "2026-12-29",
    "products": [
     {
-     "handle": "mistys-lapras-2",
-     "url": "https://store.e-pick.xyz/products/mistys-lapras-2",
-     "title": "Misty's Lapras DRI 194",
-     "price": 40.0,
-     "available": true,
-     "live": null
+     "url": "https://e-pick.xyz/pokemon/dri-destined-rivals-en/misty-s-lapras-194-v2",
+     "title": "Misty's Lapras",
+     "price": null,
+     "available": false,
+     "condition": null
     }
    ]
   },
@@ -1395,7 +1660,17 @@
    "asOf": "2026-08-27"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/twm-twilight-masquerade-en/applin-185-v2",
+     "title": "Applin",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "rarity": "Illustration Rare"
  },
@@ -1427,7 +1702,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/crz-crown-zenith-en/keldeo-gg07",
+     "title": "Keldeo",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-2.",
   "rarity": "Trainer Gallery Rare Holo",
@@ -1450,7 +1735,17 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/White-Flare/Lillipup-V2-WHT154"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/wht-white-flare-en/lillipup-154-v2",
+     "title": "Lillipup",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-2. Price from Cardmarket product page (owner-verified).",
   "rarity": "Illustration Rare"
@@ -1472,7 +1767,17 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Milcery-V2-SCR152"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/scr-stellar-crown-en/milcery-152-v2",
+     "title": "Milcery",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-2. Price from Cardmarket product page (owner-verified).",
   "rarity": "Illustration Rare"
@@ -1505,7 +1810,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/cec-cosmic-eclipse-en/mega-lopunny-jigglypuff-gx-225-v2",
+     "title": "Mega Lopunny & Jigglypuff GX",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Half-art printing; printed number verified from photo 2026-08-27.",
   "rarity": "Rare Ultra",
@@ -1542,7 +1857,17 @@
    "asOf": "2026-08-28"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/cec-cosmic-eclipse-en/mega-lopunny-jigglypuff-gx-226-v3",
+     "title": "Mega Lopunny & Jigglypuff GX",
+     "price": 199.0,
+     "available": true,
+     "condition": "Good"
+    }
+   ]
   },
   "notes": "Floral full art; printed number verified from photo 2026-08-27. CM 7-day EUR 134.85 matches TCGGO exactly.",
   "rarity": "Rare Ultra",
@@ -1568,7 +1893,17 @@
    "url": "https://www.pricecharting.com/game/pokemon-generations/sylveon-ex-rc32"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/gen-generations-en/sylveon-ex-rc32",
+     "title": "Sylveon-EX",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-2. Ungraded $133.36 converted at USD/EUR 0.85874 (2026-08-27).",
   "rarity": "Rare Ultra"
@@ -1602,14 +1937,14 @@
   },
   "epick": {
    "matched": true,
+   "checked": "2026-12-29",
    "products": [
     {
-     "handle": "stufful-1",
-     "url": "https://store.e-pick.xyz/products/stufful-1",
-     "title": "Stufful MEG 154",
-     "price": 6.0,
+     "url": "https://e-pick.xyz/pokemon/meg-mega-evolution-en/stufful-154-v2",
+     "title": "Stufful",
+     "price": null,
      "available": false,
-     "live": null
+     "condition": null
     }
    ]
   },
@@ -1638,7 +1973,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/mep-black-star-promos-en/espeon-ex-108",
+     "title": "Espeon ex",
+     "price": 29.0,
+     "available": true,
+     "condition": "Near Mint"
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "MEP-MEP 108"
@@ -1664,7 +2009,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/mep-black-star-promos-en/ditto-106",
+     "title": "Ditto",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "MEP-MEP 106"
@@ -1690,7 +2045,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/mep-black-star-promos-en/victini-102",
+     "title": "Victini",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "MEP-MEP 102"
@@ -1716,7 +2081,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/30c-30th-celebration-en/jirachi-ex-155-v2",
+     "title": "Jirachi ex",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "30C-155"
@@ -1742,7 +2117,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/mep-black-star-promos-en/umbreon-ex-110",
+     "title": "Umbreon ex",
+     "price": 90.0,
+     "available": true,
+     "condition": "Mint"
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "MEP-MEP110"
@@ -1768,7 +2153,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/30c-30th-celebration-en/pikachu-ex-150-v2",
+     "title": "Pikachu ex",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "30C-150"
@@ -1794,7 +2189,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/30c-30th-celebration-en/pikachu-ex-149-v2",
+     "title": "Pikachu ex",
+     "price": 40.0,
+     "available": true,
+     "condition": "Near Mint"
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "30C-149"
@@ -1820,7 +2225,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/30c-30th-celebration-en/hisuian-zorua-145-v2",
+     "title": "Hisuian Zorua",
+     "price": 5.0,
+     "available": true,
+     "condition": "Near Mint"
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "30C-145"
@@ -1846,7 +2261,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/dlr-delta-reign-en/eevee-114-v2",
+     "title": "Eevee",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "DLR-114"
@@ -1872,7 +2297,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/m6-storm-emeralda-jp/azurill-086-v2",
+     "title": "Azurill",
+     "price": 4.0,
+     "available": true,
+     "condition": "Near Mint"
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API."
  },
@@ -1897,7 +2332,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/30c-30th-celebration-en/sylveon-ex-153-v2",
+     "title": "Sylveon ex",
+     "price": null,
+     "available": false,
+     "condition": null
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "30C-153"
@@ -1923,7 +2368,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/30c-30th-celebration-en/meowth-144-v2",
+     "title": "Meowth",
+     "price": 5.0,
+     "available": true,
+     "condition": "Near Mint"
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "30C-144"
@@ -1949,7 +2404,17 @@
    "asOf": "2026-12-29"
   },
   "epick": {
-   "matched": false
+   "matched": true,
+   "checked": "2026-12-29",
+   "products": [
+    {
+     "url": "https://e-pick.xyz/pokemon/30c-30th-celebration-en/galarian-meowth-141-v2",
+     "title": "Galarian Meowth",
+     "price": 5.0,
+     "available": true,
+     "condition": "Near Mint"
+    }
+   ]
   },
   "notes": "Batch-3. Price read from the public TCGGO card page, not the API.",
   "apiId": "30C-141"
